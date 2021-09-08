@@ -1,9 +1,8 @@
 # Table of Contents
 [Home](./)
 
-## Design Prototype
-* [Game Design Document](Game-Design-Document)
-* [Concept Art and Idea iterations](Concept-Art-and-Idea-iterations)
+## Design Prototypes
+* [Overview](Overview)
 
 * ### Smart Homes for the Elderly
 * [Player Health System](Player-Health-System)
