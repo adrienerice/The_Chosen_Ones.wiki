@@ -4,21 +4,15 @@
 ## Design Prototypes
 * [Overview](Overview)
 
-* ### Smart Homes for the Elderly
-* [Player Health System](Player-Health-System)
-* [Game Over Screen (Lose Condition)](Game-Over-Screen-(Lose-Condition))
+* [Smart Homes for the Elderly](Smart-Homes-for-the-Elderly)
 
-* ### Sustainable Food Consumption
-* [Player Health System](Player-Health-System)
-* [Game Over Screen (Lose Condition)](Game-Over-Screen-(Lose-Condition))
+* [Sustainable Food Consumption](Sustainable-Food-Consumption)
 
 * ### Household Energy Conservation
-* [Player Health System](Player-Health-System)
-* [Game Over Screen (Lose Condition)](Game-Over-Screen-(Lose-Condition))
+* [Household Energy Consumption](Household-Energy-Consumption)
 
 * ### Managing IM Notification Disruption
-* [Player Health System](Player-Health-System)
-* [Game Over Screen (Lose Condition)](Game-Over-Screen-(Lose-Condition))
+* [Managing IM Notification Disruption](Managing-IM-Notification-Disruption)
 
 
 
