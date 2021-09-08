@@ -11,6 +11,7 @@
 ## Household Energy Consumption
 * [Research: Household Energy Consumption](Research-Household-Energy-Consumption)
 * [Requirements: Household Energy Consumption](Requirements-Household-Energy-Consumption)
+* [Designs: Household Energy Consumption](Designs-Household-Energy-Consumption)
 
 * [Managing IM Notification Disruption](Managing-IM-Notification-Disruption)
 
