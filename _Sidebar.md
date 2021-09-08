@@ -1,5 +1,6 @@
 # Table of Contents
 [Home](./)
+* [Conference Poster & Promotional Material: Household Energy Consumption](Conference-Poster-&-Promotional-Material-Household-Energy-Consumption)
 
 ## Design Prototypes
 * [Overview](Overview)
