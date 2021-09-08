@@ -14,7 +14,8 @@
 * [Research: Household Energy Consumption](Research-Household-Energy-Consumption)
 * [Requirements: Household Energy Consumption](Requirements-Household-Energy-Consumption)
 * [Designs: Household Energy Consumption](Designs-Household-Energy-Consumption)
-* [Interactive Prototypes Interim: Household Energy Consumption](Interactive-Prototypes-Interim-Household-Energy-Consumption)
+* [Interactive Prototype Interim: Household Energy Consumption](Interactive-Prototype-Interim-Household-Energy-Consumption)
+* [Interactive Prototype Final: Household Energy Consumption](Interactive-Prototype-Final-Household-Energy-Consumption)
 
 
 
