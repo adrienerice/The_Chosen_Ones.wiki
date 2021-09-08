@@ -8,6 +8,7 @@
 
 * [Sustainable Food Consumption](Sustainable-Food-Consumption)
 
+## Household Energy Consumption
 * [Household Energy Consumption](Household-Energy-Consumption)
 
 * [Managing IM Notification Disruption](Managing-IM-Notification-Disruption)
