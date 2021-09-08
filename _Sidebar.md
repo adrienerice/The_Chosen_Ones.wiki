@@ -9,8 +9,8 @@
 * [Sustainable Food Consumption](Sustainable-Food-Consumption)
 
 ## Household Energy Consumption
-* [Research: Household Energy Consumption](Research:-Household-Energy-Consumption)
-* [Requirements: Household Energy Consumption](Requirements:-Household-Energy-Consumption)
+* [Research: Household Energy Consumption](Research-Household-Energy-Consumption)
+* [Requirements: Household Energy Consumption](Requirements-Household-Energy-Consumption)
 
 * [Managing IM Notification Disruption](Managing-IM-Notification-Disruption)
 
