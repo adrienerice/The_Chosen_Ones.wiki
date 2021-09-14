@@ -1,4 +1,14 @@
 ### Overview
+Based on the evidence you have collected, what is the problem or opportunity, and what does
+your design need to do to better understand that problem or realise that opportunity?
+Articulate what you aim to achieve and how. Refine your requirements in response to insights
+gained from your ongoing research. Be prepared to adjust your approach/concept/focus in
+response to insights gained through your user research and design evaluation. Your initial
+design requirements should be documented and defined by Week 8, though you will need to
+revisit them regularly throughout your project.
+
+
+
 The domain our system is pivoted on is Behavior Change. We have proposed an application derivative of an environment scan of people, existing applications, and the core human mechanics of habit formation. From this analysis, we created a medium fidelity prototype after which, through a series of evaluation methods, further fine-tuned to produce the high-fidelity prototype. 
 
 This report presents the process of our team’s productivity application, aptly named Luna - which means ‘Moon’ in Latin. In our research, the moon is associated with habits and tasks, of which our system is centered around. The application is a platform where a user can form habits and keep track of their tasks with a gamification element that serves as a motivational drive for users. As a distinguishing factor, our application implements the proven concept of a pomodoro timer to aid the user in his or her progress to forming habits.
