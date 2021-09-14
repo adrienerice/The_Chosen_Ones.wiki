@@ -42,21 +42,24 @@ Will be used to zoom in on certain information (e.g. zooming in on energy consum
 
 ## System Requirements
 ### Main Feature - Daily Usage
-**Secondary Feature:**
+**Feature Description:** Graph which displays the current energy usage (in kilowatts) of the household as a whole, as well as the energy usage for a 24 hour period. Kilowatt data will also be converted to a dollar value and display the daily cost of energy used in that 24 hour period.
 **Rationale:**
 **Supporting Justifications:**
 
 ### Main Feature - Breakdown Usage
-**Secondary Feature:**
+**Feature Description:**
 **Rationale:**
 **Supporting Justifications:**
 
 ### Main Feature - Historical Data
-**Secondary Feature:**
+**Feature Description:**
 **Rationale:**
 **Supporting Justifications:**
 
 ### Main Feature - Household Member Profiles
+**Feature Description:** 
+**Rationale:**
+**Supporting Justifications:**
 
 ## Design Guidelines
 ### Layout 
