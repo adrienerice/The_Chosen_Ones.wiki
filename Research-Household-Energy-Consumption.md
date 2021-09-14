@@ -6,6 +6,9 @@ Before designing for this opportunity, an understanding of how consumers have de
 ## Online Research
   Van Dam, S. S., Bakker, C. A., & van Hal, J. D. M. (2010). Home energy monitors: impact over the medium-term. Building Research and Information : the International Journal of Research, Development and Demonstration, 38(5), 458–469. https://doi.org/10.1080/09613218.2010.494832
 
+https://reductionrevolution.com.au/blogs/how-to/check-measure-electricity-usage
+https://reductionrevolution.com.au/products/smart-energy-monitor-app
+
 ### Online Research Insights
 
 ## Interviews
