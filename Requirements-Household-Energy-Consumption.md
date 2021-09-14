@@ -1,9 +1,6 @@
 ### Overview
 The undertaken research into the domain of household energy consumption identified one main problem, being the existing attitudes and habits of consumers. Addressing the opportunity this problem presents will be the main focus of this project, as this problem provides the opportunity to design a technology that is able to force consumers out of these attitudes and habits. 
-
-
-- Because energy consumption occurs with the use of almost any appliance/object within the household, users no longer consciously think about how their actions inadvertently impact their energy consumption use. 
-- These two main reasons encourage consumers to develop habits and routines when utilising appliances, which then involves even less thought into how their actions result in energy consumption. 
+ 
 
 Based on the evidence you have collected, what is the problem or opportunity, and what does
 your design need to do to better understand that problem or realise that opportunity?
