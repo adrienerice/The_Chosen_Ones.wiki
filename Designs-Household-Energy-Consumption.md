@@ -3,6 +3,7 @@ For the initial design of the proposed mobile application/technology that will b
 
 ## Interaction Scenarios
 
+## Low-Fidelity Sketches/Prototypes
 ### Initial Sketches of Mobile Application
 ![Main Screens Initial Low Fidelity Prototype ](https://media.discordapp.net/attachments/691589895483031614/887308136078258196/image0.jpg?width=373&height=497)
 
