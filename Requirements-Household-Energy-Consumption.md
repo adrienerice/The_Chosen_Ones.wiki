@@ -34,7 +34,13 @@ There are several applications on the market that serve the purposes of habit fo
 
 # Requirements
 ### System Concept Statement
-### High Level Description of How the System Works
+The proposed technology will aim to reduce energy consumption and increase levels of energy conservation in the household. 
+
+- The app will utilise the energy consumption information typically sent to your electricity provider, as well as the consumption averages for typical appliances in the household to relay more detailed information about how energy is being consumed in the household. 
+- Use location services on your phone to determine if you are at home, and which members of the household are home.
+- Using one account, household members can add themselves to the account to see how their consumption compares to other members of the household, and record their efforts to minimise consumption. 
+- High fidelity prototype will likely use phone usage as a simulation for household electricity usage.
+
 ### Interaction Paradigms
 ### Interaction Modes
 ### Interaction Metaphors
