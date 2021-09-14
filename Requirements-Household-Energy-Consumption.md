@@ -51,7 +51,7 @@ Will be used to zoom in on certain information (e.g. zooming in on energy consum
 
 ## Design Guidelines
 ### Layout 
-The layout needs to be minimalistic and contemporary design style, clean lines, sophisticated appearance, Utilising negative space to draw the eye toward important focal points.
+The layout needs to be minimalistic and contemporary design style, clean lines, sophisticated appearance. Utilising negative space to draw the eye toward important focal points.
 
 ### Iconography 
 Using simplistic but familiar iconography for buttons, so users can easily be made aware of what the buttons do (Metaphors to relevant real-life objects or other highly familiar icons i.e. mechanical gear for settings).
