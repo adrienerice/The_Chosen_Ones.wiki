@@ -7,7 +7,16 @@ Before designing for this opportunity, an understanding of how consumers have de
 ### Online Research Insights
 
 ## Interviews
+### Interview Results
+- All participants were somewhat concerned about the effects of energy over-consumption and its effects on the planet, particularly the consumption of non-renewable energy sources.
+- All participants believed that more action should be taken to reduce energy consumption, and some participants noted that energy consumption of renewable sources (i.e. coal) would be much more ideal.
+- Participants who had more/sole responsibility paying the electricity bill were typically more active thinkers in relation to conserving energy when undertaking daily tasks/living in the household. In comparison, participants who had no responsibility paying the electricity bill said that they did not think about how their actions could reduce energy consumption within the household.
+
 ### Interview Insights
+While all participants did not think current energy consumption was acceptable in todays world, as well as all participants exclaiming that there is not enough action taken to reduce energy consumption, when asked about their own personal efforts to conserve energy within the household some participants reported minimal efforts, while others reported what would be considered habitual or rational efforts such as turning off lights in unused rooms. This supports the idea that energy conservation efforts by most household members, regardless of age, are done out of habit or routine, rather than conscious motivation to conserve energy. **This is further supported by the journal article by ___ which was featured in the undertaken domain research. The journal article explained that: **
+
+All participants reported not discussing energy conservation to other household members beyond basic statements such as "Please turn off the lights", this insinuates that there is potential for more meaningful discussions if the issue was more prevalent. 
+
 
 ## Observations
 With significant increases in population growth and technological advancement in the last century, it is only logical to expect that energy production would also increase exponentially to meet demand. Additionally, with technological advancements and the vast availability of energy allowing ubiquitous computing to become a very real concept, consumers have a greater ability to utilise this energy, as well as having technologies that consume energy, more than ever before. Hence, can evidently be seen that the lifestyle of a great majority of the general population has changed significantly, where the use and therefore consumption of energy is now a result of consumers undertaking what would be considered to most as "daily tasks". With this in mind, it is clear that with so much of user surroundings being energy reliant, and thereby consumers being energy reliant, energy usage is not something that will phase out in time, as consumers are simply adapting to their heavily technology based environment. It is partially due to this reason that I believe most consumers see little significance in things such as their electricity bill, as they see it as a given or expected cost, rather than a cost resulting from their actions, and has the ability to be controlled or even reduced with effort.
