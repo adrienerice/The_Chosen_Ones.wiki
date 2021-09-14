@@ -16,15 +16,23 @@ The proposed technology will aim to reduce energy consumption and increase level
 ## Interaction Paradigms
 ## Interaction Modes
 The mobile application will utilise several touch controls for user interaction, including:
-- Tapping
+- Tapping:
 Will be used to engage with prompts and options presented on screen (e.g. interacting with the tabs bar such as clicking on the settings tab). 
-- Scrolling
+- Scrolling:
 Will be used where information expands beyond the screen (e.g. the breakdown screen where there is usually a lot of information provided on one screen).
-- Pinching
+- Pinching:
 Will be used to zoom in on certain information (e.g. zooming in on energy consumption graphs)
 
-
 ## Interaction Metaphors
+- Using a mechanical gear icon for the setting tab
+- Using a statistical graph icon for the historical data tab
+- Using a lightning strike icon for the daily usage tab
+- Using a pie graph icon for the breakdown tab
+- Using an avatar icon for the profile button
+- Using red, yellow, and green as the main colours on daily usage charts (i.e. red when there is a usage spike).
+- Using + and - when adding or removing household members to/from the account
+
+
 ## System Requirements
 ## Design Guidelines
 ## User Experience - Goals and Metrics
