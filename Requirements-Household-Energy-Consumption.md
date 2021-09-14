@@ -42,10 +42,19 @@ Will be used to zoom in on certain information (e.g. zooming in on energy consum
 
 ## System Requirements
 ### Main Feature - Daily Usage
+**Secondary Feature:**
+**Rationale:**
+**Supporting Justifications:**
 
 ### Main Feature - Breakdown Usage
+**Secondary Feature:**
+**Rationale:**
+**Supporting Justifications:**
 
 ### Main Feature - Historical Data
+**Secondary Feature:**
+**Rationale:**
+**Supporting Justifications:**
 
 ### Main Feature - Household Member Profiles
 
