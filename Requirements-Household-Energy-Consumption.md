@@ -17,15 +17,11 @@ The proposed technology will aim to reduce energy consumption and increase level
 ## Interaction Modes
 The mobile application will utilise several touch controls for user interaction, including:
 - Tapping
-Can be used to engage with prompts and options presented on screen e.g. tapping on a ‘+’ sign to add tasks to the task list 
+Will be used to engage with prompts and options presented on screen (e.g. interacting with the tabs bar such as clicking on the settings tab). 
 - Scrolling
-Can be used to showcase information which is hidden offscreen e.g. scrolling through a long task list 
-Scrolling to increase/decrease settings such as work session duration, date, and time. 
-- Swiping
-Used to swipe back to previous screens
-Swiping left to reveal more information (for tasks on task list) 
-- Holding and Dragging
-Used to re-order priority on a task list
+Will be used where information expands beyond the screen (e.g. the breakdown screen where there is usually a lot of information provided on one screen).
+- Pinching
+Will be used to zoom in on certain information (e.g. zooming in on energy consumption graphs)
 
 
 ## Interaction Metaphors
