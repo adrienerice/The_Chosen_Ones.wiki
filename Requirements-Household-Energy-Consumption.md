@@ -41,6 +41,36 @@ Will be used to zoom in on certain information (e.g. zooming in on energy consum
 
 
 ## System Requirements
+### Main Feature - Daily Usage
+
+### Main Feature - Breakdown Usage
+
+### Main Feature - Historical Data
+
+### Main Feature - Household Member Profiles
+
 ## Design Guidelines
+### Layout 
+The layout needs to be simple and clean (minimalist and modern aesthetic) (more professional) 
+Use of negative space to direct the eye to what is important 
+Users tend to choose a clean and sleek design over a cluttered page any time of the day (Apple, 2021).
+
+### Iconography 
+Using simple yet visually distinct icons that communicate the core idea. 
+These will all be reduced to its minimal form (Android, 2021) 
+These will be recognizable icons which act as metaphors to relevant real-life objects.
+
+### Navigation 
+Important that users are able to easily navigate to prevent procrastination. If things are too complicated or things take too long to enter/complete, then they may stop using the app.
+Tab bars at the bottom of the screen, allowing people to switch to different sections with the app 
+Navigation bars are at the top of the screen, allowing users to travel back to the previous page they were on.
+
+### Colour 
+Colours need to be engaging and exciting.
+Complementary colours will be used throughout
+For both the default colour theme and the additional ones · Keeps the app looking balanced, coordinated, and professional (Apple, 2021).
+
+
 ## User Experience - Goals and Metrics
+
 ## Personas
