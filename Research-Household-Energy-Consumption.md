@@ -10,6 +10,7 @@ https://reductionrevolution.com.au/blogs/how-to/check-measure-electricity-usage
 https://reductionrevolution.com.au/products/smart-energy-monitor-app
 
 ### Online Research Insights
+Users have different levels of adaption and willingness to alter their habits/attitudes, in order to attempt to effectively change the habits and attitudes of these users (particularly when they are effected differently) the technologies should be personalised to the users needs and preferences.
 
 ## Interviews
 ![Interviews 1 and 2](https://media.discordapp.net/attachments/887311261128335423/887325940353486878/Mind_Map_3.jpg?width=835&height=464)
