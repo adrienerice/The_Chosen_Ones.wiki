@@ -5,7 +5,7 @@ The undertaken research into the domain of household energy consumption identifi
 There are several applications on the market that serve the purposes of habit formation and task tracking but almost all of them are mutually exclusive functions (purely habit formation or purely task tracking). According to research conducted, almost everyone struggles with procrastination and poor time management – especially regarding study and exercise. These bad habits can lead to diminished productivity, stress, depression and can prevent people from achieving their goals. Understandably, most participants believe the quality of their life would improve dramatically if they stopped procrastinating. Although several participants had attempted to crush their habit using apps, they all ended up falling back into their old ways. Clearly a solution is required.
 
 # Requirements
-## System Concept Statement
+### System Concept Statement
 The proposed technology will aim to reduce energy consumption and increase levels of energy conservation in the household. 
 
 
@@ -13,8 +13,12 @@ The proposed technology will aim to reduce energy consumption and increase level
 - Using one account, household members can add themselves to the account to see how their consumption compares to other members of the household, and record their efforts to minimise consumption. 
 - High fidelity prototype will likely use phone usage as a simulation for household electricity usage.
 
-## Interaction Paradigms
-## Interaction Modes
+### Interaction Paradigms
+- Graphical display
+- Mobile devices (i.e. phones, laptops, iPad).
+- Users can access the information anywhere, making it convenient, easy, and efficient in being able to monitor household energy usage. For example, parents being able to check the current energy consumption of the household in case their kids have too many appliances turned on while they are not home. Additionally, turning the TV on and checking the difference in energy usage from where you are sitting on your phone).
+
+### Interaction Modes
 The mobile application will utilise several touch controls for user interaction, including:
 - Tapping:
 Will be used to engage with prompts and options presented on screen (e.g. interacting with the tabs bar such as clicking on the settings tab). 
@@ -23,7 +27,7 @@ Will be used where information expands beyond the screen (e.g. the breakdown scr
 - Pinching:
 Will be used to zoom in on certain information (e.g. zooming in on energy consumption graphs)
 
-## Interaction Metaphors
+### Interaction Metaphors
 - Using a mechanical gear icon for the setting tab
 - Using a statistical graph icon for the historical data tab
 - Using a lightning strike icon for the daily usage tab
