@@ -44,4 +44,3 @@ Will be used to zoom in on certain information (e.g. zooming in on energy consum
 ## Design Guidelines
 ## User Experience - Goals and Metrics
 ## Personas
-## Interaction Scenarios
