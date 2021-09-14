@@ -4,6 +4,8 @@ The undertaken research has aimed to provide additional insights in relation to 
 Before designing for this opportunity, an understanding of how consumers have developed such deeply embedded habits and attitudes towards household energy consumption and conservation must be clearly understood.
 
 ## Online Research
+  Van Dam, S. S., Bakker, C. A., & van Hal, J. D. M. (2010). Home energy monitors: impact over the medium-term. Building Research and Information : the International Journal of Research, Development and Demonstration, 38(5), 458–469. https://doi.org/10.1080/09613218.2010.494832
+
 ### Online Research Insights
 
 ## Interviews
@@ -19,7 +21,6 @@ Before designing for this opportunity, an understanding of how consumers have de
 While all participants did not think current energy consumption was acceptable in todays world, as well as all participants exclaiming that there is not enough action taken to reduce energy consumption, when asked about their own personal efforts to conserve energy within the household some participants reported minimal efforts, while others reported what would be considered habitual or rational efforts such as turning off lights in unused rooms. This supports the idea that energy conservation efforts by most household members, regardless of age, are done out of habit or routine, rather than conscious motivation to conserve energy. **This is further supported by the journal article by ___ which was featured in the undertaken domain research. The journal article explained that: **
 
 All participants reported not discussing energy conservation to other household members beyond basic statements such as "Please turn off the lights", this insinuates that there is potential for more meaningful discussions if the issue was more prevalent. 
-
 
 ## Observations
 With significant increases in population growth and technological advancement in the last century, it is only logical to expect that energy production would also increase exponentially to meet demand. Additionally, with technological advancements and the vast availability of energy allowing ubiquitous computing to become a very real concept, consumers have a greater ability to utilise this energy, as well as having technologies that consume energy, more than ever before. Hence, can evidently be seen that the lifestyle of a great majority of the general population has changed significantly, where the use and therefore consumption of energy is now a result of consumers undertaking what would be considered to most as "daily tasks". With this in mind, it is clear that with so much of user surroundings being energy reliant, and thereby consumers being energy reliant, energy usage is not something that will phase out in time, as consumers are simply adapting to their heavily technology based environment. It is partially due to this reason that I believe most consumers see little significance in things such as their electricity bill, as they see it as a given or expected cost, rather than a cost resulting from their actions, and has the ability to be controlled or even reduced with effort.
