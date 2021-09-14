@@ -1,3 +1,4 @@
+##  Overview
 For the initial design of the proposed mobile application/technology that will be addressing the problem within the domain of Energy Conservation Within the Household, I started by sketching out a few interaction scenarios of when the application would be used. Additionally, some initial sketches of the application were created to get a better idea of what the application would look like, and how it was intended to work. Finally, the battery usage section in the settings of a typical iPhone was used as inspiration as it has some really useful and insightful statistics relating to how the phone battery was being used, and I believe some of these features can potentially be applied to the proposed application.
 
 ## Interaction Scenarios
