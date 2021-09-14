@@ -7,6 +7,8 @@ Before designing for this opportunity, an understanding of how consumers have de
 ### Online Research Insights
 
 ## Interviews
+![Interviews](https://media.discordapp.net/attachments/887311261128335423/887325261438271528/Mind_Map.jpg?width=664&height=497)
+
 ### Interview Results
 - All participants were somewhat concerned about the effects of energy over-consumption and its effects on the planet, particularly the consumption of non-renewable energy sources.
 - All participants believed that more action should be taken to reduce energy consumption, and some participants noted that energy consumption of renewable sources (i.e. coal) would be much more ideal.
