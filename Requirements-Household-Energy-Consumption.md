@@ -51,24 +51,18 @@ Will be used to zoom in on certain information (e.g. zooming in on energy consum
 
 ## Design Guidelines
 ### Layout 
-The layout needs to be simple and clean (minimalist and modern aesthetic) (more professional) 
-Use of negative space to direct the eye to what is important 
-Users tend to choose a clean and sleek design over a cluttered page any time of the day (Apple, 2021).
+The layout needs to be minimalistic and contemporary design style, clean lines, sophisticated appearance, Utilising negative space to draw the eye toward important focal points.
 
 ### Iconography 
-Using simple yet visually distinct icons that communicate the core idea. 
-These will all be reduced to its minimal form (Android, 2021) 
-These will be recognizable icons which act as metaphors to relevant real-life objects.
+Using simplistic but familiar iconography for buttons, so users can easily be made aware of what the buttons do (Metaphors to relevant real-life objects or other highly familiar icons i.e. mechanical gear for settings).
 
 ### Navigation 
-Important that users are able to easily navigate to prevent procrastination. If things are too complicated or things take too long to enter/complete, then they may stop using the app.
-Tab bars at the bottom of the screen, allowing people to switch to different sections with the app 
-Navigation bars are at the top of the screen, allowing users to travel back to the previous page they were on.
+Navigation should be simple and straight-forward to allow users ease of use, this will speed up familiarity with the app and will encourage users to check the app on a regular basis due to its ease of use and quick energy consumption checking ability through coordinated navigation efforts. An overly complex app will detract users from wanting to utilise the app.
+Icons at the bottom of the screen so users can easily switch tabs (different sections/pages of the app).
 
 ### Colour 
-Colours need to be engaging and exciting.
-Complementary colours will be used throughout
-For both the default colour theme and the additional ones · Keeps the app looking balanced, coordinated, and professional (Apple, 2021).
+Colours need to be consistent across all screens, as well as aesthetically pleasing, no clashing of background and foreground colours.
+Use of negative space/blank space particularly surrounding features such as graphs and other visual elements.
 
 
 ## User Experience - Goals and Metrics
