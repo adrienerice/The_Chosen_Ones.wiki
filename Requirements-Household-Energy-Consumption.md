@@ -62,10 +62,10 @@ Will be used to zoom in on certain information (e.g. zooming in on energy consum
 
 **Supporting Justifications:** From both undertaken research and conducted interviews it has been identified that the ability to compare energy usage over a set period has a positive influence on consumer habits. Additionally, the historical data feature was a heavily requested feature in the conducted interviews.
 
-### Main Feature - Household Member Profiles
-**Feature Description:** 
+### Main Feature - Household Member Profiles - Work in Progress
+**Feature Description:** Providing a personalised profile section for each member of the household, this will provide information such as: If the household member is home or not, personal energy use trends based on inputs such as: "What are your most used appliances", and "Are you currently using the TV?"
 
-**Rationale:**
+**Rationale:** By adding household members to a single account within the application, they are able to check the same household energy usage, identify who is home, and where the most amount of energy is coming from. Additionally, personal accounts will allow the application to send notifications to specific household members, prompting them to enter their main appliances, as well as asking if certain appliances are in active use based off energy spikes and the location of the energy consumption within the household (i.e. detecting when the TV is currently on and prompting users if they are using it or not).
 
 **Supporting Justifications:**
 
