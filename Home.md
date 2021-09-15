@@ -2,11 +2,17 @@
 # Table of Contents
 [Home](./)
 * [Conference Poster & Promotional Material: Household Energy Consumption](Conference-Poster-&-Promotional-Material-Household-Energy-Consumption)
-* [Prototype Interim Link: Household Energy Consumption](Prototype-Interim-Link-Household-Energy-Consumption)
-* [Prototype Final Link: Household Energy Consumption](Prototype-Final-Link-Household-Energy-Consumption)
+* Household Energy Consumption Prototypes
+    * [Prototype Interim](Prototype-Interim-Link-Household-Energy-Consumption)
+    * [Prototype Final](Prototype-Final-Link-Household-Energy-Consumption)
+* Household Energy Consumption Prototypes
+    * [Prototype Interim](Prototype-Interim-Link-Household-Energy-Consumption)
+    * [Prototype Final](Prototype-Final-Link-Household-Energy-Consumption)
 
+## Design Prototypes
 <details>
-<summary> <h2>Design Prototypes</h2> </summary> 
+<summary> Show/Hide Design Prototypes</summary> 
+
 * [Overview](Overview)
 
 * [Smart Homes for the Elderly](Smart-Homes-for-the-Elderly)
@@ -17,12 +23,16 @@
 </details>
 
 ## Household Energy Consumption
+<details>
+<summary> Show/Hide Household Energy Consumption</summary> 
+
 * [Research: Household Energy Consumption](Research-Household-Energy-Consumption)
 * [Requirements: Household Energy Consumption](Requirements-Household-Energy-Consumption)
 * [Designs: Household Energy Consumption](Designs-Household-Energy-Consumption)
 * [Interactive Prototype Interim: Household Energy Consumption](Interactive-Prototype-Interim-Household-Energy-Consumption)
 * [Interactive Prototype Final: Household Energy Consumption](Interactive-Prototype-Final-Household-Energy-Consumption)
 * [Stand-Ups: Household Energy Consumption](Stand-Ups-Household-Energy-Consumption)
+</details>
 
 
 
