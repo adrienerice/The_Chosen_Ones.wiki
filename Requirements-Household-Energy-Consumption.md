@@ -49,11 +49,11 @@ Will be used to zoom in on certain information (e.g. zooming in on energy consum
 **Supporting Justifications:** From the undertaken research and particularly conducted interviews, multiple participants explained that they did not have access to energy usage data that was meaningful or significant to them, and they did not understand their electricity bill when it provided details of kilowatt usage, nor does their electricity company provide visual data such as graphs to display this data in a way that is understandable.
 
 ### Main Feature - Breakdown Usage
-**Feature Description:**
+**Feature Description:** Graph/Pie chart that provides a breakdown of usage by appliance. This will include the percentage use of each appliance out of 100% of total energy use. The graph will provide breakdowns over 24 hours, 1 week, and 3 months. 
 
-**Rationale:**
+**Rationale:** The purpose of the breakdown feature is to provide users with a clear understanding of which appliances use the most energy, or which appliances are used the most, and hence use a large portion of energy. Additionally, the chart will provide useful insights into where energy is being most wasted (i.e. if lights account for 10% of the total energy consumption, it likely means that unused lights are not being turned off around the household. 
 
-**Supporting Justifications:**
+**Supporting Justifications:** From the undertaken interviews it was seen that when participants were asked: "What features or what types of data would you like to see when viewing your household energy consumption?" Multiple participants responded saying that they would like to see a breakdown of individual appliance energy use, so that they are more aware of how certain appliances impact their energy consumption and therefore the price of their electricity bill.
 
 ### Main Feature - Historical Data
 **Feature Description:**
