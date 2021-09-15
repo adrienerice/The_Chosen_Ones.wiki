@@ -1,8 +1,5 @@
 
-
-# Table of Contents
-[Home](./)
-
+# Quick Links
 <details>
 <summary> Conference Posters & Promotional Material </summary> 
 
@@ -14,16 +11,23 @@
 
 <details>
 <summary> Final Prototypes </summary>  
-    * [Smart Homes for the Elderly](Prototype-Final-Link-Smart-Homes-for-the-Elderly)
-    * [Sustainable Food Consumption](Prototype-Final-Link-Sustainable-Food-Consumption)
-    * [Household Energy Consumption](Prototype-Final-Link-Household-Energy-Consumption)
-    * [Managing IM Notification Disruption](Prototype-Final-Link-Managing-IM-Notification-Disruption)
-* Interim Prototypes
-    * [Smart Homes for the Elderly](Prototype-Interim-Link-Smart-Homes-for-the-Elderly)
-    * [Sustainable Food Consumption](Prototype-Interim-Link-Sustainable-Food-Consumption)
-    * [Household Energy Consumption](Prototype-Interim-Link-Household-Energy-Consumption)
-    * [Managing IM Notification Disruption](Prototype-Interim-Link-Managing-IM-Notification-Disruption)
+
+* [Smart Homes for the Elderly](Prototype-Final-Link-Smart-Homes-for-the-Elderly)
+* [Sustainable Food Consumption](Prototype-Final-Link-Sustainable-Food-Consumption)
+* [Household Energy Consumption](Prototype-Final-Link-Household-Energy-Consumption)
+* [Managing IM Notification Disruption](Prototype-Final-Link-Managing-IM-Notification-Disruption)
 </details>
+
+<details>
+<summary> Interim Prototypes </summary>  
+
+* [Smart Homes for the Elderly](Prototype-Interim-Link-Smart-Homes-for-the-Elderly)
+* [Sustainable Food Consumption](Prototype-Interim-Link-Sustainable-Food-Consumption)
+* [Household Energy Consumption](Prototype-Interim-Link-Household-Energy-Consumption)
+* [Managing IM Notification Disruption](Prototype-Interim-Link-Managing-IM-Notification-Disruption)
+</details>
+
+# Problem Areas
 
 ## Household Energy Consumption
 <details>
