@@ -56,11 +56,11 @@ Will be used to zoom in on certain information (e.g. zooming in on energy consum
 **Supporting Justifications:** From the undertaken interviews it was seen that when participants were asked: "What features or what types of data would you like to see when viewing your household energy consumption?" Multiple participants responded saying that they would like to see a breakdown of individual appliance energy use, so that they are more aware of how certain appliances impact their energy consumption and therefore the price of their electricity bill.
 
 ### Main Feature - Historical Data
-**Feature Description:**
+**Feature Description:** Graphical data over a longer period of time which displays the energy usage over the course of the week, month, of year depending on what users would like to look at. Users will be able to compare their usage throughout these periods, identifying days where energy consumption may have spiked, or periods where energy usage was minimal. 
 
-**Rationale:**
+**Rationale:** There is a need to be able to provide comparative data to users where they are able to track their progress or see the differences in their energy usage, by providing historical data in the form of graphs, statistics, or other forms of comparative data, users are easily able to see how their energy usage has been tracking over an extended period of time, not just a 24 hour period. 
 
-**Supporting Justifications:**
+**Supporting Justifications:** From both undertaken research and conducted interviews it has been identified that the ability to compare energy usage over a set period has a positive influence on consumer habits. Additionally, the historical data feature was a heavily requested feature in the conducted interviews.
 
 ### Main Feature - Household Member Profiles
 **Feature Description:** 
