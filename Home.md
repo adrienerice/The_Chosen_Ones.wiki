@@ -5,9 +5,9 @@
 * Household Energy Consumption Prototypes
     * [Prototype Interim](Prototype-Interim-Link-Household-Energy-Consumption)
     * [Prototype Final](Prototype-Final-Link-Household-Energy-Consumption)
-* Household Energy Consumption Prototypes
-    * [Prototype Interim](Prototype-Interim-Link-Household-Energy-Consumption)
-    * [Prototype Final](Prototype-Final-Link-Household-Energy-Consumption)
+* Managing IM Notification Disruption Prototypes
+    * [Prototype Interim](Prototype-Interim-Link-Managing-IM-Notification-Disruption)
+    * [Prototype Final](Prototype-Final-Link-Managing-IM-Notification-Disruption)
 
 ## Design Prototypes
 <details>
@@ -18,6 +18,8 @@
 * [Smart Homes for the Elderly](Smart-Homes-for-the-Elderly)
 
 * [Sustainable Food Consumption](Sustainable-Food-Consumption)
+
+* [Household Energy Consumption](Household-Energy-Consumption)
 
 * [Managing IM Notification Disruption](Managing-IM-Notification-Disruption)
 </details>
