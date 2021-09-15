@@ -1,32 +1,33 @@
 
+
 # Table of Contents
 [Home](./)
-* [Conference Poster & Promotional Material: Household Energy Consumption](Conference-Poster-&-Promotional-Material-Household-Energy-Consumption)
-* Household Energy Consumption Prototypes
-    * [Prototype Interim](Prototype-Interim-Link-Household-Energy-Consumption)
-    * [Prototype Final](Prototype-Final-Link-Household-Energy-Consumption)
-* Managing IM Notification Disruption Prototypes
-    * [Prototype Interim](Prototype-Interim-Link-Managing-IM-Notification-Disruption)
-    * [Prototype Final](Prototype-Final-Link-Managing-IM-Notification-Disruption)
 
-## Design Prototypes
 <details>
-<summary> Show/Hide Design Prototypes</summary> 
+<summary> Conference Posters & Promotional Material </summary> 
 
-* [Overview](Overview)
+* [Smart Homes for the Elderly](Conference-Poster-&-Promotional-Material-Smart-Homes-for-the-Elderly)
+* [Sustainable Food Consumption](Conference-Poster-&-Promotional-Material-Sustainable-Food-Consumption)
+* [Household Energy Consumption](Conference-Poster-&-Promotional-Material-Household-Energy-Consumption)
+* [Managing IM Notification Disruption](Conference-Poster-&-Promotional-Material-Managing-IM-Notification-Disruption)
+</details>
 
-* [Smart Homes for the Elderly](Smart-Homes-for-the-Elderly)
-
-* [Sustainable Food Consumption](Sustainable-Food-Consumption)
-
-* [Household Energy Consumption](Household-Energy-Consumption)
-
-* [Managing IM Notification Disruption](Managing-IM-Notification-Disruption)
+<details>
+<summary> Final Prototypes </summary>  
+    * [Smart Homes for the Elderly](Prototype-Final-Link-Smart-Homes-for-the-Elderly)
+    * [Sustainable Food Consumption](Prototype-Final-Link-Sustainable-Food-Consumption)
+    * [Household Energy Consumption](Prototype-Final-Link-Household-Energy-Consumption)
+    * [Managing IM Notification Disruption](Prototype-Final-Link-Managing-IM-Notification-Disruption)
+* Interim Prototypes
+    * [Smart Homes for the Elderly](Prototype-Interim-Link-Smart-Homes-for-the-Elderly)
+    * [Sustainable Food Consumption](Prototype-Interim-Link-Sustainable-Food-Consumption)
+    * [Household Energy Consumption](Prototype-Interim-Link-Household-Energy-Consumption)
+    * [Managing IM Notification Disruption](Prototype-Interim-Link-Managing-IM-Notification-Disruption)
 </details>
 
 ## Household Energy Consumption
 <details>
-<summary> Show/Hide Household Energy Consumption</summary> 
+<summary> Show/Hide </summary> 
 
 * [Research: Household Energy Consumption](Research-Household-Energy-Consumption)
 * [Requirements: Household Energy Consumption](Requirements-Household-Energy-Consumption)
@@ -34,6 +35,13 @@
 * [Interactive Prototype Interim: Household Energy Consumption](Interactive-Prototype-Interim-Household-Energy-Consumption)
 * [Interactive Prototype Final: Household Energy Consumption](Interactive-Prototype-Final-Household-Energy-Consumption)
 * [Stand-Ups: Household Energy Consumption](Stand-Ups-Household-Energy-Consumption)
+</details>
+
+## Managing IM Notification Disruption
+<details>
+<summary> Show/Hide</summary> 
+
+
 </details>
 
 
