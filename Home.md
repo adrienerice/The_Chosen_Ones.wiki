@@ -63,5 +63,14 @@
 * [Stand-Ups](Stand-Ups-Smart-home-with-healthcare-for-the-elderly)
 </details>
 
+## Sustainable Food Consumption
+<details>
+<summary> Show/Hide </summary> 
+
+* [Research](Research-Sustainable-Food-Consumption)
+* [Requirements](Requirements-Sustainable-Food-Consumption)
+* [Prototypes](Prototypes-Sustainable-Food-Consumption)
+* [Stand-Ups](Stand-Ups-Sustainable-Food-Consumption)
+</details>
 
 
