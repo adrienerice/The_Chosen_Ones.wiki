@@ -33,21 +33,23 @@
 <details>
 <summary> Show/Hide </summary> 
 
-* [Research: Household Energy Consumption](Research-Household-Energy-Consumption)
-* [Requirements: Household Energy Consumption](Requirements-Household-Energy-Consumption)
-* [Designs: Household Energy Consumption](Designs-Household-Energy-Consumption)
-* [Interactive Prototype Interim: Household Energy Consumption](Interactive-Prototype-Interim-Household-Energy-Consumption)
-* [Interactive Prototype Final: Household Energy Consumption](Interactive-Prototype-Final-Household-Energy-Consumption)
-* [Stand-Ups: Household Energy Consumption](Stand-Ups-Household-Energy-Consumption)
+* [Research](Research-Household-Energy-Consumption)
+* [Requirements](Requirements-Household-Energy-Consumption)
+* [Designs](Designs-Household-Energy-Consumption)
+* [Interactive Prototype Interim](Interactive-Prototype-Interim-Household-Energy-Consumption)
+* [Interactive Prototype Final](Interactive-Prototype-Final-Household-Energy-Consumption)
+* [Stand-Ups](Stand-Ups-Household-Energy-Consumption)
 </details>
 
 ## Managing IM Notification Disruption
 <details>
-<summary> Show/Hide</summary> 
+<summary> Show/Hide </summary> 
 
-
+* [Research](Research-Managing-IM-Notification-Disruption)
+* [Requirements](Requirements-Managing-IM-Notification-Disruption)
+* [Prototypes](Prototypes-Managing-IM-Notification-Disruption)
+* [Stand-Ups](Stand-Ups-Managing-IM-Notification-Disruption)
 </details>
-
 
 
 
