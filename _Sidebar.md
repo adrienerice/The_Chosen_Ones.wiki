@@ -27,8 +27,6 @@
 * [Managing IM Notification Disruption](Prototype-Interim-Link-Managing-IM-Notification-Disruption)
 </details>
 
-# Problem Areas
-
 ## Household Energy Consumption
 <details>
 <summary> Show/Hide </summary> 
