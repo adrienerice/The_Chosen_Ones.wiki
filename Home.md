@@ -51,7 +51,17 @@
 * [Stand-Ups](Stand-Ups-Managing-IM-Notification-Disruption)
 </details>
 
+## Smart home with healthcare for the elderly
+<details>
+<summary> Show/Hide </summary> 
 
+* [Research](Research-Smart-home-with-healthcare-for-the-elderly)
+* [Requirements](Requirements-Smart-home-with-healthcare-for-the-elderly)
+* [Designs](Designs-Smart-home-with-healthcare-for-the-elderly)
+* [Interactive Prototype Interim](Interactive-Prototype-Interim-Smart-home-with-healthcare-for-the-elderly)
+* [Interactive Prototype Final](Interactive-Prototype-Final-Smart-home-with-healthcare-for-the-elderly)
+* [Stand-Ups](Stand-Ups-Smart-home-with-healthcare-for-the-elderly)
+</details>
 
 
 
