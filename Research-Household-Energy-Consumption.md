@@ -13,7 +13,9 @@ https://reductionrevolution.com.au/products/smart-energy-monitor-app
 Users have different levels of adaption and willingness to alter their habits/attitudes, in order to attempt to effectively change the habits and attitudes of these users (particularly when they are effected differently) the technologies should be personalised to the users needs and preferences.
 
 ## Interviews
-[https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Interviews.docx](Interview Questions and Answers)
+
+https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Interviews.docx
+
 ![Interviews 1 and 2](https://media.discordapp.net/attachments/887311261128335423/887325940353486878/Mind_Map_3.jpg?width=835&height=464)
 ![Interviews 3 and 4](https://media.discordapp.net/attachments/887311261128335423/887325962210005022/Mind_Map_2.jpg?width=835&height=462)
 ![Interviews 5 and 6](https://media.discordapp.net/attachments/887311261128335423/887325988583772160/Mind_Map_1.jpg?width=835&height=469)
