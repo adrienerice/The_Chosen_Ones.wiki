@@ -12,3 +12,25 @@ For the initial design of the proposed mobile application/technology that will b
 
 ### Inspiration - Battery Usage and Breakdown by Application
 ![Phone battery usage and usage by app](https://media.discordapp.net/attachments/691589895483031614/887308136548032512/image1.png?width=279&height=497)
+
+
+Design
+• How are you conceptualising the problem/opportunity space?
+• How are users conceptualising it?
+• How do existing “solutions” conceptualise it?
+• What alternative conceptualisations have you entertained?
+• Vagueness is the enemy of design
+• Your ability to do well will depend on how well you understand the
+domain you are working in
+• To get specific, you need users’ experiences—stories, accounts, specific
+problems
+• To reduce the vagueness, develop concrete scenarios—people, places,
+activities, technologies and outcomes—which will force you to think
+through details and make (design) commitments
+
+Social & Mobile
+• How are you conceptualising social and mobile computing?
+• How do existing “solutions” conceptualise it?
+• What alternative conceptualisations have you entertained?
+Social ≠ Social Media ≠ Social Features (e.g. chat)
+Mobile ≠ Mobile (phone) ≠ Mobile Apps
