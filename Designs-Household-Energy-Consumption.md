@@ -15,22 +15,22 @@ For the initial design of the proposed mobile application/technology that will b
 
 
 Design
-• How are you conceptualising the problem/opportunity space?
-• How are users conceptualising it?
-• How do existing “solutions” conceptualise it?
-• What alternative conceptualisations have you entertained?
-• Vagueness is the enemy of design
-• Your ability to do well will depend on how well you understand the
+* How are you conceptualising the problem/opportunity space?
+* How are users conceptualising it?
+* How do existing “solutions” conceptualise it?
+* What alternative conceptualisations have you entertained?
+* Vagueness is the enemy of design
+* Your ability to do well will depend on how well you understand the
 domain you are working in
-• To get specific, you need users’ experiences—stories, accounts, specific
+* To get specific, you need users’ experiences—stories, accounts, specific
 problems
-• To reduce the vagueness, develop concrete scenarios—people, places,
+* To reduce the vagueness, develop concrete scenarios—people, places,
 activities, technologies and outcomes—which will force you to think
 through details and make (design) commitments
 
 Social & Mobile
-• How are you conceptualising social and mobile computing?
-• How do existing “solutions” conceptualise it?
-• What alternative conceptualisations have you entertained?
-Social ≠ Social Media ≠ Social Features (e.g. chat)
-Mobile ≠ Mobile (phone) ≠ Mobile Apps
+* How are you conceptualising social and mobile computing?
+* How do existing “solutions” conceptualise it?
+* What alternative conceptualisations have you entertained?
+* Social ≠ Social Media ≠ Social Features (e.g. chat)
+* Mobile ≠ Mobile (phone) ≠ Mobile Apps
