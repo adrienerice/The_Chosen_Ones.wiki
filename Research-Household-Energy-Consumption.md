@@ -16,9 +16,6 @@ Users have different levels of adaption and willingness to alter their habits/at
 
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Interviews.docx
 
-![Interviews 1 and 2](https://media.discordapp.net/attachments/887311261128335423/887325940353486878/Mind_Map_3.jpg?width=835&height=464)
-![Interviews 3 and 4](https://media.discordapp.net/attachments/887311261128335423/887325962210005022/Mind_Map_2.jpg?width=835&height=462)
-![Interviews 5 and 6](https://media.discordapp.net/attachments/887311261128335423/887325988583772160/Mind_Map_1.jpg?width=835&height=469)
 ### Interview Results
 - All participants were somewhat concerned about the effects of energy over-consumption and its effects on the planet, particularly the consumption of non-renewable energy sources.
 - All participants believed that more action should be taken to reduce energy consumption, and some participants noted that energy consumption of renewable sources (i.e. coal) would be much more ideal.
@@ -32,7 +29,14 @@ All participants reported not discussing energy conservation to other household 
 ## Questionnaire
 After conducting interviews on participants and the week 8 stand up, the interview results and stand up feedback made it clear that there needed to be a more specific audience being targeted in order to both generate more useful insights, and also to create a technology that is able to adequately address the problem space. Following this information, more research was conducted and it was concluded that the audience that would require the proposed technology the most were younger individuals typically between the ages of 18-26, and were living in a share house type arrangement. From here, a questionnaire was conducted on individuals who fit both the age group and living arrangement, this questionnaire provided some highly useful insights into how these individuals live in a communal space with others, and how there is great potential for collaboration in reducing energy consumption.
 
+https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Questionnaire.docx
 
+![Questionnaire Results 1](https://media.discordapp.net/attachments/887311261128335427/889153514297778276/unknown.png)
+![Questionnaire Results 2](https://media.discordapp.net/attachments/887311261128335427/889153542974218320/unknown.png)
+![Questionnaire Results 3](https://media.discordapp.net/attachments/887311261128335427/889153571814268948/unknown.png)
+![Questionnaire Results 4](https://media.discordapp.net/attachments/887311261128335427/889153596518723614/unknown.png)
+![Questionnaire Results 5](https://media.discordapp.net/attachments/887311261128335427/889153626516389948/unknown.png)
+![Questionnaire Results 6](https://media.discordapp.net/attachments/887311261128335427/889153649916403792/unknown.png)
 
 ## Observations
 With significant increases in population growth and technological advancement in the last century, it is only logical to expect that energy production would also increase exponentially to meet demand. Additionally, with technological advancements and the vast availability of energy allowing ubiquitous computing to become a very real concept, consumers have a greater ability to utilise this energy, as well as having technologies that consume energy, more than ever before. Hence, can evidently be seen that the lifestyle of a great majority of the general population has changed significantly, where the use and therefore consumption of energy is now a result of consumers undertaking what would be considered to most as "daily tasks". With this in mind, it is clear that with so much of user surroundings being energy reliant, and thereby consumers being energy reliant, energy usage is not something that will phase out in time, as consumers are simply adapting to their heavily technology based environment. It is partially due to this reason that I believe most consumers see little significance in things such as their electricity bill, as they see it as a given or expected cost, rather than a cost resulting from their actions, and has the ability to be controlled or even reduced with effort.
