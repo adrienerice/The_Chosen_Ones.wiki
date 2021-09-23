@@ -99,6 +99,23 @@ how we might understand the aesthetics of energy through everyday things. For in
 might instant feedback or dawning awareness be expressed in everyday things and activities? How
 might the expression of energy relate to cycles of seasons and daily household rhythms?
 
+The Power-Aware Cord (Figure 4) is a re-design of a common electrical extension strip which
+aims to make the levels of electricity flowing through it visible in use. Most people already have a
+motivation to lower their energy consumption, but the invisibility of electric energy makes it hard
+for them to make the connection between behaviour and consumption. The Cord may be used as a
+sort of ‘tool’ for people to rediscover energy in their homes as well as an ‘ambient display’ for
+people to see at a glance the energy consumption at any given time
+
+
+Big Water, Everyday Water: A Sociotechnical
+Perspective
+The first steps here can involve becoming aware of
+one’s routinised habits and interactions, retrieving them from the wordless background
+of ‘practical consciousness,’ and subjecting them to scrutiny and reflection. In this
+respect, our water diaries worked as a minor ‘water demand management’ tool, with
+several participants recounting their resolve to save water after the exercise, with one
+participant later reporting that his water bill had halved.
+
 
 https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pii/S0921800904003805
 https://www-tandfonline-com.ezproxy.library.uq.edu.au/doi/full/10.1080/10304310500322685
