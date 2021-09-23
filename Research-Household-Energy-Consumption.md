@@ -2,6 +2,104 @@
 The undertaken research has aimed to provide additional insights in relation to the domain being focused on: Energy Conservation Within the Household. Along with the domain research conducted in the first assessment further research has been conducted, including both primary and secondary research:
 
 ## Online Research
+Designing homes for the futurr
+. Based on discussions with medical
+professionals, patients, educators, and homeowners, we
+believe that the home of most value in the future will not
+use technology primarily to automatically control the environment but instead will help its occupants learn how to
+control the environment on their own.
+
+• Live long and healthy lives in their homes
+• Reduce resource consumption
+• Integrate learning into their everyday activity in the home
+
+We want our pervasive technologies to
+empower people with information that helps
+them make decisions; we do not want to strip
+people of their sense of control, which has been
+shown to be psychologically and physically
+debilitating.4
+
+. For instance, on a day when the temperature is predicted to shift from warm to cool,
+the home might determine that the optimal
+cooling strategy is to shut down the AC and
+automatically open a set of blinds and windows
+so as to create an efficient cross breeze
+
+There is a fundamental problem here: the
+more complexity the algorithms consider when
+making decisions, the less transparent those
+decisions will be to the homeowner
+
+light that is either embedded in the window
+frame (for example, a light-emitting diode) or
+projected on the window using display technology (for example, an IBM Everywhere Display6). The home’s embedded sensors and optimization algorithms compute a strategy for
+cooling the home by opening a particular set of
+windows, but they do not proactively implement the strategy.
+In this example, imagine that the light on the
+window subtly illuminates. It does not interrupt the home occupant. When someone in the
+home notices it, he or she knows the light means
+“it might be a good idea to open this window
+right now.” The home thereby unobtrusively
+informs the user of actions that might be taken
+to conserve energy or money. In this way, the
+home teaches the occupant, in an unobtrusive
+way, how to achieve the optimal settings. The
+home can take a similar approach when the
+goal is to improve health or introduce learning
+into everyday life.
+
+Pervasive computing can be used not only to
+motivate behavior but to teach at the moment
+when the behavior is undertaken. Systems that
+automatically make control decisions generally
+miss this opportunity—users can become complacent if the system functions perfectly.
+Although a computer system might try to present the user with educational messages to
+explain the actions it is taking, to do this without interrupting and irritating the user is a challenge. 
+
+they will gradually learn how to efficiently
+control the temperature in the environment in
+sophisticated ways. Occupants will understand
+that lights appear on their windows because it is
+cool enough outside to set up a cross breeze.
+They will also gradually learn how to create a
+cross breeze given the geometry of their house
+and the prevalent wind direction:
+• Using window inlets and outlets that maximize cooling and air flow through the home
+• Understanding how long it will take for cooling to occur
+• Recognizing the best times to establish intake
+air
+• Knowing how to use fans to facilitate crossbreeze cooling
+
+For instance,
+Figure 1c shows a message that could be displayed on a refrigerator door (or on a wearable
+wrist computer) just after the door has been
+closed to encourage awareness of energy conservation. People who are informed that their
+behavior is out of line with community standards will often naturally change their activity;
+in this case, a greater awareness of the need to
+keep the door shut might result
+
+Shove, Comfort, cleanliness, and convenience
+In the
+case of air conditioning, the interplay between
+commercial interests and the development of the
+science of comfort has been decisive. Historically,
+people have been able to make themselves comfortable in many different climates in many different
+ways, but air conditioning implies a trend towards
+global harmonization of indoor climate. The case
+highlights the importance of the translation of science
+into design practice through the development of
+engineering standards and the way in which the airconditioned lifestyle becomes inscribed into buildings
+and technical systems.
+
+STATIC!
+Each design example therefore acted as a probe into the possibilities, exploring spatial and
+temporal parameters and embodying both individually and collectively a range of questions as to
+how we might understand the aesthetics of energy through everyday things. For instance, how
+might instant feedback or dawning awareness be expressed in everyday things and activities? How
+might the expression of energy relate to cycles of seasons and daily household rhythms?
+
+
 https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pii/S0921800904003805
 https://www-tandfonline-com.ezproxy.library.uq.edu.au/doi/full/10.1080/10304310500322685
 http://ri.diva-portal.org/smash/record.jsf?pid=diva2%3A1041797&dswid=293
