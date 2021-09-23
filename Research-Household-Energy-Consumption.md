@@ -2,6 +2,10 @@
 The undertaken research has aimed to provide additional insights in relation to the domain being focused on: Energy Conservation Within the Household. Along with the domain research conducted in the first assessment further research has been conducted, including both primary and secondary research:
 
 ## Online Research
+https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pii/S0921800904003805
+https://www-tandfonline-com.ezproxy.library.uq.edu.au/doi/full/10.1080/10304310500322685
+http://ri.diva-portal.org/smash/record.jsf?pid=diva2%3A1041797&dswid=293
+https://ieeexplore-ieee-org.ezproxy.library.uq.edu.au/stamp/stamp.jsp?tp=&arnumber=1012340
 https://dl-acm-org.ezproxy.library.uq.edu.au/doi/pdf/10.1145/1978942.1979252
 
 This research article provided some critical information relating to 
