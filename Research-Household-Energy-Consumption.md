@@ -2,6 +2,7 @@
 The undertaken research has aimed to provide additional insights in relation to the domain being focused on: Energy Conservation Within the Household. Along with the domain research conducted in the first assessment further research has been conducted, including both primary and secondary research:
 
 ## Online Research
+### Article 1
   Intille, S. (2002). Designing a home of the future. IEEE Pervasive Computing, 1(2), 76–82. https://doi.org/10.1109/MPRV.2002.1012340
 
 In this research article "Designing a Home of the Future" by Stephen S. Intille, the paper discusses the development of pervasive technologies within the home, highlighting how developing pervasive technologies which are aimed empowering and assisting users in their own decision making would be more valuable than pervasive technologies aimed at automatically controlling the environment within the household. This paper points out how stripping users from their sense of control in the use of pervasive technologies has been shown to be psychologically and physically debilitating, ideal pervasive technologies should integrate learning into the everyday activities of users, helping them to learn how to control their household environment on their own.
@@ -12,28 +13,28 @@ Rather than recommending a pervasive technology which simply controls the window
 
 _One insight gained from this research article was how "Pervasive computing can be used not only to motivate behavior but to teach at the moment when the behavior is undertaken. Systems that automatically make control decisions generally miss this opportunity—users can become complacent if the system functions perfectly" (Intille, 2002). With Intilles proposed empowering and assistive pervasive technology for air circulation using wingows, users will gradually learn how to efficiently control the temperature in the environment in sophisticated ways. Occupants will understand that lights appear on their windows because it is cool enough outside to set up a cross breeze. They will also gradually learn how to create a cross breeze given the geometry of their house and the prevalent wind direction: Using window inlets and outlets that maximize cooling and air flow through the home, understanding how long it will take for cooling to occur, recognizing the best times to establish intake air, and knowing how to use fans to facilitate cross-breeze cooling (Intille, 2002)._
 
-
+### Article 2
  Ropke, I. (2005). E. Shove, Comfort, cleanliness and convenience: the social organization of normality, Berg Publishers, Oxford and New York (2003) ISBN 1859736300 224 pp. Ecological Economics, 53(1), 144–145. https://doi.org/10.1016/j.ecolecon.2004.11.005**
 
 In this review article "Comfort, cleanliness and convenience: the social organization of normality, E. Shove, Berg Publishers, Oxford and New York ", Inge Ropke highlights the significance of how certain developments in technologies have influenced the way in which we live, particularly with the technology of air-conditioning. "Historically, people have been able to make themselves comfortable in many different climates in many different ways", however with the introduction of air-conditioning, the concept of comfortability as well as the promotion of air-conditioning being a commercial interest has resulted in a significant shift in household expectations and standards where the air-conditioner has "become inscribed into buildings and technical systems" (Ropke, 2005).
 
 An insight that can be gained from this point in Ropke's review would be that ___
 
-
+### Article 3
   Backlund, S., Gyllenswärd, M., Gustafsson, A., Ilstedt Hjelm, S., Mazé, R., & Redström, J. (2007). STATIC! The Aesthetics of Energy in Everyday Things. In STATIC.
 
 This research article "STATIC! The Aesthetics of Energy in Everyday Things" by Sara Backlund et al., provides some useful information in relation to technologies designed around the concept of energy visualisation and combating the current issue of electricity invisibility, where consumers don't make the connection between behaviour and consumption. This paper highlights the usefulness of presenting instant feedback in everyday things/activities which encourage awareness within the user. One example from the paper was the Power-Aware Cord, which instead of using a typical extension cord which is plugged into the wall, this design utilises a transparent extension cord that allows the user to visualise the electricity. 
 
 One insight gained from this paper would be that ___ 
 
-
+### Article 4
   Sofoulis, Z. (2005). Big Water, Everyday Water: A Sociotechnical Perspective. Continuum (Mount Lawley, W.A.), 19(4), 445–463. https://doi.org/10.1080/10304310500322685
 
 In this article "Big Water, Everyday Water: A Sociotechnical Perspective", by Zoe Sofoulis, the article focuses on the trends of water usage. One point that was highly relevant to the research of this problem space was the effects of a water diary on participants water usage. The paper described how " The first steps here can involve becoming aware of one’s routinized habits and interactions, retrieving them from the wordless background of ‘practical consciousness,’ and subjecting them to scrutiny and reflection". Additionally, this paper explained that several participants reported actively make an effort to conserve water after the experiment concluded, as well as one participant reporting a 50% decrease in their water bill. 
 
 This concept of awareness, feedback, and reflection on existing behaviours and habits has been studied in the domain research for this problem space and cements the idea that an integral part of enabling and encouraging change by creating awareness within the user by bringing their energy consumption behaviours and habits to the forefront. While a water diary would not be considered to be the most efficient way of recording ones actions in order to gain useful feedback, the aspect of recording data for the purpose of meaningful feedback, reflection and criticism will be integral for effectively addressing this problem space. One insight gained from this paper would be that ___ 
 
-
+### Article 5
   Strengers, Y. (2011). Designing eco-feedback systems for everyday life. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 2135–2144. https://doi.org/10.1145/1978942.1979252
 
 This article "Designing Eco-Feedback Systems for Everyday Life", by Yolande Strengers 
@@ -71,14 +72,10 @@ _Co-managing resources and consumption This and other studies have found that ho
 Eighthly,
 _HCI designers can learn from the vast amount of social, cultural and anthropological research discussing how practices change in everyday life [for examples see 19, 20, 32, 39]. These studies report that practices change in relation to past experiences (e.g. growing up in a resource-constrained situation); interactions with family members and peers; and through new technologies entering and exiting the home. Such research provides new directions for eco-feedback systems, including its potential role as a facilitation tool for sharing practical knowledge about alternative ways to conduct practices (such as how to take a short shower, shower less or cool a home without air-conditioning), or for encouraging debate within peer networks about what is normal and necessary. Most importantly, studies of everyday life point to the non-environmental focus of consumption practices [39]. This suggests that in order to alter consumption practices; it might not be useful to focus on consumption or the environment at all. For example, if the goal is to reduce water and energy usage in the laundry, one would first need to understand why people wash laundry frequently (e.g. for reasons of hygiene, brightness, freshness or presentability) [29, 39]. The aim would then be to demonstrate how these desired outcomes can be achieved with fewer resources (or to attempt the more challenging task of questioning these expectations)._
 
-
-  Van Dam, S. S., Bakker, C. A., & van Hal, J. D. M. (2010). Home energy monitors: impact over the medium-term. Building Research and Information : the International Journal of Research, Development and Demonstration, 38(5), 458–469. https://doi.org/10.1080/09613218.2010.494832
-
 ### Online Research Insights
 Users have different levels of adaption and willingness to alter their habits/attitudes, in order to attempt to effectively change the habits and attitudes of these users (particularly when they are effected differently) the technologies should be personalised to the users needs and preferences.
 
 ## Interviews
-
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Interviews.docx
 
 ### Interview Results
