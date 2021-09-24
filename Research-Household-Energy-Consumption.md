@@ -72,9 +72,6 @@ _Co-managing resources and consumption This and other studies have found that ho
 Eighthly,
 _HCI designers can learn from the vast amount of social, cultural and anthropological research discussing how practices change in everyday life [for examples see 19, 20, 32, 39]. These studies report that practices change in relation to past experiences (e.g. growing up in a resource-constrained situation); interactions with family members and peers; and through new technologies entering and exiting the home. Such research provides new directions for eco-feedback systems, including its potential role as a facilitation tool for sharing practical knowledge about alternative ways to conduct practices (such as how to take a short shower, shower less or cool a home without air-conditioning), or for encouraging debate within peer networks about what is normal and necessary. Most importantly, studies of everyday life point to the non-environmental focus of consumption practices [39]. This suggests that in order to alter consumption practices; it might not be useful to focus on consumption or the environment at all. For example, if the goal is to reduce water and energy usage in the laundry, one would first need to understand why people wash laundry frequently (e.g. for reasons of hygiene, brightness, freshness or presentability) [29, 39]. The aim would then be to demonstrate how these desired outcomes can be achieved with fewer resources (or to attempt the more challenging task of questioning these expectations)._
 
-### Online Research Insights
-Users have different levels of adaption and willingness to alter their habits/attitudes, in order to attempt to effectively change the habits and attitudes of these users (particularly when they are effected differently) the technologies should be personalised to the users needs and preferences.
-
 ## Interviews
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Interviews.docx
 
