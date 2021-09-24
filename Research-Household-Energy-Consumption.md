@@ -2,7 +2,9 @@
 The undertaken research has aimed to provide additional insights in relation to the domain being focused on: Energy Conservation Within the Household. Along with the domain research conducted in the first assessment further research has been conducted, including both primary and secondary research:
 
 ## Online Research
-Designing homes for the futurr
+  Intille, S. . (2002). Designing a home of the future. IEEE Pervasive Computing, 1(2), 76–82. https://doi.org/10.1109/MPRV.2002.1012340
+
+In this research article "Designing a Home of the Future" by Stephen S. Intille, the paper discusses the development of pervasive techologies within the home, highlighting how developing pervasive technologies which are aimed at automatically controlling the environment within the househol d 
 . Based on discussions with medical
 professionals, patients, educators, and homeowners, we
 believe that the home of most value in the future will not
@@ -79,49 +81,31 @@ behavior is out of line with community standards will often naturally change the
 in this case, a greater awareness of the need to
 keep the door shut might result
 
-Shove, Comfort, cleanliness, and convenience
-In the
-case of air conditioning, the interplay between
-commercial interests and the development of the
-science of comfort has been decisive. Historically,
-people have been able to make themselves comfortable in many different climates in many different
-ways, but air conditioning implies a trend towards
-global harmonization of indoor climate. The case
-highlights the importance of the translation of science
-into design practice through the development of
-engineering standards and the way in which the airconditioned lifestyle becomes inscribed into buildings
-and technical systems.
 
-STATIC!
-Each design example therefore acted as a probe into the possibilities, exploring spatial and
-temporal parameters and embodying both individually and collectively a range of questions as to
-how we might understand the aesthetics of energy through everyday things. For instance, how
-might instant feedback or dawning awareness be expressed in everyday things and activities? How
-might the expression of energy relate to cycles of seasons and daily household rhythms?
+ Ropke, I. (2005). E. Shove, Comfort, cleanliness and convenience: the social organization of normality, Berg Publishers, Oxford and New York (2003) ISBN 1859736300 224 pp. Ecological Economics, 53(1), 144–145. https://doi.org/10.1016/j.ecolecon.2004.11.005**
 
-The Power-Aware Cord (Figure 4) is a re-design of a common electrical extension strip which
-aims to make the levels of electricity flowing through it visible in use. Most people already have a
-motivation to lower their energy consumption, but the invisibility of electric energy makes it hard
-for them to make the connection between behaviour and consumption. The Cord may be used as a
-sort of ‘tool’ for people to rediscover energy in their homes as well as an ‘ambient display’ for
-people to see at a glance the energy consumption at any given time
+In this review article "Comfort, cleanliness and convenience: the social organization of normality, E. Shove, Berg Publishers, Oxford and New York ", Inge Ropke highlights the significance of how certain developments in technologies have influenced the way in which we live, particularly with the technology of air-conditioning. "Historically, people have been able to make themselves comfortable in many different climates in many different ways", however with the introduction of air-conditioning, the concept of comfortability as well as the promotion of air-conditioning being a commercial interest has resulted in a significant shift in household expectations and standards where the air-conditioner has "become inscribed into buildings and technical systems" (Ropke, 2005).
+
+An insight that can be gained from this point in Ropke's review would be that ___
 
 
-Big Water, Everyday Water: A Sociotechnical
-Perspective
-The first steps here can involve becoming aware of
-one’s routinised habits and interactions, retrieving them from the wordless background
-of ‘practical consciousness,’ and subjecting them to scrutiny and reflection. In this
-respect, our water diaries worked as a minor ‘water demand management’ tool, with
-several participants recounting their resolve to save water after the exercise, with one
-participant later reporting that his water bill had halved.
+  Backlund, S., Gyllenswärd, M., Gustafsson, A., Ilstedt Hjelm, S., Mazé, R., & Redström, J. (2007). STATIC! The Aesthetics of Energy in Everyday Things. In STATIC.
+
+This research article "STATIC! The Aesthetics of Energy in Everyday Things" by Sara Backlund et al., provides some useful information in relation to technologies designed around the concept of energy visualisation and combating the current issue of electricity invisibility, where consumers don't make the connection between behaviour and consumption. This paper highlights the usefulness of presenting instant feedback in everyday things/activities which encourage awareness within the user. One example from the paper was the Power-Aware Cord, which instead of using a typical extension cord which is plugged into the wall, this design utilises a transparent extension cord that allows the user to visualise the electricity. 
+
+One insight gained from this paper would be that ___ 
 
 
-https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pii/S0921800904003805
-https://www-tandfonline-com.ezproxy.library.uq.edu.au/doi/full/10.1080/10304310500322685
-http://ri.diva-portal.org/smash/record.jsf?pid=diva2%3A1041797&dswid=293
-https://ieeexplore-ieee-org.ezproxy.library.uq.edu.au/stamp/stamp.jsp?tp=&arnumber=1012340
-https://dl-acm-org.ezproxy.library.uq.edu.au/doi/pdf/10.1145/1978942.1979252
+  Sofoulis, Z. (2005). Big Water, Everyday Water: A Sociotechnical Perspective. Continuum (Mount Lawley, W.A.), 19(4), 445–463. https://doi.org/10.1080/10304310500322685
+
+In this article "Big Water, Everyday Water: A Sociotechnical Perspective", by Zoe Sofoulis, the article focuses on the trends of water usage. One point that was highly relevant to the research of this problem space was the effects of a water diary on participants water usage. The paper described how " The first steps here can involve becoming aware of one’s routinized habits and interactions, retrieving them from the wordless background of ‘practical consciousness,’ and subjecting them to scrutiny and reflection". Additionally, this paper explained that several participants reported actively make an effort to conserve water after the experiment concluded, as well as one participant reporting a 50% decrease in their water bill. 
+
+This concept of awareness, feedback, and reflection on existing behaviours and habits has been studied in the domain research for this problem space and cements the idea that an integral part of enabling and encouraging change by creating awareness within the user by bringing their energy consumption behaviours and habits to the forefront. While a water diary would not be considered to be the most efficient way of recording ones actions in order to gain useful feedback, the aspect of recording data for the purpose of meaningful feedback, reflection and criticism will be integral for effectively addressing this problem space. One insight gained from this paper would be that ___ 
+
+
+  Strengers, Y. (2011). Designing eco-feedback systems for everyday life. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 2135–2144. https://doi.org/10.1145/1978942.1979252
+
+This article "Designing Eco-Feedback Systems for Everyday Life", by Yolande Strengers 
 
 This research article provided some critical information relating to 
 The
@@ -499,9 +483,6 @@ expectations of normality.
 
 
   Van Dam, S. S., Bakker, C. A., & van Hal, J. D. M. (2010). Home energy monitors: impact over the medium-term. Building Research and Information : the International Journal of Research, Development and Demonstration, 38(5), 458–469. https://doi.org/10.1080/09613218.2010.494832
-
-https://reductionrevolution.com.au/blogs/how-to/check-measure-electricity-usage
-https://reductionrevolution.com.au/products/smart-energy-monitor-app
 
 ### Online Research Insights
 Users have different levels of adaption and willingness to alter their habits/attitudes, in order to attempt to effectively change the habits and attitudes of these users (particularly when they are effected differently) the technologies should be personalised to the users needs and preferences.
