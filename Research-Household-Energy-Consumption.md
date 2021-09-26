@@ -48,8 +48,6 @@ In relation to the previous point, the article states that "disinterest occurs d
 
 When considering the target audience for this design space, which was initially household members in general, this article highlighted some important points which raised the question of whether this target audience was niche enough. The article described that while ecofeedback is beneficial for everyone, only specific users would find ecofeedback technologies useful and would regularly use them. Additionally, as seen with typical family households the article found that users who were interested in feedback may not dominate household consumption, this could be seen where teenagers who do not have the responsibility of energy consumption, as well as users who undertook high energy consuming practices (i.e. daily tasks like cooking, laundry, etc), were typically disinterested in the feedback. The article explained that "Users managing their own energy or water supply systems are more likely to co-manage their resources and consumption" (Strengers, 2011). From this information, it was concluded that in order to design and develop a technology that more effectively addresses the issues in this problem space, a more specific target audience was required, this target audience was narrowed down to: **Environmentally aware individuals between the ages of 18-28 living in shared housing/communal living space with other like-minded individuals.** 
 
-### Research Summary
-
 
 ## Interviews
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Interviews.docx
