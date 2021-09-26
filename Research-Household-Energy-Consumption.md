@@ -55,6 +55,8 @@ When considering the target audience for this design space, which was initially 
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Interviews.docx
 
 ### Interview Results
+During the research phase, interviews were conducted on 6 participants in order to gain insights that would be relevant to the domain and the problem space. The questions mainly revolved around energy consumption concerns in relation to the environment/the planet, individual energy consumption habits, and access to information relating to their energy consumption. Participants came from a variety of different household conditions (i.e. some from large family households, some living alone), and the age group varied considerably (16-65).
+
 - All participants felt that current global energy consumption was a concern
 - All participants were concerned about the effects of energy over-consumption and its effects on the planet, particularly the consumption of non-renewable energy sources, level of concern varied with each participant.
 - All participants believed that more action should be taken to reduce energy consumption, and some participants noted that energy consumption of renewable sources (i.e. coal) would be much more ideal.
