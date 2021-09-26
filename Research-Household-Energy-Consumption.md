@@ -82,6 +82,24 @@ https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption
 ## Questionnaire Results
 After conducting interviews on participants, as well as the feedback from the week 8 stand up, and further conducted research, it was made clear that the current target audience was not focused or narrow enough in order to both generate more useful insights, and also to create a technology that is able to adequately address the problem space. Hence, for this second lot of primary research intake, participants were within a much smaller age group (18-26) as well as participants also all living in shared housing/communal living space conditions. The justification for these participant requirements were because firstly, the large majority of people living in shared housing/communal living space conditions were young adults, often students. Secondly, in the conducted research it was found that users managing their own energy or water supply systems were more likely to co-manage their resources and consumption" (Strengers, 2011). Additionally, it has been seen that in family households that individuals such as children often felt no responsibility in conserving energy, therefore it seemed most appropriate to focus this questionnaire towards participants who were more likely to feel responsible for managing their energy consumption. Overall, this questionnaire provided some highly useful insights into how participants live in a communal space with others.
 
+It should be noted that 30% of participants (3 males) live together in one share house and have been close friends since high school, thus potentially skewing the data and inaccurately conveying the reality of some aspects of typical share houses.
+- There is a mix of participants who cook often with their other share house members, and participants who often/mostly do not.
+- There is a mix of participants who do laundry with their other share house members, and participants who do their own laundry at their own volition, most participants reported ensuring full loads of laundry.
+- 60% of participants always use the dryer for drying clothes, 30% of participants either rarely or never use the dryer.
+- All participants either rarely or never use the heater
+- 80% of participants regularly use the air-conditioner
+- All participants use the fan very often or all the time
+- All participants use streaming media very often or all the time
+- 80% of participants rarely or never watch streaming media with other share house members and prefer watching alone
+- 70% of participants have an appliance in their room that in a family household would be considered communal
+- All participants rarely or never discuss energy conservation with other share house members
+- 60% of participants regularly use the dishwasher, while the other 40% of participants never use one
+- 50% of participants had showers under 5 minutes, reporting that other share house members have significantly longer showers
+- 80% of participants think their other share house members could be doing somewhat or a lot better in conserving energy
+- 50% of participants are not very communicative or collaborative with their other share house members.
+
+
+### Questionnaire Insights
 ![Questionnaire Results 1](https://media.discordapp.net/attachments/887311261128335427/889153514297778276/unknown.png)
 
 This first pie chart is displaying how often questionnaire participants would cook with their household members. For the majority of participants A total of 60% reported cooking either often or very often with their household members.
