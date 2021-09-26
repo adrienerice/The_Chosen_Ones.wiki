@@ -48,14 +48,24 @@ In relation to the previous point, the article states that "disinterest occurs d
 
 When considering the target audience for this design space, which was initially household members in general, this article highlighted some important points which raised the question of whether this target audience was niche enough. The article described that while ecofeedback is beneficial for everyone, only specific users would find ecofeedback technologies useful and would regularly use them. Additionally, as seen with typical family households the article found that users who were interested in feedback may not dominate household consumption, this could be seen where teenagers who do not have the responsibility of energy consumption, as well as users who undertook high energy consuming practices (i.e. daily tasks like cooking, laundry, etc), were typically disinterested in the feedback. The article explained that "Users managing their own energy or water supply systems are more likely to co-manage their resources and consumption" (Strengers, 2011). From this information, it was concluded that in order to design and develop a technology that more effectively addresses the issues in this problem space, a more specific target audience was required, this target audience was narrowed down to: **Environmentally aware individuals between the ages of 18-28 living in shared housing/communal living space with other like-minded individuals.** 
 
+### Research Summary
+
 
 ## Interviews
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Interviews.docx
 
 ### Interview Results
-- All participants were somewhat concerned about the effects of energy over-consumption and its effects on the planet, particularly the consumption of non-renewable energy sources.
+- All participants felt that current global energy consumption was a concern
+- All participants were concerned about the effects of energy over-consumption and its effects on the planet, particularly the consumption of non-renewable energy sources, level of concern varied with each participant.
 - All participants believed that more action should be taken to reduce energy consumption, and some participants noted that energy consumption of renewable sources (i.e. coal) would be much more ideal.
+- All participants displayed an adequate understanding of how the consumption of non-renewables was bad for the planet.
 - Participants who had more/sole responsibility paying the electricity bill were typically more active thinkers in relation to conserving energy when undertaking daily tasks/living in the household. In comparison, participants who had no responsibility paying the electricity bill said that they did not think about how their actions could reduce energy consumption within the household.
+- All participants reported having no other electricity data available to them beyond what is provided on their electricity bill.
+- Multiple participants reported that they did not understand most of the concepts presented in their electricity bill, notably the concept of kilowatts as the metric for electricity consumption.
+- Most participants explained that they were only concerned with the total cost number presented in the electricity bill, and that the remainder of the information had little meaning or significance to them.
+- Features they would like to see when viewing energy consumption commonly included: Cost per appliance, ideal usage, easily interpretable graphs for daily usage as well as historical data, what appliances are used the most/use the most electricity.
+- All participants felt that having access to the features listed above would drive them and their household to change their consumption habits. This was because participants felt that they would view these features more often and develop a habit of checking and hence acting upon the information more often as the information is easily accessible and easy to interpret, thereby developing healthier habits towards energy consumption. Additionally money = motivation.
+- Most participants reported not discussing energy consumption in the household as a serious or detailed topic, citing phrases like "Turn off the light" as the most detailed discussion in relation to their consumption.
 
 ### Interview Insights
 While all participants did not think current energy consumption was acceptable in todays world, as well as all participants exclaiming that there is not enough action taken to reduce energy consumption, when asked about their own personal efforts to conserve energy within the household some participants reported minimal efforts, while others reported what would be considered habitual or rational efforts such as turning off lights in unused rooms. This supports the idea that energy conservation efforts by most household members, regardless of age, are done out of habit or routine, rather than conscious motivation to conserve energy. **This is further supported by the journal article by REFERENCE which was featured in the undertaken domain research, explaining that **
