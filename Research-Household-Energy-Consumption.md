@@ -100,29 +100,40 @@ It should be noted that 30% of participants (3 males) live together in one share
 
 
 ### Questionnaire Insights
+
 ![Questionnaire Results 1](https://media.discordapp.net/attachments/887311261128335427/889153514297778276/unknown.png)
 
-This first pie chart is displaying how often questionnaire participants would cook with their household members. For the majority of participants A total of 60% reported cooking either often or very often with their household members.
+- The pie chart above displays how often questionnaire participants would cook with their household members. For the majority of participants A total of 60% reported cooking either often or very often with their household members. For the participants who often cooked and did laundry with their other share house members, all of these participants had developed a close relationship with their share house members, and so it would make sense for these participants to do these tasks "together" similar to  family dynamic.
 
 ![Questionnaire Results 2](https://media.discordapp.net/attachments/887311261128335427/889153542974218320/unknown.png)
 
-This second pie chart is displaying how often questionnaire participants would do their laundry with other members of their household, or if they would do their laundry alone (inevitably costing more money due to an increase in loads of washing being done). It can be seen that there is a reasonably large split between household members doing their laundry with other household members (putting it altogether) with a total of 40%, with the next largest percentage of 30% coming from participants who reported never putting their laundry with other household members, and doing their laundry individually. 
+The pie chart above displays how often questionnaire participants would do their laundry with other members of their household, or if they would do their laundry alone (inevitably costing more money due to an increase in loads of washing being done). It can be seen that there is a reasonably large split between household members doing their laundry with other household members (putting it altogether) with a total of 40%, with the next largest percentage of 30% coming from participants who reported never putting their laundry with other household members, and doing their laundry individually. 
 
 ![Questionnaire Results 3](https://media.discordapp.net/attachments/887311261128335427/889153571814268948/unknown.png)
 
-This third pie chart is displaying how often questionnaire participants watch streaming media (i.e. Netflix, Tv, etc) with other household members. For the majority, 70% of participants reported watching streamed media with household members not very often, or never, with only 20% of participants watching streamed media with their household members on a regular basis. This implies for the great majority, participants prefer being able to watch what they like alone, not communally. 
+The pie chart above displays how often questionnaire participants watch streaming media (i.e. Netflix, Tv, etc) with other household members. For the majority, 70% of participants reported watching streamed media with household members not very often, or never, with only 20% of participants watching streamed media with their household members on a regular basis. This implies for the great majority, participants prefer being able to watch what they like alone, not communally. 
 
 ![Questionnaire Results 4](https://media.discordapp.net/attachments/887311261128335427/889153596518723614/unknown.png)
 
-This fourth pie chart is displaying whether participants had an appliance(s) in their room that would typically be regarded as a communal appliance, for the majority, 70% of participants reported YES to having at least appliance, typically a TV, and in some cases a bar fridge.
+The pie chart above displays whether participants had an appliance(s) in their room that would typically be regarded as a communal appliance, for the majority, 70% of participants reported YES to having at least appliance, typically a TV, and in some cases a bar fridge.
+
+- There was a relatively large number of participants (60%) who reported **always** using the dryer for drying clothes, this insinuates that within this household using the dryer has become normalised or standard practice when drying clothes as opposed to using a hanging clothes drying rack. This was a particularly interesting because while using a clothes dryer is less time consuming than letting the clothes air dry, it is still time consuming (taking approximately 1 hour in a dryer as opposed to 2-4 hours for air drying) as well as dryers using a significant amount of energy. Dryers are one of the biggest sources of energy consumption, and so the design of this problem space could potentially bring to focus the energy required in using a dryer and attempt to reduce the use of dryers.
+
+- There was a large number of participants (80%) who reported regularly using the air-conditioner, additionally, all participants reported using the fan almost all the time in their home, both statistics are of great significance. While one would argue that global warming has a part to play in the preference of using an air-conditioner and/fan over not using one, as seen in the research article by Ropke "Historically, people have been able to make themselves comfortable in many different climates in many different ways", however with the introduction of air-conditioning, the concept of comfortability as well as the promotion of air-conditioning being a commercial interest has resulted in a significant shift in household expectations and standards where the air-conditioner has "become inscribed into buildings and technical systems" (Ropke, 2005). This point is highly relevant to the findings of this questionnaire, as it has been clearly seen how the use of cooling appliances like fans and air-conditioners have become standard practice in all participant homes. This information provides a great opportunity to focus on changing the behaviours and habits so that users do not feel the need to constantly use these appliances as if they were inscribed into their home. In relevance to this, the concepts discussed by Intille in relation to developing pervasive technologies to assist users in decision making, where participants would open windows to create cross breeze with the assistance of pervasive technologies, is a great example of one approach that could be taken to address this particular questionnaire finding.    
 
 ![Questionnaire Results 5](https://media.discordapp.net/attachments/887311261128335427/889153626516389948/unknown.png)
-
-This fifth pie chart is displaying the degree in which participants felt their household members were ensuring that unused areas consumed minimal energy. 80% of participants reported that the efforts made by their household members were reasonable, or could be better. This shows that most participants felt that there could be some improvement to collaborative energy conservation efforts.
-
 ![Questionnaire Results 6](https://media.discordapp.net/attachments/887311261128335427/889153649916403792/unknown.png)
 
-This sixth pie chart displays how communicative and collaborative participants thought their other household members were. With 50% of participants reporting that communication and collaboration was either non-existent or very minimal. It should be noted that the 30% of participants who reported their communication and collaboration to be very good, were all from the same share house and were all very close friends, thereby skewing the data. In many share house cases individuals do not have this type of relationship with their household members, and so typically collaboration and communication is not to this level. 
+- Many questions in this questionnaire brought to light how non-communicative and non-collaborative many typical share house environments are. Beyond the question that found 50% of participants not feeling very communicative or collaborative with their other share house members, much of the results from several questions indicate that the lack of communication and collaboration between share house members has had negative effects on many aspects of the household. As an example, despite many participants reporting their lack of communication and collaboration with others, 80% of participants think their other share house members could be doing somewhat or a lot better in conserving energy, what is more concerning is that all participants rarely or never discuss energy conservation with other share house members. This begs the question: "If participants aren't happy with their households efforts to conserve energy, why is there no attempt to collaborate, converse, or discuss these issues with members of the household in order to bring meaningful change?" This could be due to relationship barriers between members, as having these types of conversations where efforts to conserve energy are criticised, are indeed tough to have with people you aren't close with. From this information there is great potential that when designing for this problem space, a heavy focus on communication, collaboration and bringing share house members closer together would be hugely beneficial. 
+
+
+
+
+
+
+
+
+
 
 
 ## Observations
