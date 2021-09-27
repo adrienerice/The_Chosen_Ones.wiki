@@ -48,6 +48,16 @@ In relation to the previous point, the article states that "disinterest occurs d
 
 When considering the target audience for this design space, which was initially household members in general, this article highlighted some important points which raised the question of whether this target audience was niche enough. The article described that while ecofeedback is beneficial for everyone, only specific users would find ecofeedback technologies useful and would regularly use them. Additionally, as seen with typical family households the article found that users who were interested in feedback may not dominate household consumption, this could be seen where teenagers who do not have the responsibility of energy consumption, as well as users who undertook high energy consuming practices (i.e. daily tasks like cooking, laundry, etc), were typically disinterested in the feedback. The article explained that "Users managing their own energy or water supply systems are more likely to co-manage their resources and consumption" (Strengers, 2011). From this information, it was concluded that in order to design and develop a technology that more effectively addresses the issues in this problem space, a more specific target audience was required, this target audience was narrowed down to: **Environmentally aware individuals between the ages of 18-28 living in shared housing/communal living space with other like-minded individuals.** 
 
+### Article 6
+  Rogers, Y. (2006). Moving on from Weiser’s Vision of Calm Computing: Engaging UbiComp Experiences. UbiComp 2006: Ubiquitous Computing, 404–421. https://doi.org/10.1007/11853565_24
+
+UbiComp: convenient, comfortable, informed.
+Three main themes: Awareness, ambient intelligence, monitoring/tracking
+
+_It is impossible to develop an AI that can determine the feelings and needs of users, more simple ubicomp systems have been implemented that can offer relevant information at opportune moment (reminding and recommending to us things that are considered useful or important)._
+
+_Proposes an ubicomp technology that is designed not to do things for people,  but to engage them more actively in what they currently do. Engaged living, designed to enable people to do what they want, need, or even never considered before by acting in the environment. Instead of embedding pervasive computing everywhere in the environment it considers how ubicomp technologies can be created as ensembles or ecologies of resources, that can be mobile and/or fixed, to  serve specific purposes and be situated in particular places. Furthermore, it argues that people rather than computers, should take the initiative  to be constructive, creative, and ultimately, in control of their interactions with the world, in novel and extensive ways._
+
 
 ## Interviews
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Interviews.docx
