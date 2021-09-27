@@ -1,12 +1,27 @@
-##  Overview
-Design
-* How are you conceptualising the problem/opportunity space?
+#  Overview
+## Conceptualisation of the problem/opportunity space
+Users understand that in order to operate things such as appliances, energy must be used, but because energy is not inherently visible and is not seen as it is used, energy as a concept is one that remains in the back of the minds of users. Additionally, because appliances are not manufactured or designed to provide feedback (which would make energy a more visible concept), the ever-changing socio-cultural expectations and trends of energy consumption do not get challenged. These two main points along with the conducted research are what will form the conceptualisation of the design opportunity presented in this problem space. 
+
+### Energy Visibility
+The first concept that this design will address is the concept of energy visibility. As discussed throughout the research, the invisibility of energy has resulted in a disconnect between user behaviour and energy consumption, hence the concept of energy visibility aims to do exactly this, make energy visible so that users can make the connection between their behaviour and their energy consumption. Additionally, the concept of energy visibility aims to address the issue of awareness, also discussed in the conducted research, where the awareness of ones habits and actions, would be integral in order to motivate change within the user, therefore logically with an increase of energy visibility should come increased user awareness. The concept of awareness will be discussed in more detail below with energy feedback, as this concept is highly relevant to energy feedback. 
+
+
+
+### Energy feedback:
+The second concept this design will address is the concept of energy feedback. As discussed throughout the research, ___
+
+### Collaboration Opportunities
+The third concept this design will address is the concept of collaboration
+
+### Alternative Actions and Behaviours
+The fourth concept this design will address is the concept of alternative actions and behaviours
+
+
+
 * How are users conceptualising it?
 * How do existing “solutions” conceptualise it?
 * What alternative conceptualisations have you entertained?
-* Vagueness is the enemy of design
-* Your ability to do well will depend on how well you understand the
-domain you are working in
+
 * To get specific, you need users’ experiences—stories, accounts, specific
 problems
 * To reduce the vagueness, develop concrete scenarios—people, places,
