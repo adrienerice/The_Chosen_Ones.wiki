@@ -122,15 +122,3 @@ It should be noted that 30% of participants (3 males) live together in one share
 ![Questionnaire Results 6](https://media.discordapp.net/attachments/887311261128335427/889153649916403792/unknown.png)
 
 - Many questions in this questionnaire brought to light how non-communicative and non-collaborative many typical share house environments are. Beyond the question that found 50% of participants not feeling very communicative or collaborative with their other share house members, much of the results from several questions indicate that the lack of communication and collaboration between share house members has had negative effects on many aspects of the household. As an example, despite many participants reporting their lack of communication and collaboration with others, 80% of participants think their other share house members could be doing somewhat or a lot better in conserving energy, what is more concerning is that all participants rarely or never discuss energy conservation with other share house members. This begs the question: "If participants aren't happy with their households efforts to conserve energy, why is there no attempt to collaborate, converse, or discuss these issues with members of the household in order to bring meaningful change?" This could be due to relationship barriers between members, as having these types of conversations where efforts to conserve energy are criticised, are indeed tough to have with people you aren't close with. From this information there is great potential that when designing for this problem space, a heavy focus on communication, collaboration and bringing share house members closer together would be hugely beneficial. 
-
-
-
-
-
-
-
-
-
-
-
-## Observations
