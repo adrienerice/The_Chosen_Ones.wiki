@@ -102,12 +102,9 @@ It should be noted that 30% of participants (3 males) live together in one share
 ### Questionnaire Insights
 
 ![Questionnaire Results 1](https://media.discordapp.net/attachments/887311261128335427/889153514297778276/unknown.png)
-
-- The pie chart above displays how often questionnaire participants would cook with their household members. For the majority of participants A total of 60% reported cooking either often or very often with their household members. For the participants who often cooked and did laundry with their other share house members, all of these participants had developed a close relationship with their share house members, and so it would make sense for these participants to do these tasks "together" similar to  family dynamic.
-
 ![Questionnaire Results 2](https://media.discordapp.net/attachments/887311261128335427/889153542974218320/unknown.png)
 
-- The pie chart above displays how often questionnaire participants would do their laundry with other members of their household, or if they would do their laundry alone (inevitably costing more money due to an increase in loads of washing being done). It can be seen that there is a reasonably large split between household members doing their laundry with other household members (putting it altogether) with a total of 40%, with the next largest percentage of 30% coming from participants who reported never putting their laundry with other household members, and doing their laundry individually. 
+- The first pie chart above displays how often questionnaire participants would cook with their household members. For the majority of participants A total of 60% reported cooking either often or very often with their household members. For the participants who often cooked and did laundry with their other share house members, all of these participants had developed a close relationship with their share house members, and so it would make sense for these participants to do these tasks "together" similar to  family dynamic. For the second pie chart which displays how often participants would do their laundry with other share house members, or if they would do their laundry alone (inevitably costing more money due to an increase in loads of washing being done). It can be seen that there is a reasonably large split between household members doing their laundry with other household members (putting it altogether) with a total of 40%, with the next largest percentage of 30% coming from participants who reported never putting their laundry with other household members, and doing their laundry individually. 
 
 ![Questionnaire Results 3](https://media.discordapp.net/attachments/887311261128335427/889153571814268948/unknown.png)
 
