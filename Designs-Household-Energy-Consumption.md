@@ -5,18 +5,21 @@ Users understand that in order to operate things such as appliances, energy must
 ### Energy Visibility by Feedback
 The first concept that this design will address is the concept of energy visibility. As discussed throughout the research, the invisibility of energy has resulted in a disconnect between user behaviour and energy consumption, hence the concept of energy visibility aims to do exactly this, make energy visible so that users can make the connection between their behaviour and their energy consumption. Additionally, the concept of energy visibility aims to address the issue of awareness, also discussed in the conducted research, where the awareness of ones habits and actions, would be integral in order to motivate change within the user, therefore logically with an increase of energy visibility should come increased user awareness. 
 
-
+_Para_
 
 ### Recommendations for Alternative Behaviors and Practices
 The third concept this design will address is the concept of alternative recommendations in order to prompt users to undertake actions or perform tasks which are more energy efficient alternatives to what is currently being done. From the research it was discussed that in order to be more effective at changing user behaviours and habits, energy visibility and feedback should be accompanied by recommendations that are easily actionable by the user, otherwise the user is simply presented with more detailed and understandable data, but are not sure what to do with the information. 
 
+_Para_
+
+### Alternative Conceptualisations
 One alternative conceptualisation entertained in the process of coming up with an effective design was the conceptualisation of energy consumption through an inanimate object in combination with an interactive interface. As discussed in the conducted research, the use of traffic light visuals on users had a positive effect on their efforts to conserve energy due to its obvious and recognisable colour scheme (Strengers, 2011). Additionally, in the previously conducted domain research, the concept of the smart light, which utilities a range of different colors to convey various things (i.e. appropriate times to carry out energy intensive tasks like laundry, or conveying energy consumption using the traffic light analogy). The idea of the smart light, and the concept of using an inanimate object to display information in a way that can be easily understood by users just by using colors seemed like a creative and effective way to relay information to users. However, there were several issues identified with this approach:
 - Using the inanimate lighting object on its own would be unable to provide detailed energy consumption information like historical data. 
 - Combining the inanimate lighting object with an interactive interface seemed counter intuitive as users must refer to two pieces of technology in order to receive information, as well as the inanimate lighting object potentially making the interactive interface obsolete or not useful in the eyes of users.
 - The inanimate lighting object itself cannot provide recommendations for alternative behaviours or practices that would be more efficient. 
 
 
-
+### TO DO
 * How are users conceptualising it?
 * How do existing “solutions” conceptualise it?
 
