@@ -43,9 +43,13 @@ For the initial design of the proposed mobile application/technology that will b
 
 ## Low-Fidelity Sketches/Prototypes
 ### Initial Sketches of Mobile Application
-
+![Main Screens Initial Low Fidelity Prototype ](https://media.discordapp.net/attachments/887311261128335427/893836682816798730/image0.jpg?width=371&height=494)
 ![Secondary designs](https://media.discordapp.net/attachments/887311261128335427/887562952566255686/image0.jpg?width=373&height=497)
 
+![](https://media.discordapp.net/attachments/887311261128335427/893837073134530600/image0.jpg)
+![](https://media.discordapp.net/attachments/887311261128335427/893837018340139038/image0.jpg)
+![](https://media.discordapp.net/attachments/887311261128335427/893836960890761236/image0.jpg)
+![](https://media.discordapp.net/attachments/887311261128335427/893836894717222962/image0.jpg)
 
 ### Inspiration - Battery Usage and Breakdown by Application
 ![Phone battery usage and usage by app](https://media.discordapp.net/attachments/691589895483031614/887308136548032512/image1.png?width=279&height=497)
