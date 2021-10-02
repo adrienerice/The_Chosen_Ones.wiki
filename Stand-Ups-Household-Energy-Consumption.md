@@ -1,4 +1,5 @@
 # Week 8 Stand-Up
+## Presentation
 Hi everyone, so my groups common is ubiquitous computing or ubicomp, and my specific domain of focus that will relate to this common domain will be the domain of energy conservation within the household.
 
 With increased population growth and access to technologies which use energy (I.e. ubicomp), energy use and consumption has become a part of most people’s daily lives. The issue that I will be focusing on is the now deeply embedded habits and attitudes of consumers towards energy consumption. Where consumers now see the cost of energy as expected and have no motivation to do anything about it. 
@@ -16,3 +17,6 @@ The purpose of this feature would be to evolve this application from a simple mo
 Over the course of the next week I hope to evolve this profile feature into something more concrete in preparation for the interim prototype.
 
 ## Week 8 Feedback
+- Alex explained that the target audience was not niche enough, and that it would be too difficult to design a technology that can cater towards such a generalised audience like the proposed: Any household with multiple members. This was due to several reasons, one of which was the fact that individuals all have different motivations (or lack of motivation) towards conserving energy, and simply targeting all households would not be an effective way of addressing the problem space if majority of the target users don't care about the environment or don't are about conserving energy.
+- Recommendation of looking into shared housing, student living and renters in order to find a narrower target audience who care about what the technology has to offer.
+- Relating to the current socio-cultural expectations for energy consumption and practices, Alex also made the point that with energy prices being the cheapest they've ever been, and a deeply engrained acceptance towards paying for energy, providing an effective solution has proven to be quite difficult, particularly if the technology aims to simply provide information to the user, it needs to go beyond that.
