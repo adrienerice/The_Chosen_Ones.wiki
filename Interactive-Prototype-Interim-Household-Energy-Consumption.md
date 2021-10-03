@@ -1,4 +1,7 @@
 # Interactive Prototype Interim (Low-Fidelity)
+## Overview
+
+## Low Fidelity Prototype
 
 ## Low Fidelity Prototype Evaluation Methods
 After designing the low-fidelity prototype, two evaluation methods were chosen and undertaken in order to gain insights and feedback into the design in order to make improvements. The two evaluation methods chosen for the low-fidelity prototype were: A TAM Survey (Technology Acceptance Model), and A Design Walkthrough. TAM was chosen because it focuses on technology acceptance from the perception of the user, this information is extremely important for determining whether users would realistically adopt the technological concept that the prototype is trying to portray. Design Walkthrough was chosen because it focuses on design effectiveness and assists in identifying flaws within the design or areas that the design does not currently address, this is extremely important for the low-fidelity prototype as major design flaws need to be identified early in the design process so that they can be corrected.
