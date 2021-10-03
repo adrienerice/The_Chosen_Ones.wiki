@@ -48,7 +48,6 @@ The battery usage section in the settings of a typical iPhone was used as inspir
 From the written design conceptualisations initial sketches of some of the main features were drafted, with the current energy usage feature (top sketch) and the statistical breakdown feature (bottom sketch) can be seen below. For the current energy use feature a line graph was sketched to display the levels of energy consumption throughout the day, this visual is relatively easy to understand and provides the user with clear information about their energy use (i.e. when spikes have occurred). For the statistical breakdown feature a pie chart was sketched which contains a breakdown of total energy usage by appliance, this visual is very easy to understand and allows the user to easily identify which appliances heavily consume energy, which ones do not, which appliances have the ability to be cut back on energy use, etc. This basic visual provides the user with an abundance of useful information. Additionally, this sketch also has a "members of the household" visual where it can be seen that this household has 4 members. This feature can be expanded to display individual consumption for even more useful insights.
 
 ![Main Screens Initial Low Fidelity Prototype ](https://media.discordapp.net/attachments/887311261128335427/893836682816798730/image0.jpg?width=371&height=494)
-
 ![Secondary designs](https://media.discordapp.net/attachments/887311261128335427/887562952566255686/image0.jpg?width=373&height=497)
 
 ### Revised Sketches of Mobile Application Design
