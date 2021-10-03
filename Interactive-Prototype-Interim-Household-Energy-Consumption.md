@@ -6,6 +6,9 @@ After designing the low-fidelity prototype, two evaluation methods were chosen a
 ### TAM
 A TAM survey or Technology Acceptance Model is a quantitative evaluation method that focuses on the acceptability of a technology design.  The evaluation method conductor will run through the prototype and explain its core purpose and rationale, with the participants then presented with several questions in relation to the participants perception of usability and acceptance of the technology. Each question is rated from 1-4, where 1 is highly disagree and 4 is highly agree.
 
+### TAM Results
+### TAM Insights
+
 
 ### Design Walkthrough
 A design walkthrough is a qualitative evaluation method that focuses on the usability of a technology design. In a design walkthrough the participant will be presented with a prototype and complete tasks under the observation of the designer. The designer will ask the participant questions throughout the walkthrough in order to gain insights. The tasks undertaken by the participant as well as questions asked by the designer, should be relevant to the design and should aim to get as much information as possible in relation to the design’s effectiveness.
@@ -34,6 +37,9 @@ Tasks:
 -	Navigate to an area of the interface which shows which household members are currently home
 -	Identify the tabs which display ideas, as there are multiple (2).
 -	Navigate to an area of the interface that shows which appliances are currently in use
+
+### Design Walkthrough Results
+### Design Walkthrough Insights
 
 
 https://sigma.nursingrepository.org/bitstream/handle/10755/335648/1_Yoho_M_p64333_1.pdf?sequence=1&isAllowed=y
