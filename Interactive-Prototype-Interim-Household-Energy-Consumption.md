@@ -12,21 +12,20 @@ A design walkthrough is a qualitative evaluation method that focuses on the usab
 
 The choice of conducting a design walkthrough to evaluate this low fidelity prototype was made because 
 
-Instructions: 
 The designer should first ensure that its users/participants for this activity are familiar with the purpose of the prototype, so a brief overview of what the prototype aims to do and the rationale behind it should be explained to the participant prior to the design walkthrough being conducted.
 Ask the participant to complete each task (below) one at a time, and for each task ask a series of questions. It should be noted that for each task some questions will be more or less relevant than others, therefore the designer should choose questions most appropriate for each task:
 Traditional questions to ask during each task:
-•	Do you understand how to start the task?
-•	Is the control/direction to take conspicuous/clearly visible?
-•	Do you know which control/direction is the correct one?
-•	Was there feedback to indicate you completed (or did not complete) the task?
+-	Do you understand how to start the task?
+-	Is the control/direction to take conspicuous/clearly visible?
+-	Do you know which control/direction is the correct one?
+-	Was there feedback to indicate you completed (or did not complete) the task?
 
 More questions you may ask for more insight into the learnability and usability of the interface:
-•	What was the hardest process/step in completing this task? Why?
-•	What basic knowledge and expectations do you think users should have when learning how to navigate through this process? 
-•	What processes/steps can be improved?
-•	What system's responses can be improved?
-•	What is working well and what isn’t working well for you?
+-	What was the hardest process/step in completing this task? Why?
+-	What basic knowledge and expectations do you think users should have when learning how to navigate through this process? 
+-	What processes/steps can be improved?
+-	What system's responses can be improved?
+-	What is working well and what isn’t working well for you?
 
 Tasks:
 -	From the Home tab (currently on), identify the menu button and navigate to the ideas tab
