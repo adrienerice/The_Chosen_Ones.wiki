@@ -1,4 +1,6 @@
 #  Overview
+_FINISH THIS SECTION_
+
 ## Conceptualisation of the problem/opportunity space
 Users understand that in order to operate things such as appliances, energy must be used, but because energy is not inherently visible and is not seen as it is used, energy as a concept is one that remains in the back of the minds of users. Additionally, because appliances are not manufactured or designed to provide feedback (which would make energy a more visible concept), the ever-changing socio-cultural expectations and trends of energy consumption do not get challenged. These two main points along with the conducted research are what will form the conceptualisation of the design opportunity presented in this problem space. 
 
