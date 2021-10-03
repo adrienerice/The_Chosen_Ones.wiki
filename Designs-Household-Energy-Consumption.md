@@ -44,18 +44,18 @@ _As stated in the article by James Pierce, Diane Schiano and Eric Paulos, househ
 
 _Finally, the mobile concept of context Awareness is a concept that will inform this design opportunity, as context awareness involves a computing device having the ability to sense and react to the situations of the user (Lovett and O’Neill, 2012). In the context of this design opportunity, the proposed application would sense the current energy consumption situation by gathering information from sensors throughout the household, and reacting to this information by relaying the consumption information (after interpretation into an understandable format) back to the user on the interactive device._
 
-### Inspiration
+## Inspiration
 The battery usage section in the settings of a typical iPhone was used as inspiration as it has some really useful and insightful statistics relating to how the phone battery was being used, and I believe some of these features can potentially be applied to the proposed application.
 
 ![Phone battery usage and usage by app](https://media.discordapp.net/attachments/691589895483031614/887308136548032512/image1.png?width=279&height=497)
 
-### Initial Designs of Mobile Application Design
+## Initial Designs of Mobile Application Design
 From the written design conceptualisations initial sketches of some of the main features were drafted, with the current energy usage feature (top sketch) and the statistical breakdown feature (bottom sketch) can be seen below. For the current energy use feature a line graph was sketched to display the levels of energy consumption throughout the day, this visual is relatively easy to understand and provides the user with clear information about their energy use (i.e. when spikes have occurred). For the statistical breakdown feature a pie chart was sketched which contains a breakdown of total energy usage by appliance, this visual is very easy to understand and allows the user to easily identify which appliances heavily consume energy, which ones do not, which appliances have the ability to be cut back on energy use, etc. This basic visual provides the user with an abundance of useful information. Additionally, this sketch also has a "members of the household" visual where it can be seen that this household has 4 members. This feature can be expanded to display individual consumption for even more useful insights.
 
 ![Main Screens Initial Low Fidelity Prototype ](https://media.discordapp.net/attachments/887311261128335427/893836682816798730/image0.jpg?width=371&height=494)
 ![Secondary designs](https://media.discordapp.net/attachments/887311261128335427/887562952566255686/image0.jpg?width=373&height=497)
 
-### Revised Designs of Mobile Application
+## Revised Designs of Mobile Application
 From the initial sketches as well as additional research and a revised target audience, more refined and detailed sketches were drafted. These sketches include the main features in their corresponding screens and will become part of the low-fidelity prototype. 
 
 The first sketch seen below contains several design features and elements. Firstly, the daily energy use feature is conceptualised as an understandable graph that displays daily energy consumption as seen in the initial sketches. Here there are several design choices to be compared and considered for the prototype, with all of these designs having varying visualisation tactics. Secondly, the idea feature or as described in the sketch "notification" feature is conceptualised as a recommendation displayed by the mobile application that prompts the user to take certain actions that will result in more efficient energy conservation. Thirdly, other elements such as a pie chart for usage break down, a monthly energy use bar chart for progression insights, and several iconography considerations are all presented to visualise the ideas for the low-fidelity prototype and to assist in determining what should and should not be included in its development.
