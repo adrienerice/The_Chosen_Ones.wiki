@@ -53,6 +53,10 @@ From the written design conceptualisations initial sketches of some of the main 
 ### Revised Sketches of Mobile Application Design
 From the initial sketches as well as additional research and a revised target audience, more refined and detailed sketches were drafted. These sketches include the main features in their corresponding screens and will become part of the low-fidelity prototype. 
 
+The first sketch seen below contains several design features and elements. Firstly, the daily energy use feature is conceptualised as an understandable graph that displays daily energy consumption as seen in the initial sketches. Here there are several design choices to be compared and considered for the prototype, with all of these designs having varying visualisation tactics. Secondly, the idea feature or as described in the sketch "notification" feature is conceptualised as a recommendation displayed by the mobile application that prompts the user to take certain actions that will result in more efficient energy conservation. Thirdly, other elements such as a pie chart for usage break down, a monthly energy use bar chart for progression insights, and several iconography considerations are all presented to visualise the ideas for the low-fidelity prototype and to assist in determining what should and should not be included in its development.
+
+![](https://media.discordapp.net/attachments/887311261128335427/893836894717222962/image0.jpg)
+
 The Home screen interface seen below will be the main screen of the mobile application
 
 ![](https://media.discordapp.net/attachments/887311261128335427/893837073134530600/image0.jpg)
@@ -61,13 +65,9 @@ The Ideas screen interface seen below
 
 ![](https://media.discordapp.net/attachments/887311261128335427/893837018340139038/image0.jpg)
 
-The Statistics screen interface seen below
+The Statistics screen interface and Settings screen interface are seen below
 
 ![](https://media.discordapp.net/attachments/887311261128335427/893836960890761236/image0.jpg)
-
-The Settings screen interface seen below
-
-![](https://media.discordapp.net/attachments/887311261128335427/893836894717222962/image0.jpg)
 
 
 ## Interaction Scenarios
