@@ -41,8 +41,8 @@ Tasks:
 ### Design Walkthrough Results
 ### Design Walkthrough Insights
 
+  Lauer, M., Judith, M. (2014). Utilizing the Technology Acceptance Model (TAM)For Predicting Usage and Adoption of an iBook in Online Nursing Courses. _Holy Family University_. https://sigma.nursingrepository.org/bitstream/handle/10755/335648/1_Yoho_M_p64333_1.pdf?sequence=1&isAllowed=y
 
-https://sigma.nursingrepository.org/bitstream/handle/10755/335648/1_Yoho_M_p64333_1.pdf?sequence=1&isAllowed=y
-https://www.lri.fr/~anab/teaching/M2Pro-DEIS/DEIS-IV-designWalkthrough.pdf
-https://www.projectsmart.co.uk/an-effective-design-walkthrough-a-step-towards-delivering-the-best-design.php
-https://www.interaction-design.org/literature/article/how-to-conduct-a-cognitive-walkthrough
+  Goel, T. (2009). An Effective Design Walkthrough: A Step Towards Delivering the Best Design. _projectsmart_. https://www.projectsmart.co.uk/an-effective-design-walkthrough-a-step-towards-delivering-the-best-design.php
+
+  Interaction Design Foundation. (2021). How to Conduct a Cognitive Walkthrough. _Interaction Design Foundation_. https://www.interaction-design.org/literature/article/how-to-conduct-a-cognitive-walkthrough
