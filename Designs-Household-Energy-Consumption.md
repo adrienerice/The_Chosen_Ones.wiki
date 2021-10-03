@@ -8,7 +8,7 @@ The first concept that this design will address is the concept of energy visibil
 
 Para explaining what the concept looks like
 
-### Recommendations for Alternative Behaviors and Practices
+### Recommendations for Alternative Behaviours and Practices
 The third concept this design will address is the concept of alternative recommendations in order to prompt users to undertake actions or perform tasks which are more energy efficient alternatives to what is currently being done. From the research it was discussed that in order to be more effective at changing user behaviours and habits, energy visibility and feedback should be accompanied by recommendations that are easily actionable by the user, otherwise the user is simply presented with more detailed and understandable data, but are not sure what to do with the information. 
 
 Para explaining what the concept looks like
@@ -22,19 +22,21 @@ One alternative conceptualisation entertained in the process of coming up with a
 ### TO DO
 * How are users conceptualising it?
 * How do existing “solutions” conceptualise it?
-
-* To get specific, you need users’ experiences—stories, accounts, specific
-problems
-* To reduce the vagueness, develop concrete scenarios—people, places,
-activities, technologies and outcomes—which will force you to think
-through details and make (design) commitments
+* What alternative conceptualisations have you entertained?
 
 Social & Mobile
 * How are you conceptualising social and mobile computing?
-* How do existing “solutions” conceptualise it?
-* What alternative conceptualisations have you entertained?
-* Social ≠ Social Media ≠ Social Features (e.g. chat)
-* Mobile ≠ Mobile (phone) ≠ Mobile Apps
+- Awareness
+- Activity Traces
+- Collaboration
+- Location Aware
+
+_Social and Mobile Concepts_
+_There are many ways to conserve energy within the household without the use of technologies to aid us in doing so, however the issue lies with the fact that usage of appliances tend to come out of unconscious habit, rather than conscious awareness of use, this leads to a lack of motivation to actively conserve energy where possible. Awareness and Activity Traces are two social concepts that apply to this design opportunity, as the purpose of awareness is being able to monitor the actions of others, and the purpose of activity traces is being able to see a history or progression of someone else's actions with a system. In this case, the design opportunity aiming to be able to monitor the actions of members of the household in the consumption of energy, as well as aiming to provide a history of energy consumption and progression over a period of time particularly where energy conservation has improved, are good examples of where these social concepts would apply._
+
+_As stated in the article by James Pierce, Diane Schiano and Eric Paulos, household members typically take their electricity costs as a given and are typically unmotivated to change their habits due to the insignificant difference in cost, even more so when the individual is not responsible for paying for it. Cost factors alone (up to some fairly high threshold) do not seem to outweigh the effort and intentionality required to change long-held routines (Pierce, Schiano, & Paulos, 2010). In order to make a significant difference in cost this would require collaboration and participation by all members of the household. Hence why collaboration is another social concept applicable to this design opportunity. The application proposed in this design opportunity provides detailed feedback relating to energy usage, so in order for household members to avoid seeing negative feedback from the application, household members are obligated to collaborate and work towards the common goal of achieving a relatively low level of energy consumption. Participation by only one household member is not sufficient for an adequate level of energy conservation when the rest of the household does not actively participate._
+
+_Finally, the mobile concept of context Awareness is a concept that will inform this design opportunity, as context awareness involves a computing device having the ability to sense and react to the situations of the user (Lovett and O’Neill, 2012). In the context of this design opportunity, the proposed application would sense the current energy consumption situation by gathering information from sensors throughout the household, and reacting to this information by relaying the consumption information (after interpretation into an understandable format) back to the user on the interactive device._
 
 ### Inspiration
 The battery usage section in the settings of a typical iPhone was used as inspiration as it has some really useful and insightful statistics relating to how the phone battery was being used, and I believe some of these features can potentially be applied to the proposed application.
@@ -77,6 +79,11 @@ The setting screen is the last main screen that aims to be implemented into the 
 
 
 ## Interaction Scenarios
+* To get specific, you need users’ experiences—stories, accounts, specific
+problems
+* To reduce the vagueness, develop concrete scenarios—people, places,
+activities, technologies and outcomes—which will force you to think
+through details and make (design) commitments
 Sketching out a few interaction scenarios, conveying situations and scenarios where the application would be used. 
 
 ![Interaction Scenario 1](https://media.discordapp.net/attachments/887311261128335427/887567498986287104/image0.jpg?width=663&height=497)
