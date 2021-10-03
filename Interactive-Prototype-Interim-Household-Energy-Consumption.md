@@ -1,16 +1,14 @@
 # Interactive Prototype Interim (Low-Fidelity)
 
 ## Low Fidelity Prototype Evaluation Methods
+After designing the low-fidelity prototype, two evaluation methods were chosen and undertaken in order to gain insights and feedback into the design in order to make improvements. The two evaluation methods chosen for the low-fidelity prototype were: A TAM Survey (Technology Acceptance Model), and A Design Walkthrough. TAM was chosen because it focuses on technology acceptance from the perception of the user, this information is extremely important for determining whether users would realistically adopt the technological concept that the prototype is trying to portray. Design Walkthrough was chosen because it focuses on design effectiveness and assists in identifying flaws within the design or areas that the design does not currently address, this is extremely important for the low-fidelity prototype as major design flaws need to be identified early in the design process so that they can be corrected.
+
 ### TAM
 A TAM survey or Technology Acceptance Model is a quantitative evaluation method that focuses on the acceptability of a technology design.  The evaluation method conductor will run through the prototype and explain its core purpose and rationale, with the participants then presented with several questions in relation to the participants perception of usability and acceptance of the technology. Each question is rated from 1-4, where 1 is highly disagree and 4 is highly agree.
-
-The Technology Acceptance Model was chosen as an evaluation method for this low fidelity prototype because
 
 
 ### Design Walkthrough
 A design walkthrough is a qualitative evaluation method that focuses on the usability of a technology design. In a design walkthrough the participant will be presented with a prototype and complete tasks under the observation of the designer. The designer will ask the participant questions throughout the walkthrough in order to gain insights. The tasks undertaken by the participant as well as questions asked by the designer, should be relevant to the design and should aim to get as much information as possible in relation to the design’s effectiveness.
-
-The choice of conducting a design walkthrough to evaluate this low fidelity prototype was made because 
 
 The designer should first ensure that its users/participants for this activity are familiar with the purpose of the prototype, so a brief overview of what the prototype aims to do and the rationale behind it should be explained to the participant prior to the design walkthrough being conducted.
 Ask the participant to complete each task (below) one at a time, and for each task ask a series of questions. It should be noted that for each task some questions will be more or less relevant than others, therefore the designer should choose questions most appropriate for each task:
