@@ -2,22 +2,22 @@
 ## Conceptualisation of the problem/opportunity space
 Users understand that in order to operate things such as appliances, energy must be used, but because energy is not inherently visible and is not seen as it is used, energy as a concept is one that remains in the back of the minds of users. Additionally, because appliances are not manufactured or designed to provide feedback (which would make energy a more visible concept), the ever-changing socio-cultural expectations and trends of energy consumption do not get challenged. These two main points along with the conducted research are what will form the conceptualisation of the design opportunity presented in this problem space. 
 
+## Design Conceptualisation
 ### Energy Visibility by Feedback
 The first concept that this design will address is the concept of energy visibility. As discussed throughout the research, the invisibility of energy has resulted in a disconnect between user behaviour and energy consumption, hence the concept of energy visibility aims to do exactly this, make energy visible so that users can make the connection between their behaviour and their energy consumption. Additionally, the concept of energy visibility aims to address the issue of awareness, also discussed in the conducted research, where the awareness of ones habits and actions, would be integral in order to motivate change within the user, therefore logically with an increase of energy visibility should come increased user awareness. 
 
-_Para_
+Para explaining what the concept looks like
 
 ### Recommendations for Alternative Behaviors and Practices
 The third concept this design will address is the concept of alternative recommendations in order to prompt users to undertake actions or perform tasks which are more energy efficient alternatives to what is currently being done. From the research it was discussed that in order to be more effective at changing user behaviours and habits, energy visibility and feedback should be accompanied by recommendations that are easily actionable by the user, otherwise the user is simply presented with more detailed and understandable data, but are not sure what to do with the information. 
 
-_Para_
+Para explaining what the concept looks like
 
 ### Alternative Conceptualisations
 One alternative conceptualisation entertained in the process of coming up with an effective design was the conceptualisation of energy consumption through an inanimate object in combination with an interactive interface. As discussed in the conducted research, the use of traffic light visuals on users had a positive effect on their efforts to conserve energy due to its obvious and recognisable colour scheme (Strengers, 2011). Additionally, in the previously conducted domain research, the concept of the smart light, which utilities a range of different colors to convey various things (i.e. appropriate times to carry out energy intensive tasks like laundry, or conveying energy consumption using the traffic light analogy). The idea of the smart light, and the concept of using an inanimate object to display information in a way that can be easily understood by users just by using colors seemed like a creative and effective way to relay information to users. However, there were several issues identified with this approach:
 - Using the inanimate lighting object on its own would be unable to provide detailed energy consumption information like historical data. 
 - Combining the inanimate lighting object with an interactive interface seemed counter intuitive as users must refer to two pieces of technology in order to receive information, as well as the inanimate lighting object potentially making the interactive interface obsolete or not useful in the eyes of users.
 - The inanimate lighting object itself cannot provide recommendations for alternative behaviours or practices that would be more efficient. 
-
 
 ### TO DO
 * How are users conceptualising it?
@@ -36,12 +36,17 @@ Social & Mobile
 * Social ≠ Social Media ≠ Social Features (e.g. chat)
 * Mobile ≠ Mobile (phone) ≠ Mobile Apps
 
-For the initial design of the proposed mobile application/technology that will be addressing the problem within the domain of Energy Conservation Within the Household, I started by sketching out a few interaction scenarios, conveying situations and scenarios where the application would be used. Additionally, some initial sketches of the application were created to get a better idea of what the application would look like, and how it was intended to work. Finally, the battery usage section in the settings of a typical iPhone was used as inspiration as it has some really useful and insightful statistics relating to how the phone battery was being used, and I believe some of these features can potentially be applied to the proposed application.
+### Inspiration
+The battery usage section in the settings of a typical iPhone was used as inspiration as it has some really useful and insightful statistics relating to how the phone battery was being used, and I believe some of these features can potentially be applied to the proposed application.
+![Phone battery usage and usage by app](https://media.discordapp.net/attachments/691589895483031614/887308136548032512/image1.png?width=279&height=497)
+
+
 
 ## Interaction Scenarios
 ![Interaction Scenario 1](https://media.discordapp.net/attachments/887311261128335427/887567498986287104/image0.jpg?width=663&height=497)
 
 ## Low-Fidelity Sketches/Prototypes
+ some initial sketches of the application were created to get a better idea of what the application would look like, and how it was intended to work.
 ### Initial Sketches of Mobile Application
 ![Main Screens Initial Low Fidelity Prototype ](https://media.discordapp.net/attachments/887311261128335427/893836682816798730/image0.jpg?width=371&height=494)
 ![Secondary designs](https://media.discordapp.net/attachments/887311261128335427/887562952566255686/image0.jpg?width=373&height=497)
@@ -51,5 +56,7 @@ For the initial design of the proposed mobile application/technology that will b
 ![](https://media.discordapp.net/attachments/887311261128335427/893836960890761236/image0.jpg)
 ![](https://media.discordapp.net/attachments/887311261128335427/893836894717222962/image0.jpg)
 
-### Inspiration - Battery Usage and Breakdown by Application
-![Phone battery usage and usage by app](https://media.discordapp.net/attachments/691589895483031614/887308136548032512/image1.png?width=279&height=497)
+
+## Interaction Scenarios
+Sketching out a few interaction scenarios, conveying situations and scenarios where the application would be used. 
+![Interaction Scenario 1](https://media.discordapp.net/attachments/887311261128335427/887567498986287104/image0.jpg?width=663&height=497)
