@@ -57,15 +57,21 @@ The first sketch seen below contains several design features and elements. First
 
 ![](https://media.discordapp.net/attachments/887311261128335427/893836894717222962/image0.jpg)
 
-The Home screen interface seen below will be the main screen of the mobile application
+The Home screen interface seen below will be the main screen of the mobile application and will include multiple features, although some features like the ideas/recommendations will have its own screen that will provide more details (seen in the next sketch). It can be seen on the home screen that the time and weather is displayed on the left, the purpose of this would be to subtly prompt the user to perform certain tasks based off the time and/or weather, however the prioritised ideas/recommendations displayed just below the weather compensates for this. The prioritised recommendations feature displays the most important recommendations for that day, as seen in the sketch one of the recommendations is to do laundry as the temperature at 3pm (27 degrees) will allow for quick air-drying as opposed to using the very energy intensive clothes dryer. 
+
+Finally, the main feature of daily usage is seen on the right of the screen, which displays kw per hour of consumption based off current consumption, as well as the estimated energy consumption for the day. The current consumption can be seen at the top of the coloured circle where the pin is, as well as consumption levels (indicated by colours) throughout the course of the day along the coloured circle. Current consumption is low as the colour green is seen, whereas earlier in the day consumption levels were high (seen where the red spot of colour is on the coloured circle).
+
+Minor features seen on the main screen include the members of the household who are currently home and using energy (seen at the top right with the four profile icons, two of which are shaded in). Additionally, appliances currently in use can be seen at the bottom left displayed by the appropriate iconography for that particular appliance. 
 
 ![](https://media.discordapp.net/attachments/887311261128335427/893837073134530600/image0.jpg)
 
-The Ideas screen interface seen below
+The Ideas screen interface seen below will be the secondary screen of the mobile application and will include one main feature being the ideas/recommendations feature, as well as two minor features: Household members currently home (top right), and importance level for each recommendation (on the right of each recommendation). Importance level will be based off the amount of energy saved by carrying out the specific recommendation. It can be seen on the home screen that recommendations are down the left hand side of the screen, initially all recommendations are displayed in compressed form which just displayed the relevant appliance icon and its recommendation title/overview. Each recommendation is expandable to provide more detail so that users can find out what the recommendation can achieve (i.e. weather indicating breezes at 4pm so it is recommended to turn off air-conditioners and open household windows to achieve cross-breezes equivalent to the current settings of the air-conditioner (24 degrees)).
 
 ![](https://media.discordapp.net/attachments/887311261128335427/893837018340139038/image0.jpg)
 
-The Statistics screen interface and Settings screen interface are seen below
+The Statistics screen interface and Settings screen interface are seen below, the statistics screen aims to provide the user with more detailed information about their usage that cannot be displayed or conveyed by the features on the main screen, as this will result in the main screen becoming crowded and overly complex. Similar to the initial sketch drafts, bar/line graphs will be used to display progress and trends with energy consumption over the period of weeks, months or years, as well as a pie chart, as also seen in the initial sketch drafts will break down energy usage by appliance.
+
+The setting screen is the last main screen that aims to be implemented into the low-fidelity prototype. This allows the user to change their preferences on privacy, seek support, or look for information about the mobile application and how it works. Furthermore, the settings screen is where users can add or remove members from their household and add the relevant information about each household member. 
 
 ![](https://media.discordapp.net/attachments/887311261128335427/893836960890761236/image0.jpg)
 
