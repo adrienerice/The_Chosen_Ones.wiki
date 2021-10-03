@@ -1,9 +1,45 @@
-Low Fidelity Prototype Evaluation Methods:
+# Interactive Prototype Interim (Low-Fidelity)
 
-TAM
+## Low Fidelity Prototype Evaluation Methods
+### TAM
+A TAM survey or Technology Acceptance Model is a quantitative evaluation method that focuses on the acceptability of a technology design.  The evaluation method conductor will run through the prototype and explain its core purpose and rationale, with the participants then presented with several questions in relation to the participants perception of usability and acceptance of the technology. Each question is rated from 1-4, where 1 is highly disagree and 4 is highly agree.
+
+The Technology Acceptance Model was chosen as an evaluation method for this low fidelity prototype because
+
+
+### Design Walkthrough
+A design walkthrough is a qualitative evaluation method that focuses on the usability of a technology design. In a design walkthrough the participant will be presented with a prototype and complete tasks under the observation of the designer. The designer will ask the participant questions throughout the walkthrough in order to gain insights. The tasks undertaken by the participant as well as questions asked by the designer, should be relevant to the design and should aim to get as much information as possible in relation to the design’s effectiveness.
+
+The choice of conducting a design walkthrough to evaluate this low fidelity prototype was made because 
+
+Instructions: 
+The designer should first ensure that its users/participants for this activity are familiar with the purpose of the prototype, so a brief overview of what the prototype aims to do and the rationale behind it should be explained to the participant prior to the design walkthrough being conducted.
+Ask the participant to complete each task (below) one at a time, and for each task ask a series of questions. It should be noted that for each task some questions will be more or less relevant than others, therefore the designer should choose questions most appropriate for each task:
+Traditional questions to ask during each task:
+•	Do you understand how to start the task?
+•	Is the control/direction to take conspicuous/clearly visible?
+•	Do you know which control/direction is the correct one?
+•	Was there feedback to indicate you completed (or did not complete) the task?
+
+More questions you may ask for more insight into the learnability and usability of the interface:
+•	What was the hardest process/step in completing this task? Why?
+•	What basic knowledge and expectations do you think users should have when learning how to navigate through this process? 
+•	What processes/steps can be improved?
+•	What system's responses can be improved?
+•	What is working well and what isn’t working well for you?
+
+Tasks:
+-	From the Home tab (currently on), identify the menu button and navigate to the ideas tab
+-	From the Ideas tab (currently on), identify the idea with the most importance and expand the idea for a more detailed description.
+-	Navigate to the Statistics tab and change the statistical graph to display weekly consumption
+-	Navigate to the Settings tab and access the user profile section
+-	Add a user by creating a new profile
+-	Navigate to an area of the interface which shows which household members are currently home
+-	Identify the tabs which display ideas, as there are multiple (2).
+-	Navigate to an area of the interface that shows which appliances are currently in use
+
+
 https://sigma.nursingrepository.org/bitstream/handle/10755/335648/1_Yoho_M_p64333_1.pdf?sequence=1&isAllowed=y
-
-Design Walkthrough
 https://www.lri.fr/~anab/teaching/M2Pro-DEIS/DEIS-IV-designWalkthrough.pdf
 https://www.projectsmart.co.uk/an-effective-design-walkthrough-a-step-towards-delivering-the-best-design.php
 https://www.interaction-design.org/literature/article/how-to-conduct-a-cognitive-walkthrough
