@@ -46,6 +46,10 @@ Will be used to zoom in on certain information (e.g. zooming in on energy consum
 
 **Rationale:** There is a need to provide energy usage data in a way that is clearly understandable and easy to interpret for users, a graph which displays real time energy usage including spikes and periods of low usage will be highly useful in conveying this type of information.
 
+### Main Feature - Recommendations
+**Feature Description:**
+**Rationale:**
+
 **Supporting Justifications:** From the undertaken research and particularly conducted interviews, multiple participants explained that they did not have access to energy usage data that was meaningful or significant to them, and they did not understand their electricity bill when it provided details of kilowatt usage, nor does their electricity company provide visual data such as graphs to display this data in a way that is understandable.
 
 ### Main Feature - Breakdown Usage
@@ -83,8 +87,3 @@ Icons at the bottom of the screen so users can easily switch tabs (different sec
 ### Colour 
 Colours need to be consistent across all screens, as well as aesthetically pleasing, no clashing of background and foreground colours.
 Use of negative space/blank space particularly surrounding features such as graphs and other visual elements.
-
-
-## User Experience - Goals and Metrics
-
-## Personas
