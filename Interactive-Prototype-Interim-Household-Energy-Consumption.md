@@ -22,17 +22,16 @@ A design walkthrough is a qualitative evaluation method that focuses on the usab
 The designer should first ensure that its users/participants for this activity are familiar with the purpose of the prototype, so a brief overview of what the prototype aims to do and the rationale behind it should be explained to the participant prior to the design walkthrough being conducted.
 Ask the participant to complete each task (below) one at a time, and for each task ask a series of questions. It should be noted that for each task some questions will be more or less relevant than others, therefore the designer should choose questions most appropriate for each task:
 Traditional questions to ask during each task:
--	Do you understand how to start the task?
--	Is the control/direction to take conspicuous/clearly visible?
--	Do you know which control/direction is the correct one?
--	Was there feedback to indicate you completed (or did not complete) the task?
--       How often do you think you would check this application per day/week if it was properly designed and implemented in your household?
--       Do you think this would help you be more collaborative with your household members? Why or why not?
--       What concerns or feedback do you have in relation to the collaboration based features? How do you think they could be better? How could they be 
-        better designed to make you engage with them more?
--       What concerns or feedback do you have in relation to the feedback features?
--       What other household activities you think could be more collaborative and included on the app?
--       How do you think the features could be improved to encourage social household responsibility for your other household members?
+- Do you understand how to start the task?
+- Is the control/direction to take conspicuous/clearly visible?
+- Do you know which control/direction is the correct one?
+- Was there feedback to indicate you completed (or did not complete) the task?
+- How often do you think you would check this application per day/week if it was properly designed and implemented in your household?
+- Do you think this would help you be more collaborative with your household members? Why or why not?
+- What concerns or feedback do you have in relation to the collaboration based features? How do you think they could be better? How could they be better designed to make you engage with them more?
+- What concerns or feedback do you have in relation to the feedback features?
+- What other household activities you think could be more collaborative and included on the app?
+- How do you think the features could be improved to encourage social household responsibility for your other household members?
 
 More questions you may ask for more insight into the learnability and usability of the interface:
 -	What was the hardest process/step in completing this task? Why?
