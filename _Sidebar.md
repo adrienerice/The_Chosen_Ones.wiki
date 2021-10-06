@@ -39,14 +39,11 @@
 * [Stand-Ups](Stand-Ups-Household-Energy-Consumption)
 </details>
 
-## Managing IM Notification Disruption
+## [Managing IM Notification Disruption](Managing-IM-Notification-Disruption)
 <details>
 <summary> Show/Hide </summary> 
 
-* [Research](Research-Managing-IM-Notification-Disruption)
-* [Requirements](Requirements-Managing-IM-Notification-Disruption)
-* [Prototypes](Prototypes-Managing-IM-Notification-Disruption)
-* [Stand-Ups](Stand-Ups-Managing-IM-Notification-Disruption)
+* [Managing IM Notification Disruption](Managing-IM-Notification-Disruption)
 </details>
 
 ## Smart home with healthcare for the elderly
