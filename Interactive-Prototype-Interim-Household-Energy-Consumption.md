@@ -52,10 +52,11 @@ Tasks:
 -	Navigate to an area of the interface that shows which appliances are currently in use
 
 ### Design Walkthrough Results
+
 ### Design Walkthrough Insights
 
 ### References
-  Lauer, M., Judith, M. (2014). Utilizing the Technology Acceptance Model (TAM)For Predicting Usage and Adoption of an iBook in Online Nursing Courses. _Holy Family University_. https://sigma.nursingrepository.org/bitstream/handle/10755/335648/1_Yoho_M_p64333_1.pdf?sequence=1&isAllowed=y
+  Lauer, M., Judith, M. (2014). Utilizing the Technology Acceptance Model (TAM) For Predicting Usage and Adoption of an iBook in Online Nursing Courses. _Holy Family University_. https://sigma.nursingrepository.org/bitstream/handle/10755/335648/1_Yoho_M_p64333_1.pdf?sequence=1&isAllowed=y
 
   Goel, T. (2009). An Effective Design Walkthrough: A Step Towards Delivering the Best Design. _projectsmart_. https://www.projectsmart.co.uk/an-effective-design-walkthrough-a-step-towards-delivering-the-best-design.php
 
