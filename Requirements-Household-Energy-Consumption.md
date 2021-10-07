@@ -21,10 +21,6 @@ Furthermore, using phone location services of household members will allow the p
 ### System Concept Statement
 The proposed technology will aim to reduce energy consumption and increase levels of energy conservation in the household. 
 
-- Use location services on your phone to determine if you are at home, and which members of the household are home.
-- Using one account, household members can add themselves to the account to see how their consumption compares to other members of the household, and record their efforts to minimise consumption. 
-- High fidelity prototype will likely use phone usage as a simulation for household electricity usage.
-
 ### Interaction Paradigms
 - Graphical display
 - Mobile devices (i.e. phones, laptops, iPad).
