@@ -8,15 +8,11 @@ Users understand that in order to operate things such as appliances, energy must
 ### Energy Visibility by Feedback
 The first concept that this design will address is the concept of energy visibility. As discussed throughout the research, the invisibility of energy has resulted in a disconnect between user behaviour and energy consumption, hence the concept of energy visibility aims to do exactly this, make energy visible so that users can make the connection between their behaviour and their energy consumption. Additionally, the concept of energy visibility aims to address the issue of awareness, also discussed in the conducted research, where the awareness of ones habits and actions, would be integral in order to motivate change within the user, therefore logically with an increase of energy visibility should come increased user awareness. 
 
-Para explaining what the concept looks like
-
 ### Recommendations for Alternative Behaviours and Practices
 The third concept this design will address is the concept of alternative recommendations in order to prompt users to undertake actions or perform tasks which are more energy efficient alternatives to what is currently being done. From the research it was discussed that in order to be more effective at changing user behaviours and habits, energy visibility and feedback should be accompanied by recommendations that are easily actionable by the user, otherwise the user is simply presented with more detailed and understandable data, but are not sure what to do with the information. 
 
-Para explaining what the concept looks like
-
 ### User Conceptualisation
-_How are users conceptualising it?_
+The goal would be for users to conceptualise this technology as an appliance in which they use every day in order to make more efficient decisions for the benefit of the household and their household members. This technology would be seen as the ideal avenue of gaining relevant information about their energy use that can be reviewed and analysed, and an avenue for finding ways to reduce energy consumption and increase collaboration with other household members through the ideas and suggestions the technology is able to provide. 
 
 ### Alternative Conceptualisations
 One alternative conceptualisation entertained in the process of coming up with an effective design was the conceptualisation of energy consumption through an inanimate object in combination with an interactive interface. As discussed in the conducted research, the use of traffic light visuals on users had a positive effect on their efforts to conserve energy due to its obvious and recognisable colour scheme (Strengers, 2011). Additionally, in the previously conducted domain research, the concept of the smart light, which utilities a range of different colors to convey various things (i.e. appropriate times to carry out energy intensive tasks like laundry, or conveying energy consumption using the traffic light analogy). The idea of the smart light, and the concept of using an inanimate object to display information in a way that can be easily understood by users just by using colors seemed like a creative and effective way to relay information to users. However, there were several issues identified with this approach:
@@ -24,11 +20,16 @@ One alternative conceptualisation entertained in the process of coming up with a
 - Combining the inanimate lighting object with an interactive interface seemed counter intuitive as users must refer to two pieces of technology in order to receive information, as well as the inanimate lighting object potentially making the interactive interface obsolete or not useful in the eyes of users.
 - The inanimate lighting object itself cannot provide recommendations for alternative behaviours or practices that would be more efficient. 
 
-_EXPAND ON ALTERNATIVE CONCEPTUALISATIONS BEING ENTERTAINED_
+Another alternative conceptualisation entertained in the process of coming up with an effective design was the conceptualisation of push notification reminders sent through the mobile phones of household members to let them know if there was an energy spike and which household appliances were responsible for the spike. This was initially considered as it forced more individual responsibility and obligation on household members but the concept was ultimately rejected for a few reasons:
+- Puts the technology more in control, resulting in less accurate and ideal outcomes (i.e. if energy spikes due to appliances having to be used at the same time, or other scenarios where energy spikes cannot be avoided). This would result in an unnecessary and useless notification being sent to all household members for spikes than  cannot be avoided.
+- Notifications are a disruptive way to present information users, often appearing at unwanted and unwarranted times and hence are not the most effective way to get information across to people.
 
 ### Existing Solution Conceptualisations
-_How do existing solutions conceptualise the issues of this problem space?_
-_How do existing solutions conceptualise social and mobile computing?_
+Existing solutions often conceptualise the issues within this problem space as an issue that can be solved simply by providing users access to more data, as this conceptualisation assumes that individuals will act as micro-resource managers in their homes (Strengers, 2011). The undertaken research has highlighted the importance of giving users more than just data and feedback to work with, but also collaborative tools and recommendation tools that further encourage users to act. However, many existing solutions today, and solutions in development continue to base their design of the premise that all individuals can be equally motivated to manage their resources through awareness. 
+
+The use of energy use charts have been widely used by designers and developers to provide users with understandable energy data, seen below is an energy use application by Kogan. It provides an easy to understand energy consumption chart, as well as conversions from kilowatts to a daily monetary value. While this provides users with a lot of good insights and the potential to reduce energy consumption, this application once again assumes all individuals can be equally motivated and are micro-resource managers when presented with data. Additionally, the application is highly generalised so its effectiveness on reducing energy consumption and appealing to specific audiences due to being marketed towards the general public is poor. Additionally, the application does not provide other tools for managing and reducing energy consumption, which through the conducted research, significantly reduced the utility and usefulness: "In-Home Display Systems achieve mixed consumption reductions predominately within the range of 5–15 per cent. However, ecofeedback is likely to appeal only to environmentally motivated people, and conservation benefits may wane over time (Strengers, 2011). 
+
+![Kogan Energy Application](https://media.discordapp.net/attachments/887311261128335427/895985796455219241/Kogan-energy-app.webp)
 
 Social & Mobile
 How are you conceptualising social and mobile computing?
@@ -45,7 +46,7 @@ _As stated in the article by James Pierce, Diane Schiano and Eric Paulos, househ
 _Finally, the mobile concept of context Awareness is a concept that will inform this design opportunity, as context awareness involves a computing device having the ability to sense and react to the situations of the user (Lovett and O’Neill, 2012). In the context of this design opportunity, the proposed application would sense the current energy consumption situation by gathering information from sensors throughout the household, and reacting to this information by relaying the consumption information (after interpretation into an understandable format) back to the user on the interactive device._
 
 ## Inspiration
-The battery usage section in the settings of a typical iPhone was used as inspiration as it has some really useful and insightful statistics relating to how the phone battery was being used, and I believe some of these features can potentially be applied to the proposed application.
+For the breakdown/statistics features, the battery usage section in the settings of a typical iPhone provided some useful information that guided this features design. Firstly the daily usage is presented in a bar graph and clearly shows when the phone is being used most heavily and when the phone is not in use. Furthermore there is a breakdown by application, which would also show how much of the total battery percentage has gone towards operation that application. This is similar to the proposed pie chart that breaks down energy usage by appliance.
 
 ![Phone battery usage and usage by app](https://media.discordapp.net/attachments/691589895483031614/887308136548032512/image1.png?width=279&height=497)
 
