@@ -91,6 +91,4 @@ Sketching out a few interaction scenarios, conveying situations and scenarios wh
 
 ![Interaction Scenario 1](https://media.discordapp.net/attachments/887311261128335427/887567498986287104/image0.jpg?width=663&height=497)
 
-## User Experience - Goals and Metrics
-
 ## Personas
