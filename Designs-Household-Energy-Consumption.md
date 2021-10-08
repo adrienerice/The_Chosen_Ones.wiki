@@ -31,7 +31,7 @@ The use of energy use charts have been widely used by designers and developers t
 
 ![Kogan Energy Application](https://media.discordapp.net/attachments/887311261128335427/895985796455219241/Kogan-energy-app.webp)
 
-### Conceptualisation of Social & Mobile Computing
+### Conceptualisations of Social & Mobile Computing
 * **Awareness:** Being able to monitor the actions of others, conceptualised as being able to monitor the actions of household members in their consumption of energy through the appliances in use feature, breakdown of energy use by appliance, and being able to see which household members are home and its correlation with current energy usage.
 * **Activity traces:** Being able to see a history or progression of someone else's actions with a system, conceptualised as being able to see household progress and historical energy consumption data in the statistics features.
 * **Coordination:** Being able to plan/choose your actions to fit with others to avoid duplicating the amount of work needed, conceptualised as being able to plan tasks such as undertaking laundry or cooking meals with others as opposed to undertaking them themselves.
