@@ -89,5 +89,4 @@ Sketching out a few interaction scenarios, conveying situations and scenarios wh
 
 ## Personas
 ![Persona 1](https://media.discordapp.net/attachments/887311261128335427/896027696646209556/Screenshot_89.png?width=361&height=495)
-
 ![Persona 2](https://media.discordapp.net/attachments/887311261128335427/896027708448981022/Screenshot_90.png?width=355&height=494)
