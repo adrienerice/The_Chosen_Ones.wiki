@@ -33,17 +33,17 @@ Will be used to engage with prompts and options presented on the screen (e.g. in
 Will be used where information expands beyond the screen (e.g. the breakdown screen where there is usually a lot of information provided on one screen).
 
 ### Interaction Metaphors
-- Using a mechanical gear icon for the setting tab
-- Using a statistical graph icon for the historical data tab
-- Using an avatar icon for the profile button
-- Using red, yellow, and green as the main colours on daily usage charts (i.e. red when there is a usage spike).
-- Using + and - when adding or removing household members to/from the account
+- House in the menu bar - homepage
+- Map icon - map function
+- Avatar icon - user profile 
+- Magnifier icon - search function
+- Timeline - calendar for displaying food status
 
 ## System Requirements
 ### Main Feature - Daily Usage
 **Feature Description:** Graph which displays the current energy usage (in kilowatts) of the household as a whole, as well as the energy usage for a 24 hour period. Kilowatt data will also be converted to a dollar value and display the daily cost of energy used in that 24 hour period.
 
-**Rationale:** There is a need to provide energy usage data in a way that is clearly understandable and easy to interpret for users, a graph which displays real time energy usage including spikes and periods of low usage will be highly useful in conveying this type of information.
+**Rationale:** There is a need to provide energy usage data in a way that is clearly understandable and easy to interpret for users, a graph that displays real-time energy usage including spikes and periods of low usage will be highly useful in conveying this type of information.
 
 **Supporting Justifications:** From the undertaken research and particularly conducted interviews, multiple participants explained that they did not have access to energy usage data that was meaningful or significant to them, and they did not understand their electricity bill when it provided details of kilowatt usage, nor does their electricity company provide visual data such as graphs to display this data in a way that is understandable. Additionally, research has seen that monetary value is an effective motivator to conserving energy.
 
