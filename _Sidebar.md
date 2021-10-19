@@ -14,7 +14,7 @@
 
 * [Smart Homes for the Elderly](Prototype-Final-Link-Smart-Homes-for-the-Elderly)
 * [Sustainable Food Consumption](Prototype-Final-Link-Sustainable-Food-Consumption)
-* [Household Energy Consumption](Prototype-Final-Link-Household-Energy-Consumption)
+* [Interactive Prototype Final](Interactive-Prototype-Final-Household-Energy-Consumption)
 * [Managing IM Notification Disruption](Prototype-Final-Link-Managing-IM-Notification-Disruption)
 </details>
 
@@ -23,7 +23,7 @@
 
 * [Smart Homes for the Elderly](Prototype-Interim-Link-Smart-Homes-for-the-Elderly)
 * [Sustainable Food Consumption](Prototype-Interim-Link-Sustainable-Food-Consumption)
-* [Household Energy Consumption](Prototype-Interim-Link-Household-Energy-Consumption)
+* [Interactive Prototype Interim](Interactive-Prototype-Interim-Household-Energy-Consumption)
 * [Managing IM Notification Disruption](Prototype-Interim-Link-Managing-IM-Notification-Disruption)
 </details>
 
