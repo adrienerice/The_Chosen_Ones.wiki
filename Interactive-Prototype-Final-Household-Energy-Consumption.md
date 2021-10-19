@@ -2,4 +2,4 @@
 ## Overview
 
 ## Final Prototype Prototype
-[https://github.com/adrienerice/The_Chosen_Ones/tree/household_energy_consumption](Final Prototype Link)
+[https://discord.com/channels/887311261128335420/887311261128335427/900003031813324850](Final Prototype Link)
