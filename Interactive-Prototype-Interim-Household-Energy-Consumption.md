@@ -33,6 +33,8 @@ After designing the low-fidelity prototype, two evaluation methods were chosen a
 A TAM survey or Technology Acceptance Model is a quantitative evaluation method that focuses on the acceptability of a technology design.  The evaluation method conductor will run through the prototype and explain its core purpose and rationale, with the participants then presented with several questions in relation to the participants perception of usability and acceptance of the technology. Each question is rated from 1-4, where 1 is highly disagree and 4 is highly agree.
 
 ### TAM Results
+
+
 ### TAM Insights
 
 
@@ -68,10 +70,9 @@ Tasks:
 -	Navigate to the Settings tab and access the user profile section
 -	Add a user by creating a new profile
 -	Navigate to an area of the interface which shows which household members are currently home
--	Identify the tabs which display ideas, as there are multiple (2).
--	Navigate to an area of the interface that shows which appliances are currently in use
 
 ### Design Walkthrough Results
+
 
 ### Design Walkthrough Insights
 
