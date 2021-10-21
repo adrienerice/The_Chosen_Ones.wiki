@@ -1,6 +1,6 @@
 # Interactive Prototype Final
 ## Overview
-
+After undertaking vast research, identifying system requirements and creating several potential designs for this technology, a low-fidelity prototype was created on Figma (a web-design tool used to create prototypes) in order to more accurately represent what this technology would look, feel and interact like in reality
 
 Interim Prototype Feedback:
 Overall, all tasks were easy to undertake and participants had little to no difficulties in completing them. This indicates that the overall layout and design, and feedback of the prototype is clear, understandable and not too overly complex for new users.
@@ -15,6 +15,9 @@ One participant made a good point on the topic of share house member schedules, 
 All participants recommended including ideas surrounding lighting and TV use
 Participants felt that in order to improve social household responsibility, individual member energy use should be monitored as well, this would make members feel more obligated to conserve energy if other household members are able to identify who is using more energy and hold them to account
 
-## Final Prototype Prototype
+## Final Prototype 
 https://github.com/adrienerice/The_Chosen_Ones/tree/household_energy_consumption
 (Final Prototype Link)
+
+### Instructions
+Please peruse the README.md file on the "household_energy_consumption" branch for instructions on how to deploy the prototype. Alternatively, watch the video below to see a walkthrough of the final prototype. 
