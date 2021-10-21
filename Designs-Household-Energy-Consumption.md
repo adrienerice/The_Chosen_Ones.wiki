@@ -38,7 +38,6 @@ The use of energy use charts have been widely used by designers and developers t
 Existing solutions have conceptualised activity traces in a similar way to how awareness is conceptualised in this proposed technology, and also conceptualises location awareness similarly by sensing and gathering household information and relaying it back to the user, however existing solutions do not utilise the location services on users mobile phones like this proposed technology would for location awareness, this mobile concept is unique to this design.
 
 ## Inspiration
-For the breakdown/statistics features, the battery usage section in the settings of a typical iPhone provided some useful information that guided this features design. Firstly the daily usage is presented in a bar graph and clearly shows when the phone is being used most heavily and when the phone is not in use. Furthermore there is a breakdown by application, which would also show how much of the total battery percentage has gone towards operation that application. This is similar to the proposed pie chart that breaks down energy usage by appliance.
 
 ![Phone battery usage and usage by app](https://media.discordapp.net/attachments/691589895483031614/887308136548032512/image1.png?width=279&height=497)
 
