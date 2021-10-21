@@ -29,24 +29,6 @@ If this technology/application was implemented into a mobile phone, users are le
 
 Furthermore, by presenting information in a discrete and non-interruptive manner via a tablet or "point of behaviour", it will give users a greater ability to eventually carry out more sophisticated tasks without being prompted by these technologies, making any initial preference for push notifications obsolete. This would be opposed to utilising a mobile phone with push notifications as a reminding tool, which would allow users to remain complacent and would not be as effective in educating and leading to better habitual behaviours without prompt.
 
-### Interaction Modes
-The mobile application will utilise several touch controls for user interaction, including:
-- Tapping:
-Will be used to engage with prompts and options presented on screen (e.g. interacting with the tabs bar such as clicking on the settings tab). 
-- Scrolling:
-Will be used where information expands beyond the screen (e.g. the breakdown screen where there is usually a lot of information provided on one screen).
-- Pinching:
-Will be used to zoom in on certain information (e.g. zooming in on energy consumption graphs)
-
-### Interaction Metaphors
-- Using a mechanical gear icon for the setting tab
-- Using a statistical graph icon for the historical data tab
-- Using a lightning strike icon for the daily usage tab
-- Using a pie graph icon for the breakdown tab
-- Using an avatar icon for the profile button
-- Using red, yellow, and green as the main colours on daily usage charts (i.e. red when there is a usage spike).
-- Using + and - when adding or removing household members to/from the account
-
 ## System Requirements
 ### Main Feature - Daily Usage
 **Feature Description:** Graph which displays the current energy usage (in kilowatts) of the household as a whole, as well as the energy usage for a 24 hour period. Kilowatt data will also be converted to a dollar value and display the daily cost of energy used in that 24 hour period.
