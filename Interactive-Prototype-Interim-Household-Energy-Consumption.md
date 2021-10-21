@@ -1,5 +1,6 @@
 # Interactive Prototype Interim (Low-Fidelity)
 ## Overview
+After undertaking vast research, identifying system requirements and creating several potential designs for this technology, a low-fidelity prototype was created on Figma (a web-design tool used to create prototypes) in order to more accurately represent what this technology would look, feel and interact like in reality.
 
 ## Low Fidelity Prototype
 Link to prototype:
