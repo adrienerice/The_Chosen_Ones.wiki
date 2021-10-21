@@ -78,12 +78,6 @@ The setting screen is the last main screen that aims to be implemented into the 
 
 
 ## Interaction Scenarios
-* To get specific, you need users’ experiences—stories, accounts, specific
-problems
-* To reduce the vagueness, develop concrete scenarios—people, places,
-activities, technologies and outcomes—which will force you to think
-through details and make (design) commitments
-Sketching out a few interaction scenarios, conveying situations and scenarios where the application would be used. 
 
 ![Interaction Scenario 1](https://media.discordapp.net/attachments/887311261128335427/887567498986287104/image0.jpg?width=663&height=497)
 
