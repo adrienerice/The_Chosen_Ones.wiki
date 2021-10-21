@@ -41,34 +41,7 @@ https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption
 A design walkthrough is a qualitative evaluation method that focuses on the usability of a technology design. In a design walkthrough the participant will be presented with a prototype and complete tasks under the observation of the designer. The designer will ask the participant questions throughout the walkthrough in order to gain insights. The tasks undertaken by the participant as well as questions asked by the designer, should be relevant to the design and should aim to get as much information as possible in relation to the design’s effectiveness.
 
 The designer should first ensure that its users/participants for this activity are familiar with the purpose of the prototype, so a brief overview of what the prototype aims to do and the rationale behind it should be explained to the participant prior to the design walkthrough being conducted.
-Ask the participant to complete each task (below) one at a time, and for each task ask a series of questions. It should be noted that for each task some questions will be more or less relevant than others, therefore the designer should choose questions most appropriate for each task:
-Traditional questions to ask during each task:
-- Do you understand how to start the task?
-- Is the control/direction to take conspicuous/clearly visible?
-- Do you know which control/direction is the correct one?
-- Was there feedback to indicate you completed (or did not complete) the task?
-- How often do you think you would check this application per day/week if it was properly designed and implemented in your household?
-- Do you think this would help you be more collaborative with your household members? Why or why not?
-- What concerns or feedback do you have in relation to the collaboration based features? How do you think they could be better? How could they be better designed to make you engage with them more?
-- What concerns or feedback do you have in relation to the feedback features?
-- What other household activities you think could be more collaborative and included on the app?
-- How do you think the features could be improved to encourage social household responsibility for your other household members?
-
-More questions you may ask for more insight into the learnability and usability of the interface:
--	What was the hardest process/step in completing this task? Why?
--	What basic knowledge and expectations do you think users should have when learning how to navigate through this process? 
--	What processes/steps can be improved?
--	What system's responses can be improved?
--	What is working well and what isn’t working well for you?
-
-
-Tasks:
--	From the Home tab (currently on), identify the menu button and navigate to the ideas tab
--	From the Ideas tab (currently on), identify the idea with the most importance and expand the idea for a more detailed description.
--	Navigate to the Statistics tab and change the statistical graph to display weekly consumption
--	Navigate to the Settings tab and access the user profile section
--	Add a user by creating a new profile
--	Navigate to an area of the interface which shows which household members are currently home
+Ask the participant to complete each task (below) one at a time, and for each task ask a series of questions.
 
 ### Design Walkthrough Results
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500-Design-Walkthrough-Evaluation_QandA.docx
