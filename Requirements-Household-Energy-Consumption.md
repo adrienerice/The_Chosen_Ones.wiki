@@ -19,15 +19,11 @@ Furthermore, using phone location services of household members will allow the p
 ### System Concept Statement
 The proposed technology will aim to reduce energy consumption and increase levels of energy conservation in the household through both feedback features and alternative suggestion features which will also aim to increase the level of collaboration and individual responsibility of share house members.
 
-![](https://media.discordapp.net/attachments/887311261128335427/900735967114194984/Screenshot_12.png?width=601&height=325)
-![](https://media.discordapp.net/attachments/887311261128335427/900735995740291113/Screenshot_11.png?width=324&height=325)
-![](https://media.discordapp.net/attachments/887311261128335427/900736021505916938/Screenshot_13.png)
-
-
 ### Interaction Paradigms
 - Graphical display
 - Tablet
 - Goal is for household members to interact with the technology upon their arrival home as the tablet is their first point of reference when they walk through the door. This concept was discussed in the research, defined as a "point of behaviour".
 
-## System Requirements
-PUT TABLES HERE ***
+![](https://media.discordapp.net/attachments/887311261128335427/900735967114194984/Screenshot_12.png?width=601&height=325)
+![](https://media.discordapp.net/attachments/887311261128335427/900735995740291113/Screenshot_11.png?width=324&height=325)
+![](https://media.discordapp.net/attachments/887311261128335427/900736021505916938/Screenshot_13.png)
