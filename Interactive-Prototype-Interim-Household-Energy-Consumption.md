@@ -7,7 +7,8 @@
 ### Instructions
 To use this prototype, press the "play" triangular button at the top right, alternatively, watch the video below to see a walkthrough of the prototype. 
 
-[https://drive.google.com/file/d/1rLFMKWUBbfqKwgXA9gK8iCm4-IhkIUcK/view?usp=sharing](Interim Prototype Video)
+https://drive.google.com/file/d/1rLFMKWUBbfqKwgXA9gK8iCm4-IhkIUcK/view?usp=sharing
+(Interim Prototype Video)
 
 
 
