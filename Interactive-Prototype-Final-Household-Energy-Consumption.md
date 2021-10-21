@@ -1,7 +1,5 @@
 # Interactive Prototype Final
 ## Overview
-After obtaining feedback from the evaluation methods (TAM Survey and Design Walkthrough) conducted for the interim (low-fidelity) prototype, the final prototype was built with evaluation feedback in mind. The purpose of the final prototype in comparison to the interim prototype is to provide a proof of concept, and to offer users with some level of proper functionality in order to convey/articulate how the technology would behave in a realistic environment. Additionally, where the interim prototype is constraint to one specific interaction process, the high fidelity prototype gives users more control over how to interact with it and what they can do with it. 
-
 The functionality of the final prototype is focused mainly on the navigation of the menu, as well as the ideas feature on both the ideas tab and main tab. The prototype uses location-aware technology to determine the location of the user in order to display the weather conditions in their area, and from this information, users may choose which ideas are relevant to the current weather conditions and expand on the ideas for more information. Additionally, if users are interested in other more specific ideas that are not necessarily relevant to weather data, they have the ability to do so by navigating to the ideas tab and expanding whichever idea they would like to see more information on.
 
 ## Final Prototype 
