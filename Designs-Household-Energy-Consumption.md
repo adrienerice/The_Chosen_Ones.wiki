@@ -1,6 +1,3 @@
-#  Overview
-This section provides details into the design of the proposed technology, including a description of the conceptualisation of the problem space and technology design, conceptualisation of existing solutions and alternative conceptualisations entertained in the design process. This section also contains inspiration for the design, as well as initial sketches, first drafts, and refined designs. Finally, personas and interaction scenarios were also created to convey scenarios where the application would be used, and to assist in the design process.
-
 ## Conceptualisation of the problem/opportunity space
 Users understand that in order to operate things such as appliances, energy must be used, but because energy is not inherently visible and is not seen as it is used, energy as a concept is one that remains in the back of the minds of users. Additionally, because appliances are not manufactured or designed to provide feedback (which would make energy a more visible concept), the ever-changing socio-cultural expectations and trends of energy consumption do not get challenged. These two main points along with the conducted research are what will form the conceptualisation of the design opportunity presented in this problem space. 
 
