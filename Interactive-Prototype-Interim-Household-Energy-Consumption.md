@@ -19,6 +19,7 @@ As seen on the interim prototype, the main features are:
 * The ideas page
 * The statistics page
 * The settings page. 
+
 Within these main features are minor features such as: 
 * The members currently home feature as seen within the main page
 * Time/weather feature seen within the main page
