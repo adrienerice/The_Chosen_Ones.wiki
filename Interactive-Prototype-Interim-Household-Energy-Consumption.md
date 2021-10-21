@@ -32,8 +32,6 @@ https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption
 
 ### Design Walkthrough Insights and Future Directions
 * Overall, all tasks were easy to undertake and participants had little to no difficulties in completing them. This indicates that the overall layout and design, and feedback of the prototype is clear, understandable and not too overly complex for new users.
-* Both participants reported having issues with the importance bar feature in the ideas tab, reporting that it seemed like a separate feature and wasn't well integrated with the ideas feature, this could be incorporated into the ideas boxes instead rather than off to the side.
-* One participant commented on how the user profile should have its own tab, as seen on the home screen with the members home feature, users and user profiles are a relatively big part of this application, and so rather than being hidden in the settings this feature would ideally have a separate tab. 
 * One participant recommended labelling menu tabs for more clarity, as the icons to some users may not be as conspicuous (i.e. lightbulb for recommendations was no 100% clear and could be fixed by a simple label.)
 * Both participants reported on the un-intuitive nature of the menu button, and noted that the tabs should all be immediately available to users rather than clicking on the menu to "open" the tab options. This would result in less cognitive load, as there are less clicks or button presses required to navigate through the app and increases usability.
 * Both participants commented on the drop down arrow/button for expanding ideas in the ideas tab, there were multiple issues with its design, it should be larger and easier to identify/click on.
