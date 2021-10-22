@@ -7,12 +7,16 @@
 * [Final prototype testing](#final-prototype-testing)
 
 # Interim Prototype Testing
+See photos of the interim prototype [here](https://github.com/adrienerice/The_Chosen_Ones/tree/Managing-IM-Notification-Disruption/Managing%20IM%20Notification%20Disruption/photos/interim%20prototype).   
+
 Participants where asked to talk-aloud as they worked. However, nearly all of them did not talk aloud, even after repeated prompting to do so. 
 These are the notes collected from the talk-aloud walkthrough, common themes have been combined. Users were told that the names were their contacts and there was one contact for themselves so they could send themselves a message.
 
 Users were unsure of the ghost icon and what it meant. No user realised the message that had just been sent was affected by the notification choice and could be updated until the user pressed "confirm". Users did not understand the "Change status or..." wording or the [No status] response. Users did not notice the colour change of the sent message. Users did not update their own status on the home screen, thinking the green of the bottom section was the background colouring, rather than indicative of their status, because the green of the appbar was not interactable. Users thought the notification sending options were for their devices, not the recipients. One user thought the 'none' option for notification. Users thought the colour coding was on a per-person basis, rather than for notification status. Users thought their own messages were turning up on either side of the screen. Users found that the "Is now good?" made sense as an idea for asking someone, but they didn't understand it was an option for notifications.
 
 # Final Prototype Testing
+See photos of the final prototype [here](https://github.com/adrienerice/The_Chosen_Ones/tree/Managing-IM-Notification-Disruption/Managing%20IM%20Notification%20Disruption/photos/final%20prototype).   
+
 Users found it a lot more clear what was happening. They got a bit caught up with the idea of sending themselves a message and found that confusing. After that was explained, as it is not really part of the prototype but for the purposes of simulating receiving a message, they found it clearer. Users took a while to understand that they could respond to a "Is now good?" message when it showed in bold on the contacts screen, thinking it would send the recipient another "Is now good?" in return. 
 
 # Interviews
