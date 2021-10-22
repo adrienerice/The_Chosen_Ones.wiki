@@ -1,9 +1,9 @@
-* 	### Define the domain 
+## Define the domain 
 
 Today with the development of healthcare technology, there is a significant improvement in public health, personal health, medical equipment, and medicine. Due to the popularization and convenience of medical treatment, an increasing number of people gets better medical benefits and has longer life. However, population growth, especially the increase in aging, has added a lot of burden to medical care and the elderly might not get adequate medical assistance. So facing this grim status quo, it is crucial that publics should pay attention to the welfare, medical and social demands of the elderly. With the increasing age and decreasing physical performance, older people should concern more about their health in everyday life. In that case, developing remote healthcare monitoring is an efficient and effective way for the welfare of the elderly, so people can continue to live at home instead of in expensive and limited nursing homes or hospitals. The smart home is intended to improve older people’s independence in their own home by functioning as an assisted and monitoring tool. After the assistance of hardware and software of smart home, the elderlies are able to carry out daily activities with less assistance by others. With connection of IT network and ICT prototype, remote monitoring system in my design is applied by smart home technology to collect and analyse user’s data. If necessary, this ICT based remote monitoring system allows doctors to monitor important vital signs in real time with less effort and less cost. It will also increase the elderly’s independence, life quality, medical care quality, and self-efficiency.
 
 
-* ### Critique the paper
+## Critique the paper
 
 > Stinne Aaløkke Ballegaard, Thomas Riisgaard Hansen, and Morten Kyng. 2008. ‘Healthcare in everyday life: designing healthcare services for daily life’.
 > Association for Computing Machinery, New York, NY, USA, 1807–1816. https://doi.org/10.1145/1357054.1357336
