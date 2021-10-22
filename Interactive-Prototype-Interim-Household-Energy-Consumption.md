@@ -14,7 +14,7 @@ https://drive.google.com/file/d/1rLFMKWUBbfqKwgXA9gK8iCm4-IhkIUcK/view?usp=shari
  
 
 ## Low Fidelity Prototype Evaluation Methods
-After designing the low-fidelity prototype, two evaluation methods were chosen and undertaken in order to gain insights and feedback into the design in order to make improvements. The two evaluation methods chosen for the low-fidelity prototype were: A TAM Survey (Technology Acceptance Model), and A Design Walkthrough.
+After designing the low-fidelity prototype, two evaluation methods were chosen and undertaken in order to gain insights and feedback into the design in order to make improvements. The two evaluation methods chosen for the low-fidelity prototype were: A TAM Survey (Technology Acceptance Model), and A Design Walkthrough. TAM is used to determine the usability and level of acceptance for the technology, design walkthrough is a qualitative evaluation method that focuses on the usability of a technology design.
 
 ### TAM Results
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/TAM-Survey-Evaluation-Results.xlsx
@@ -23,19 +23,15 @@ https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption
 ### TAM Insights
 Overall, the acceptance of the technology was very high, with most questions scoring a 3 or higher, particularly for the navigation and ease of use of the application, which majority of users rated very highly. Some aspects where the prototype fell down on was using the technology on a regular basis, as well as the desirability of using the technology in their home, and becoming more skillful in conserving energy through the use of the technology. 
 
-## Design Walkthrough
-A design walkthrough is a qualitative evaluation method that focuses on the usability of a technology design. 
-
 ### Design Walkthrough Results
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500-Design-Walkthrough-Evaluation_QandA.docx
 (Design Walkthrough Results)
 
 ### Design Walkthrough Insights and Future Directions
-* Overall, all tasks were easy to undertake and participants had little to no difficulties in completing them. This indicates that the overall layout and design, and feedback of the prototype is clear, understandable and not too overly complex for new users.
-* One participant recommended labelling menu tabs for more clarity, as the icons to some users may not be as conspicuous (i.e. lightbulb for recommendations was no 100% clear and could be fixed by a simple label.)
-* Both participants reported on the un-intuitive nature of the menu button, and noted that the tabs should all be immediately available to users rather than clicking on the menu to "open" the tab options. This would result in less cognitive load, as there are less clicks or button presses required to navigate through the app and increases usability.
-* Both participants commented on the drop down arrow/button for expanding ideas in the ideas tab, there were multiple issues with its design, it should be larger and easier to identify/click on.
-* Both participants said that they thought they would use the technology up to a few times a week, when ideally this technology would be designed to be used everyday, or upon arrival home for each user, so there is an issue with use frequency and trying to effectively integrate this type of technology into the everyday routines of users.
+* All tasks were easy to undertake and participants had little to no difficulties in completing them. This indicates that the overall layout and design, and feedback of the prototype is clear, understandable and not too overly complex for new users.
+* Labelling menu tabs for more clarity, as the icons to some users may not be as conspicuous
+* Both participants reported on the un-intuitive nature of the menu button, and noted that the tabs should all be immediately available to users rather than clicking on the menu to "open" the tab options. 
+* There were multiple issues with the design of the ideas drop down arrow, it should be larger and easier to identify/click on.
 * One participant made a good point on the topic of share house member schedules, trying to collaborate more on things like cooking meals as a household when members have varying schedules could be rather difficult, so a look into more features that help combat this would be beneficial.
 * All participants recommended including ideas surrounding lighting and TV use
 * Participants felt that in order to improve social household responsibility, individual member energy use should be monitored as well, this would make members feel more obligated to conserve energy if other household members are able to identify who is using more energy and hold them to account. 
