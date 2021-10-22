@@ -34,7 +34,7 @@ https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption
 * There were multiple issues with the design of the ideas drop down arrow, it should be larger and easier to identify/click on.
 * One participant made a good point on the topic of share house member schedules, trying to collaborate more on things like cooking meals as a household when members have varying schedules could be rather difficult, so a look into more features that help combat this would be beneficial.
 * All participants recommended including ideas surrounding lighting and TV use
-* Participants felt that in order to improve social household responsibility, individual member energy use should be monitored as well, this would make members feel more obligated to conserve energy if other household members are able to identify who is using more energy and hold them to account. 
+* Individual member energy use could be monitored as well, this would make members feel more obligated to conserve energy if other household members are able to identify who is using more energy and hold them to account. However, often you don’t know who is using the appliance, these scenarios make it difficult to pin responsibility on individual share house members, especially if the appliance is being used communally. 
 
 
 ### References
