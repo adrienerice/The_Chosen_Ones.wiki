@@ -24,7 +24,7 @@
 * [Smart Homes for the Elderly](Prototype-Interim-Link-Smart-Homes-for-the-Elderly)
 * [Sustainable Food Consumption](Prototype-Interim-Link-Sustainable-Food-Consumption)
 * [Household Energy Consumption Interactive Prototype Interim](Interactive-Prototype-Interim-Household-Energy-Consumption)
-* [Managing IM Notification Disruption](Prototype-Interim-Link-Managing-IM-Notification-Disruption)
+* See deployment details at: [Managing IM Notification Disruption](Managing-IM-Notification-Disruption)
 </details>
 
 ## Household Energy Consumption
