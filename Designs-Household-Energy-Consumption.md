@@ -28,10 +28,6 @@ The use of energy use charts have been widely used by designers and developers t
 * **Collaboration:** Successfully accomplishing something as a team through the use of awareness and coordination, conceptualised as household members collaborating and work towards the common goal of reducing energy consumption and undertaking more tasks as a team than as an individual.
 * **Location Awareness:** Having the ability to sense and react to the situations of the user (Lovett and O’Neill, 2012), conceptualised as the technology being able to sense the current energy consumption situation by gathering information from sensors throughout the household, and reacting to this information by relaying information back to the user on the interactive device, as well as being able to monitor the location of multiple users to determine who is home and relaying the appropriate recommendations relevant to the household situation.
 
-## Inspiration
-
-![Phone battery usage and usage by app](https://media.discordapp.net/attachments/691589895483031614/887308136548032512/image1.png?width=279&height=497)
-
 ## Initial Designs of Mobile Application Design
 From the written design conceptualisations initial sketches of some of the main features were drafted:
 
