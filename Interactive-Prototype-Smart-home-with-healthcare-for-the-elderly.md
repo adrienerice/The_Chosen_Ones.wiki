@@ -91,7 +91,8 @@ Based on Neilsens’ Usability Heuristics, we are supposed to consider following
 9.	Help users recognize, diagnose, and recover from errors
 10.	Help and documentation
 
-**Following table are developed metrics about usability tests for users: **
+**Following table are developed metrics about usability tests for users:**
+
 Tasks:	Task success	Task Time	Errors	Learnability	Issues-based Metrics	Self-reported Metrics	Combined & comparative Metrics	Live Website Metrics	Card-sorting Data
 1.	Identify what value is alarming	x			x	x		x		x
 2.	Identify the blood pressure  	x		x				x		x
