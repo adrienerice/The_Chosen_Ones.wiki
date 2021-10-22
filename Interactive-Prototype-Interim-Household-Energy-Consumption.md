@@ -14,7 +14,7 @@ https://drive.google.com/file/d/1rLFMKWUBbfqKwgXA9gK8iCm4-IhkIUcK/view?usp=shari
  
 
 ## Low Fidelity Prototype Evaluation Methods
-After designing the low-fidelity prototype, two evaluation methods were chosen and undertaken in order to gain insights and feedback into the design in order to make improvements. The two evaluation methods chosen for the low-fidelity prototype were: A TAM Survey (Technology Acceptance Model), and A Design Walkthrough. TAM is used to determine the usability and level of acceptance for the technology, design walkthrough is a qualitative evaluation method that focuses on the usability of a technology design.
+Two evaluation methods were chosen and undertaken in order to gain insights and feedback into the design in order to make improvements. The two evaluation methods chosen for the low-fidelity prototype were: A TAM Survey (Technology Acceptance Model), and A Design Walkthrough. TAM is used to determine the usability and level of acceptance for the technology, design walkthrough is a qualitative evaluation method that focuses on the usability of a technology design.
 
 ### TAM Results
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/TAM-Survey-Evaluation-Results.xlsx
