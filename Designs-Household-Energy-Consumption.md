@@ -2,8 +2,8 @@
 ### Energy Visibility by Feedback
 As discussed throughout the research, the invisibility of energy has resulted in a disconnect between user behaviour and energy consumption, hence the concept of energy visibility aims to do exactly this, make energy visible so that users can make the connection between their behaviour and their energy consumption. Additionally, the concept of energy visibility aims to address the issue of awareness, also discussed in the conducted research, where the awareness of ones habits and actions, would be integral in order to motivate change within the user, therefore logically with an increase of energy visibility should come increased user awareness. 
 
-### Recommendations for Alternative Behaviours and Practices
-From the research it was discussed that in order to be more effective at changing user behaviours and habits, energy visibility and feedback should be accompanied by recommendations that are easily actionable by the user in order to prompt users to undertake actions or perform tasks which are more energy efficient alternatives to what is currently being done, otherwise the user is simply presented with more detailed and understandable data, but are not sure what to do with the information. 
+### Ideas for Alternative Behaviours 
+Energy visibility and feedback should be accompanied by recommendations that are easily actionable by the user in order to prompt users to undertake actions or perform tasks which are more energy efficient alternatives to what is currently being done.
 
 ### Alternative Conceptualisations
 * The use of traffic light visuals on users had a positive effect on their efforts to conserve energy due to its obvious and recognisable colour scheme (Strengers, 2011). However:
