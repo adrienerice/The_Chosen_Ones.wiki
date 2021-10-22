@@ -32,3 +32,10 @@ This new smart home has a user-friendly interface of functional hardware and sof
 * Final Prototype (Week 12)
 
 
+## References
+
+> Deen, M. J. (2015). Information and communications technologies for elderly ubiquitous healthcare in a smart home. Personal and Ubiquitous Computing, 19(3), 573–599. https://doi.org/10.1007/s00779-015-0856-x
+
+> Ballegaard, S. A., Hansen, T. R., & Kyng, M. (2008). Healthcare in everyday life: Designing healthcare services for daily life. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 1807–1816. https://doi.org/10.1145/1357054.1357336
+
+> Callejas, Z., & López-Cózar, R. (2009). Designing smart home interfaces for the elderly. ACM SIGACCESS Accessibility and Computing, 95, 10–16. https://doi.org/10.1145/1651259.1651261
