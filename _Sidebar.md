@@ -7,6 +7,7 @@
 * [Sustainable Food Consumption](Conference-Poster-&-Promotional-Material-Sustainable-Food-Consumption)
 * [Household Energy Consumption](Conference-Poster-&-Promotional-Material-Household-Energy-Consumption)
 * [Managing IM Notification Disruption](https://github.com/adrienerice/The_Chosen_Ones/blob/Managing-IM-Notification-Disruption/Managing%20IM%20Notification%20Disruption/DECO3500_2021_Poster_LukeStringer_43959280.pdf)
+</details>
 
 <details>
 <summary> Final Prototypes </summary>  
