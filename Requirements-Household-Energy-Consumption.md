@@ -1,14 +1,6 @@
 # Overview
 The undertaken research into the domain of household energy consumption identified one main problem, being the existing unconscious habits of consumers due to a lack of energy visibility. Designing for the the opportunity presented within this problem will be the main focus of this project, as there is an opportunity to design a technology that is able to force consumers out of these habits of unconscious energy consumption and into a more actively and conscious awareness where users are motivated to conserve energy. Additionally, based off the research it would be most beneficial to focus the technology design on empowering and assisting users in decision making rather than being fully automated.
 
-The proposed technology design aims to assist in understanding how providing users with energy usage data which is understandable, interactive, and actionable, may help to change the attitudes and habits of consumers.
-
-The proposed technology will be mobile application that will utilise the following information in order to provide feedback: 
-- Energy use data for the household
-- Weather data
-- Time of day 
-- Household member phone location services 
-
 # Requirements
 ### Interaction Paradigms
 - Graphical display
