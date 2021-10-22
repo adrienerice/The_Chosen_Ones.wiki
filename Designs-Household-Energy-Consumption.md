@@ -1,12 +1,12 @@
 ## Design Conceptualisation
 ### Energy Visibility by Feedback
-As discussed throughout the research, the invisibility of energy has resulted in a disconnect between user behaviour and energy consumption, hence the concept of energy visibility aims to do exactly this, make energy visible so that users can make the connection between their behaviour and their energy consumption. Additionally, the concept of energy visibility aims to address the issue of awareness, also discussed in the conducted research, where the awareness of ones habits and actions, would be integral in order to motivate change within the user, therefore logically with an increase of energy visibility should come increased user awareness. 
+The invisibility of energy has resulted in a disconnect between user behaviour and energy consumption, hence the concept of energy visibility aims to make energy visible so that users can make the connection between their behaviour and their energy consumption. Additionally, the concept of energy visibility aims to address the issue of awareness, where the awareness of ones habits and actions, would be integral in order to motivate change within the user.
 
 ### Ideas for Alternative Behaviours 
 Energy visibility and feedback should be accompanied by recommendations that are easily actionable by the user in order to prompt users to undertake actions or perform tasks which are more energy efficient alternatives to what is currently being done.
 
 ### Alternative Conceptualisations
-* The use of traffic light visuals on users had a positive effect on their efforts to conserve energy due to its obvious and recognisable colour scheme (Strengers, 2011). However:
+* Traffic light visuals on users had a positive effect on their efforts to conserve energy due to its obvious and recognisable colour scheme (Strengers, 2011). However:
 - Using the inanimate lighting object on its own would be unable to provide detailed energy consumption information like historical data. 
 - Combining the inanimate lighting object with an interactive interface seemed counter intuitive as users must refer to two pieces of technology in order to receive information, as well as the inanimate lighting object potentially making the interactive interface obsolete or not useful in the eyes of users.
 - The inanimate lighting object itself cannot provide recommendations for alternative behaviours or practices that would be more efficient. 
@@ -17,11 +17,11 @@ The use of energy use charts have been widely used by designers and developers t
 ![Kogan Energy Application](https://media.discordapp.net/attachments/887311261128335427/895985796455219241/Kogan-energy-app.webp)
 
 ### Conceptualisations of Social & Mobile Computing
-* **Awareness:** Being able to monitor the actions of others, conceptualised as being able to monitor the actions of household members in their consumption of energy through the appliances in use feature, breakdown of energy use by appliance, and being able to see which household members are home and its correlation with current energy usage.
-* **Activity traces:** Being able to see a history or progression of someone else's actions with a system, conceptualised as being able to see household progress and historical energy consumption data in the statistics features.
-* **Coordination:** Being able to plan/choose your actions to fit with others to avoid duplicating the amount of work needed, conceptualised as being able to plan tasks such as undertaking laundry or cooking meals with others as opposed to undertaking them themselves.
-* **Collaboration:** Successfully accomplishing something as a team through the use of awareness and coordination, conceptualised as household members collaborating and work towards the common goal of reducing energy consumption and undertaking more tasks as a team than as an individual.
-* **Location Awareness:** Having the ability to sense and react to the situations of the user (Lovett and O’Neill, 2012), conceptualised as the technology being able to sense the current energy consumption situation by gathering information from sensors throughout the household, and reacting to this information by relaying information back to the user on the interactive device, as well as being able to monitor the location of multiple users to determine who is home and relaying the appropriate recommendations relevant to the household situation.
+* **Awareness:** Being able to monitor the actions of household members in their consumption of energy through observation of appliances in use and members currently home features.
+* **Activity traces:** Being able to see household progress and historical energy consumption data in the statistics features.
+* **Coordination:** Being able to plan tasks such as undertaking laundry or cooking meals with others as opposed to undertaking them themselves.
+* **Collaboration:** Household members collaborating and work towards the common goal of reducing energy consumption and undertaking more tasks as a team than as an individual.
+* **Location Awareness:** Being able to sense the current energy consumption situation by gathering information from sensors throughout the household as well as GPS location of household members, and reacting to this information by relaying information back to the user on the interactive device.
 
 ## Initial Designs of Mobile Application Design
 From the written design conceptualisations initial sketches of some of the main features were drafted:
