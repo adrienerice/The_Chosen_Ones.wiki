@@ -104,7 +104,8 @@ Tasks:	Task success	Task Time	Errors	Learnability	Issues-based Metrics	Self-repo
 7.	Identify the cause of alarm 				x					x
 
 
-As the results show that, participants are willing to have
+As the results show that, participants are willing to have this version of application. But some aspects should be concerned, such as the readable of charts and graphs. 
+
 
 ## Prototype Final
 Then I conducted a final site map as follow:
