@@ -1,5 +1,5 @@
-# week 8
-# Points covered
+# Week 8
+## Points covered
 I'm looking at improving availability indicators so that notifications can be socially mediated.
 
 I'm basing my work on MyButler which has sender-controlled notifications and private, reactive status sharing. (where the status is shared only to one person and only when that person sends you a message). 
@@ -10,7 +10,7 @@ I also am not confident in my skills to make an app. So I have spent my time mak
 
 I am confident that I can get interviews done (because I have several people who are willing and questions already written) and gather requirements, and generate and test designs within the next three weeks. 
 
-# Feedback
+## Feedback
 From the week 8 standup, there was some interesting and useful feedback. 
 
 1. Ben Matthews made the point that if he didn't want to interrupt someone with an instant message he would send an email.
@@ -20,7 +20,7 @@ This is useful because it's helped solve one of my issues from the start: who is
 Clearly, I need to focus on this aspect in my interviews. 
 
 # week 10
-# Points covered
+## Points covered
 What I've Done
 - There are so many paths to go down and so much more I would like to do but I don't have the time or the access to people. 
 - Interviews, main takeaways
