@@ -1,9 +1,3 @@
-# Overview
-The undertaken research has aimed to provide additional insights in relation to the domain being focused on: Energy Conservation Within the Household. Along with the domain research conducted in the first assessment further research has been conducted, including both primary and secondary research:
-
-
-
-
 ## Interviews
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Interviews.docx
 
