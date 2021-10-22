@@ -9,16 +9,7 @@ The proposed technology will be mobile application that will utilise the followi
 - Time of day 
 - Household member phone location services 
 
-Feedback will be provided in a number of ways, firstly, the energy use data gained from household appliances will allow the proposed technology to display current energy usage, daily usage, historical usage and a breakdown of usage by appliance. 
-
-Additionally, energy use data combined with weather data and data determining the time of day will be used to present household members with “ideas” or recommendations/suggestions that decrease energy consumption and are easily actionable.
-
-Furthermore, using phone location services of household members will allow the proposed technology to determine who is home and consuming energy, and who is not home. This will also influence idea generation as well as aiming to encourage household members to take responsibility and accountability for their individual energy consumption.
-
 # Requirements
-### System Concept Statement
-The proposed technology will aim to reduce energy consumption and increase levels of energy conservation in the household through both feedback features and alternative suggestion features which will also aim to increase the level of collaboration and individual responsibility of share house members.
-
 ### Interaction Paradigms
 - Graphical display
 - Tablet
