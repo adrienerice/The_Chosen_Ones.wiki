@@ -46,7 +46,7 @@ call page:
 
 ## Prototype Evaluation
 
-After applying several tasks for the participants, we get some feed back and change some contents to build a final prototype. The model I applied to this evaluation is based on Technology Acceptance Model (TAM) by Davis et al. It is important to evaluate smartphone pulse oximeters from users’ experience depending on perceived usefulness, perceived ease of use and external variables, such as user interface, system accuracy and recommended instruction.
+After applying several tasks for the participants, we get some feed back and change some contents to build a final prototype. The model I applied to this evaluation is based on **Technology Acceptance Model (TAM)** by Davis et al. It is important to evaluate smartphone pulse oximeters from users’ experience depending on perceived usefulness, perceived ease of use and external variables, such as user interface, system accuracy and recommended instruction.
 
 ### Perceived Usefulness
 * PU1:	I find that this application is useful in daily life.
