@@ -25,11 +25,11 @@ https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption
 (Design Walkthrough Results)
 
 ### Design Walkthrough Insights and Future Directions
-* All tasks were easy to undertake and participants had little to no difficulties in completing them. This indicates that the overall layout and design, and feedback of the prototype is clear, understandable and not too overly complex for new users.
+* All tasks were easy to undertake. This indicates that the overall layout and design, and feedback of the prototype is clear, understandable and not too overly complex for new users.
 * Labelling menu tabs for more clarity, as the icons to some users may not be as conspicuous
-* Both participants reported on the un-intuitive nature of the menu button, and noted that the tabs should all be immediately available to users rather than clicking on the menu to "open" the tab options. 
-* There were multiple issues with the design of the ideas drop down arrow, it should be larger and easier to identify/click on.
-* One participant made a good point on the topic of share house member schedules, trying to collaborate more on things like cooking meals as a household when members have varying schedules could be rather difficult, so a look into more features that help combat this would be beneficial.
+* Un-intuitive nature of the menu button, the tabs should all be immediately available.
+* Design of ideas expanssion arrow should be larger and easier to identify/click on.
+* Varying share house member schedules could make it difficult to collaborate
 * All participants recommended including ideas surrounding lighting and TV use
 * Individual member energy use could be monitored as well, this would make members feel more obligated to conserve energy if other household members are able to identify who is using more energy and hold them to account. However, often you don’t know who is using the appliance, these scenarios make it difficult to pin responsibility on individual share house members, especially if the appliance is being used communally. 
 
