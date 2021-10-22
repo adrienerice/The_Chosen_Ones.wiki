@@ -37,7 +37,10 @@ Participants were within a much smaller age group (18-26) as well as participant
 ![Questionnaire Results 2](https://media.discordapp.net/attachments/887311261128335427/889153542974218320/unknown.png)
 
  - Majority of participants with a non-close relationship with their household members reported cooking and doing laundry individually.
-- With the introduction of air-conditioning and dryers, the concept of comfortability as well as the promotion of air-conditioning and dryers being a commercial interest has resulted in a significant shift in household expectations and standards where these appliances have "become inscribed into buildings and technical systems" (Ropke, 2005). The findings in the article by Ropke are highly relevant to the findings of this questionnaire, as it has been clearly seen how the use of cooling appliances like fans and air-conditioners have become standard practice in all participant homes.   
+
+
+
+- With the introduction of air-conditioning and dryers, the concept of comfortability as well as the promotion of air-conditioning and dryers being a commercial interest has resulted in a significant shift in household expectations and standards where these appliances have "become inscribed into buildings and technical systems" (Ropke, 2005). The findings in the article by Ropke are highly relevant to the findings of this questionnaire, as it has been clearly seen how the use of cooling appliances like fans and air-conditioners and the use of dryers have become standard practice in all participant homes.   
 
 ![Questionnaire Results 5](https://media.discordapp.net/attachments/887311261128335427/889153626516389948/unknown.png)
 ![Questionnaire Results 6](https://media.discordapp.net/attachments/887311261128335427/889153649916403792/unknown.png)
