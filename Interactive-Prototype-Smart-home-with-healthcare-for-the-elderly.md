@@ -46,9 +46,11 @@ call page:
 
 ## Prototype Evaluation
 
-After applying several tasks for the participants, we get some feed back and change some contents to build a final prototype.
+After applying several tasks for the participants, we get some feed back and change some contents to build a final prototype. TAM is a useful evaluation method to apply.
 
 
+Then I conducted a final site map as follow:
+![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/site%20map.png)
 
 ## Prototype Final
 
