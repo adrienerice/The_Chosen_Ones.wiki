@@ -57,9 +57,11 @@
 <summary> Show/Hide </summary> 
 
 * [Research](Research-Sustainable-Food-Consumption)
-* [Design Requirements](Design-Requirements-Sustainable-Food-Consumption)
+* [Design Requirements](Sustainable-Food-Consumption-Design-Requirements)
 * [Prototypes](Prototypes-Sustainable-Food-Consumption)
 * [Stand-Ups](Stand-Ups-Sustainable-Food-Consumption)
+* [User Evaluations](User-evaluations-Sustainable-Food-Consumption)
+* [Exhibition Materials](Exhibition-Materials)
 </details>
 
 
