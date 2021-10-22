@@ -7,3 +7,39 @@ Example low-fi prototype: https://intelicare.com.au/?gclid=Cj0KCQjws4aKBhDPARIsA
 
 ## Prototype Interim
 This is a JustinMind file, if you don't have this application, please see the screen shots below. https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/healthcare%20app(web%20version)/Prototype%201.vp
+
+Home page:
+
+![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/healthcare%20app(web%20version)/prototype1/Screen%201%401x.png)
+
+Activities page:
+
+![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/healthcare%20app(web%20version)/prototype1/Activity%401x.png)
+
+sports & walks page:
+
+![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/healthcare%20app(web%20version)/prototype1/Activity1%401x.png)
+
+Meal track page:
+
+![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/healthcare%20app(web%20version)/prototype1/Activity2%401x.png)
+
+Health page:
+
+![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/healthcare%20app(web%20version)/prototype1/Health%401x.png)
+
+Contacts page:
+
+![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/healthcare%20app(web%20version)/prototype1/contacts%401x.png)
+
+Notification page:
+
+![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/healthcare%20app(web%20version)/prototype1/notification%401x.png)
+
+emergency contact page:
+
+![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/healthcare%20app(web%20version)/prototype1/emergency%401x.png)
+
+call page:
+
+![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/healthcare%20app(web%20version)/prototype1/call%401x.png)
