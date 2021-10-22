@@ -1,12 +1,7 @@
 # Overview
 The undertaken research has aimed to provide additional insights in relation to the domain being focused on: Energy Conservation Within the Household. Along with the domain research conducted in the first assessment further research has been conducted, including both primary and secondary research:
 
-## Online Research
-  Intille, S. (2002). Designing a home of the future. IEEE Pervasive Computing, 1(2), 76–82. https://doi.org/10.1109/MPRV.2002.1012340
 
-- Empowering and assisting users in their own decision making would be more valuable than pervasive technologies aimed at automatically controlling the environment within the household. This paper points out how stripping users from their sense of control in the use of pervasive technologies has been shown to be psychologically and physically debilitating, ideal pervasive technologies should integrate learning into the everyday activities of users, helping them to learn how to control their household environment on their own.
-
-One insight gained from this research article that will be used in the design of this prototype was how empowering pervasive technologies like the ones proposed in this paper allow the user to continually learn from their actions, with the goal of eventually being able to undertake these tasks themselves  without being prompted by these technologies. This supports the idea that by integrating learning opportunities in technologies, users can potentially alter their behaviour and habits from unconscious and disconnected, to consciously aware, being able to make connections between energy and their consumption. As stated in the paper, users will gradually learn how to efficiently control the temperature in the environment in sophisticated ways.
 
 
 ## Interviews
@@ -53,5 +48,7 @@ Participants were within a much smaller age group (18-26) as well as participant
   Strengers, Y. (2011). Designing eco-feedback systems for everyday life. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 2135–2144. https://doi.org/10.1145/1978942.1979252
 
   Rogers, Y. (2006). Moving on from Weiser’s Vision of Calm Computing: Engaging UbiComp Experiences. UbiComp 2006: Ubiquitous Computing, 404–421. https://doi.org/10.1007/11853565_24
+
+  Intille, S. (2002). Designing a home of the future. IEEE Pervasive Computing, 1(2), 76–82. https://doi.org/10.1109/MPRV.2002.1012340
 
  
