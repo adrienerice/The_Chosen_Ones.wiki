@@ -48,7 +48,7 @@
 * [Research](Research-Smart-home-with-healthcare-for-the-elderly)
 * [Design](Design-Smart-home-with-healthcare-for-the-elderly)
 * [Requirements](Requirements-Smart-home-with-healthcare-for-the-elderly)
-* [Interactive Prototype](Interactive-Prototype-home-with-healthcare-for-the-elderly)
+* [Interactive Prototype](Interactive-Prototype-Smart-home-with-healthcare-for-the-elderly)
 * [Stand-Ups](Stand-Ups-Smart-home-with-healthcare-for-the-elderly)
 </details>
 
