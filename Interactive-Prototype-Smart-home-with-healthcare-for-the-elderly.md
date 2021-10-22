@@ -114,3 +114,7 @@ Then I conducted a final site map as follow:
 Here is the link of final prototype
 https://github.com/adrienerice/The_Chosen_Ones/tree/healthcare_for_the_elderly/healthcare%20app(web%20version)/health%20app
 
+This final prototype is intended to be APP, however due to the hardware limitations, I decide to implement it as websites. By select "Toggle device tool bar" in "Inspect", the website will be displayed in phone version. Based on the site map and interim prototype, the structure of final prototype does not changes a lot. Graphs and charts in daily activities are changed, so the users can read and understand the features much easier. More functions are added in Health track page. Based on the hardware in wearable device, the sensors are able to detect heart rates, blood pressure, blood sugar, sleeping hours and activity hours. The result of sensor will be displayed on that page in real time and will be renewed every 2 seconds. If some results are higher or lower than normal range, it would be alarmed by colors.      
+
+Health track page:
+![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/healthcare%20app(web%20version)/app%20screenshot.png)
