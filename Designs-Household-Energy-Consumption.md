@@ -30,7 +30,7 @@ From the written design conceptualisations initial sketches of some of the main 
 ![Secondary designs](https://media.discordapp.net/attachments/887311261128335427/887562952566255686/image0.jpg?width=373&height=497)
 
 ## Revised Designs of Mobile Application
-From the initial sketches as well as additional research and a revised target audience, more refined and detailed sketches were drafted. These sketches include the main features in their corresponding screens and will become part of the low-fidelity prototype. 
+From the initial sketches as well as additional research and a revised target audience, more refined and detailed sketches were drafted.
 
 ![](https://media.discordapp.net/attachments/887311261128335427/893836894717222962/image0.jpg)
 
