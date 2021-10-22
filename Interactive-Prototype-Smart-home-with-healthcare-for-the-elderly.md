@@ -49,33 +49,33 @@ call page:
 After applying several tasks for the participants, we get some feed back and change some contents to build a final prototype. The model I applied to this evaluation is based on Technology Acceptance Model (TAM) by Davis et al. It is important to evaluate smartphone pulse oximeters from users’ experience depending on perceived usefulness, perceived ease of use and external variables, such as user interface, system accuracy and recommended instruction.
 
 ### Perceived Usefulness
-* PU1	I find that this application is useful in daily life.
-* PU2	I find that using healthcare app provides benefits.
-* PU3	I find that using healthcare app helps me find unobvious diseases.
-* PU4	I find that using healthcare app helps me track my health.
+* PU1:	I find that this application is useful in daily life.
+* PU2:	I find that using healthcare app provides benefits.
+* PU3:	I find that using healthcare app helps me find unobvious diseases.
+* PU4:	I find that using healthcare app helps me track my health.
 ### Perceived Ease of Use
-* PEoU1	I find that healthcare app is easy to use.
-* PEoU2	I find that symbols in healthcare app are clear.
-* PEoU3	I find that instructions about healthcare app are easy to follow.
-* PEoU4	I find that I can use healthcare app without experts’ help.
+* PEoU1:	I find that healthcare app is easy to use.
+* PEoU2:	I find that symbols in healthcare app are clear.
+* PEoU3: I find that instructions about healthcare app are easy to follow.
+* PEoU4:	I find that I can use healthcare app without experts’ help.
 ### Attitudes
-* A1	I think that it is positive to use healthcare apps.
-* A2	I think that it is negative to use healthcare app.
-* A3	I have no idea about using healthcare app.
-* A4	I think that it is significant to use healthcare app globally.
+* A1:	I think that it is positive to use healthcare apps.
+* A2:	I think that it is negative to use healthcare app.
+* A3:	I have no idea about using healthcare app.
+* A4:	I think that it is significant to use healthcare app globally.
 ### Behavior Intention
-* IU1	I would like to use healthcare app continuously.
-* IU2	I would like to recommend healthcare app to my elderly friends.
-* IU3	I probably not willing to use in future.
+* IU1:	I would like to use healthcare app continuously.
+* IU2:	I would like to recommend healthcare app to my elderly friends.
+* IU3:	I probably not willing to use in future.
 ### Actual Use
-* USE1	How long does it take to get the blood pressure from beginning?
-* USE2	How frequently do you use healthcare app?
-* USE3	How long does it take to make emergency call from meal page?
+* USE1:	How long does it take to get the blood pressure from beginning?
+* USE2:	How frequently do you use healthcare app?
+* USE3:	How long does it take to make emergency call from meal page?
 ### Perceived Strategic Value
-* PSV1	Save medical resources
-* PSV2	Reduce elderly’ costs
-* PSV3	Decrease the risks of related diseases
-* PSV4	Improve the health awareness
+* PSV1:	Save medical resources
+* PSV2:	Reduce elderly’ costs
+* PSV3:	Decrease the risks of related diseases
+* PSV4:	Improve the health awareness
 
 ## Usability test
 
@@ -104,8 +104,12 @@ Tasks:	Task success	Task Time	Errors	Learnability	Issues-based Metrics	Self-repo
 7.	Identify the cause of alarm 				x					x
 
 
+As the results show that, participants are willing to have
+
 ## Prototype Final
 Then I conducted a final site map as follow:
 ![](https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/site%20map.png)
+
+Here is the link of final prototype
 https://github.com/adrienerice/The_Chosen_Ones/tree/healthcare_for_the_elderly/healthcare%20app(web%20version)/health%20app
 
