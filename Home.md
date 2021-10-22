@@ -53,9 +53,9 @@
 <summary> Show/Hide </summary> 
 
 * [Research](Research-Smart-home-with-healthcare-for-the-elderly)
-* [Design](Requirements-Smart-home-with-healthcare-for-the-elderly)
+* [Design](Design-Smart-home-with-healthcare-for-the-elderly)
 * [Requirements](Requirements-Smart-home-with-healthcare-for-the-elderly)
-* [Interactive Prototype Interim/Final](Interactive-Prototype-Interim-Smart-home-with-healthcare-for-the-elderly)
+* [Interactive Prototype Interim/Final](Interactive-Prototype-Interim/Final-Smart-home-with-healthcare-for-the-elderly)
 * [Stand-Ups](Stand-Ups-Smart-home-with-healthcare-for-the-elderly)
 </details>
 
