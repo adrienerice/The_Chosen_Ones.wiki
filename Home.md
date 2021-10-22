@@ -42,11 +42,6 @@
 </details>
 
 ## [Managing IM Notification Disruption](Managing-IM-Notification-Disruption)
-<details>
-<summary> Show/Hide </summary> 
-
-* [Managing IM Notification Disruption](Managing-IM-Notification-Disruption)
-</details>
 
 ## Smart home with healthcare for the elderly
 <details>
