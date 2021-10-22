@@ -1,6 +1,16 @@
 ## Week 8 Stand-Ups:
 
+Here is the link of ppt:
+https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/standup%208.pptx
+
+Feedbacks:
+* Nice Low-fi prototype example which provides inspiration to further design.
+* How to get the feedback from the elderly?
+* Would the elderly accept smart devices?
+
 ## Week 10 Stand-Ups:
+Here is the link of ppt:
+https://github.com/adrienerice/The_Chosen_Ones/blob/healthcare_for_the_elderly/standup%2010pptx.pptx
 
 Feedbacks:
 * Continuing develop a better prototype
