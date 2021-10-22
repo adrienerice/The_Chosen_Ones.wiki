@@ -1,9 +1,6 @@
 ## Interviews
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Interviews.docx
 
-### Interview Results
-Interviews were conducted on 6 participants. Participants came from a variety of different household conditions (i.e. some from large family households, some living alone), and the age group varied considerably (16-65).
-
 ### Interview Insights
 - While all participants did not think current energy consumption was acceptable in todays world, as well as all participants exclaiming that there is not enough action taken to reduce energy consumption, when asked about their own personal efforts to conserve energy within the household some participants reported minimal efforts, while others reported efforts that would mostly be considered habitual or rational efforts such as turning off lights in unused rooms. This supports the idea that energy conservation efforts by most household members, regardless of age, are typically done out of habit or routine, rather than conscious awareness and motivation to conserve energy. This insight is supported by the research article (Strengers, 2011), where it is described that activities are shaped by various factors and follow the ever changing expectations and practices in society, sometimes even not correlating with rationality, which ties into the idea that due to current expectations and practices in society, the use of certain things are seen as non-negotiable or unable to be conserved/changed. Technologies should be developed so that they challenge current sociocultural expectations and trends by encouraging users to change their energy conservation habits and routines.
 
@@ -15,10 +12,6 @@ Interviews were conducted on 6 participants. Participants came from a variety of
 
 ## Questionnaire
 https://github.com/adrienerice/The_Chosen_Ones/blob/household_energy_consumption/DECO3500%20Questionnaire.docx
-
-## Questionnaire Results
-Participants were within a much smaller age group (18-26) as well as participants also all living in shared housing/communal living space conditions. The justification for these participant requirements were because firstly, the large majority of people living in shared housing/communal living space conditions were young adults, often students. Secondly, in the conducted research it was found that users managing their own energy or water supply systems were more likely to co-manage their resources and consumption" (Strengers, 2011). Additionally, it has been seen that in family households that individuals such as children often felt no responsibility in conserving energy, therefore it seemed most appropriate to focus this questionnaire towards participants who were more likely to feel responsible for managing their energy consumption. 
-
 
 ### Questionnaire Insights
 
