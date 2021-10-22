@@ -1,7 +1,11 @@
 # [Click here to see the Exhibit Poster](/Managing%20IM%20Notification%20Disruption/DECO3500_2021_Poster_LukeStringer_43959280.pdf)
 # [Click here to see the Web prototype](https://lukestringer.github.io)
 
-At the bottom of the page is a list of links to the research bibliography, collection and analysis of user data, as well as the standups documentation. 
+# Links to other pages
+* [Research (assignment and bibliography)](Luke-Stringer-Research)
+* [User Testing Analysis and Designs](Luke-Stringer-User-Testing-Anaylsis-and-Designs)
+* [User Testing Raw Data](Luke-Stringer-User-Testing-Raw-Data)
+* [Standups](Luke-Stringer-Standups)
 
 # Design Process Overview
 
@@ -21,16 +25,15 @@ Early on in this process, I understood that to get a proper evaluation of a desi
 
 So, a lot of my time was spent trying to make a fully functional chat app, which I could then layer availability awareness functions on top of. This was also helped by the design for location framework which made me realise one of my own priorities for this work was to learn more about app development. Although I did not get push notifications working (triggering notifications when the app is turned off), I got evertyhing else working to some extent. Chats were working between individuals, notifications were working (though not hooked up to message-received events) and adding contacts worked.
 
+![Early Design Idea](https://raw.githubusercontent.com/adrienerice/The_Chosen_Ones/Managing-IM-Notification-Disruption/Managing%20IM%20Notification%20Disruption/photos/reactions_and_1to_statuses.jpg)
+
 In the end, I had to scrap the app to have something ready before exhibition, so I tested out the UI design I had landed on. There were some glaring issues, including users not understanding the symbology or meanings of colours. The idea of having two interactions with a message, rather than just sending it, was a bit alien. Also, the inclusion of "Is now good" as a notification setting was confusing because it did not integrate properly with users current understanding of notifications.
+
+![The interim prototype](https://raw.githubusercontent.com/adrienerice/The_Chosen_Ones/Managing-IM-Notification-Disruption/Managing%20IM%20Notification%20Disruption/photos/interim.gif)
 
 After this evaluation, the chat feature was removed entirely to focus on the core idea: "Is now good?"  
 Users found this a lot clearer and understood the purpose of the app, however some weren't sure if they'd use it without the chat feature or at least a way to link up other messaging services. 
 
 Overall, this process really brought home the message that starting small and iterating many times can get you a lot further than trying too much at once. I knew this would be a risk when I started developing the app but was willing to take that risk for the possibility of getting genuine and incredibly fruitful user testing results. Researching and evaluating a social technology without proper social interaction between participants, while useful, is limited. 
 
-
-# Links
-* [Research (assignment and bibliography)](Luke-Stringer-Research)
-* [User Testing Analysis and Designs](Luke-Stringer-User-Testing-Anaylsis-and-Designs)
-* [User Testing Raw Data](Luke-Stringer-User-Testing-Raw-Data)
-* [Standups](Luke-Stringer-Standups)
+![The final prototype](https://raw.githubusercontent.com/adrienerice/The_Chosen_Ones/Managing-IM-Notification-Disruption/Managing%20IM%20Notification%20Disruption/photos/final.gif)
