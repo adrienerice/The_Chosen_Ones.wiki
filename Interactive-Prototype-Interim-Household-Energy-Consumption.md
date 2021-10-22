@@ -4,11 +4,8 @@
 Link to prototype:
 [Low-Fidelity Prototype (Figma)](https://www.figma.com/file/RwJSLxTkDxiOt2a3TbOIO1/DECO3500-Low-Fidelity-Prototypr?node-id=0%3A1)
 
-### Instructions
-To use this prototype, press the "play" triangular button at the top right, alternatively, watch the video below to see a walkthrough of the prototype:
-
+Interim Prototype Walkthrough:
 https://drive.google.com/file/d/1rLFMKWUBbfqKwgXA9gK8iCm4-IhkIUcK/view?usp=sharing
-(Interim Prototype Video)
 
 ![](https://media.discordapp.net/attachments/887311261128335426/894975282967093269/Screenshot_88.png?width=382&height=495)
  
