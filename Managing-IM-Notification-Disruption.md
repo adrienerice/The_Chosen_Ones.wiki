@@ -1,4 +1,4 @@
-# [Click here to see the Exhibit Poster](/Managing%20IM%20Notification%20Disruption/DECO3500_2021_Poster_LukeStringer_43959280.pdf)
+# [Click here to see the Exhibit Poster](https://github.com/adrienerice/The_Chosen_Ones/blob/Managing-IM-Notification-Disruption/Managing%20IM%20Notification%20Disruption/DECO3500_2021_Poster_LukeStringer_43959280.pdf)
 # [Click here to see the Web prototype](https://lukestringer.github.io)
 # [Click here to see the interim Web prototype](https://lukejoshuastringer.github.io/)
 
