@@ -1,6 +1,8 @@
 # [Click here to see the Exhibit Poster](https://github.com/adrienerice/The_Chosen_Ones/blob/Managing-IM-Notification-Disruption/Managing%20IM%20Notification%20Disruption/DECO3500_2021_Poster_LukeStringer_43959280.pdf)
 # [Click here to see the Web prototype](https://lukestringer.github.io)
+In this prototype, users can send each other a "Is Now Good?" message. The process involves sending a contact a message, which requests their status and then changing your notification option based on the status you get back. Then, the user can update optionally their status when they receive your message, rather than the one they set passively. 
 # [Click here to see the interim Web prototype](https://lukejoshuastringer.github.io/)
+In this prototype, messages can be sent with differing notification options. Before the message is actually sent, the user is asked to confirm their notification option. This proved confusing to users as the colour changes did not sufficiently communicate the change or the purpose of the change, as well as the message appearing to already have been sent before the notification option was confirmed. 
 
 # Links to other pages
 * [Research (assignment and bibliography)](Luke-Stringer-Research)
