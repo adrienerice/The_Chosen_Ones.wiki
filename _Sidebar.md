@@ -24,7 +24,7 @@
 * [Smart Homes for the Elderly](Prototype-Interim-Link-Smart-Homes-for-the-Elderly)
 * [Sustainable Food Consumption](Prototype-Interim-Link-Sustainable-Food-Consumption)
 * [Household Energy Consumption Interactive Prototype Interim](Interactive-Prototype-Interim-Household-Energy-Consumption)
-* See deployment details at: [Managing IM Notification Disruption](https://github.com/adrienerice/The_Chosen_Ones/tree/Managing-IM-Notification-Disruption/Managing%20IM%20Notification%20Disruption#prototype-deployment-from-the-code))
+* [Managing IM Notification Disruption](https://lukejoshuastringer.github.io/)
 </details>
 
 ## Household Energy Consumption
